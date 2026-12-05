@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YardWorx Landscaping · Backyard remodels across San Diego County</title>
+<meta name="description" content="Landscape design and backyard remodels in San Diego County: hardscaping, pavers, artificial turf, irrigation, lighting and xeriscape. Call (619) 380-1411.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+:root{
+  --pool:#0B5E7A;     /* backyard pool blue */
+  --deep:#0E2A35;
+  --sunset:#F26B3A;   /* evening sky over the Pacific */
+  --dg:#EADFC8;       /* decomposed granite */
+  --white:#FBFAF6;
+  --ink:#10232B;
+  --muted:#4F6168;
+  --line:#D9D2C2;
+  --display:"Anybody",system-ui,sans-serif;
+  --body:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:70px}
+body{background:var(--white);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sunset);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.concept{background:var(--deep);color:#DCE6E9;font-size:13px;text-align:center;padding:7px 16px}
+
+header{position:sticky;top:0;z-index:40;background:rgba(251,250,246,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-family:var(--display);font-weight:600;font-stretch:130%;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.brand span{color:var(--sunset)}
+header ul{display:none;list-style:none;padding:0;gap:26px;font-weight:600;font-size:15px}
+header ul a{text-decoration:none}
+header ul a:hover{color:var(--pool)}
+@media(min-width:920px){header ul{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-sun{background:var(--sunset);color:#1B0E07}
+.btn-sun:hover{background:#F5814F}
+.btn-pool{background:var(--pool);color:#fff}
+.btn-pool:hover{background:#0A5068}
+.btn-outline{box-shadow:inset 0 0 0 2px currentColor}
+header .btn{min-height:42px;padding:0 16px;font-size:15px}
+
+/* hero */
+.hero{padding:52px 0 72px}
+.hero .grid{display:grid;gap:36px}
+@media(min-width:980px){.hero .grid{grid-template-columns:1fr 1.15fr;align-items:center}}
+.hero h1{font-family:var(--display);font-weight:600;font-stretch:118%;font-size:clamp(44px,8.4vw,98px);line-height:.9;letter-spacing:-.035em}
+.hero h1 span{display:block;color:var(--pool)}
+.hero .lede{font-size:19px;color:var(--muted);max-width:42ch;margin-top:22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* before / after */
+.ba{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--dg);box-shadow:0 1px 0 var(--line)}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.ba .handle::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 4px 14px rgba(14,42,53,.25);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2310232B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E");background-size:24px;background-repeat:no-repeat;background-position:center}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input:focus-visible+.handle::after{outline:3px solid var(--sunset);outline-offset:3px}
+.ba .tagL,.ba .tagR{position:absolute;top:14px;font-weight:600;font-size:13px;padding:6px 10px;border-radius:8px;background:rgba(16,35,43,.78);color:#fff;pointer-events:none}
+.ba .tagL{left:14px}.ba .tagR{right:14px;background:var(--sunset);color:#1B0E07}
+.ba-cap{font-size:14px;color:var(--muted);margin-top:10px}
+
+section{padding:92px 0}
+.eyebrow{font-weight:600;color:var(--sunset);font-size:15px;margin-bottom:10px}
+h2{font-family:var(--display);font-weight:600;font-stretch:112%;font-size:clamp(34px,5.4vw,60px);line-height:.95;letter-spacing:-.03em;max-width:17ch}
+.intro{color:var(--muted);max-width:56ch;margin-top:16px}
+
+/* services: bento-free, a sized list */
+.svc{background:var(--deep);color:#E4ECEE}
+.svc .intro{color:#A8BCC2}
+.svc-list{margin-top:46px;display:grid;gap:14px}
+@media(min-width:760px){.svc-list{grid-template-columns:repeat(2,1fr)}}
+.svc-item{display:flex;gap:18px;align-items:flex-start;padding:24px;border-radius:16px;background:#14394A}
+.svc-item svg{flex:none;color:var(--sunset)}
+.svc-item h3{line-height:1.2;font-family:var(--display);font-weight:600;font-stretch:110%;font-size:22px;letter-spacing:-.01em}
+.svc-item p{color:#A8BCC2;font-size:16px;margin-top:4px}
+.svc-item.wide{background:var(--pool)}
+.svc-item.wide p{color:#D3E6EC}
+@media(min-width:760px){.svc-item.wide{grid-column:1/-1}}
+
+/* gallery placeholders */
+.gallery{display:grid;gap:14px;margin-top:44px;grid-template-columns:1fr 1fr}
+@media(min-width:900px){.gallery{grid-template-columns:2fr 1fr 1fr}}
+.ph{border-radius:16px;background:var(--dg);aspect-ratio:1;display:flex;align-items:flex-end;padding:16px;position:relative;overflow:hidden}
+.ph svg{position:absolute;inset:0;width:100%;height:100%}
+.ph span{position:relative;background:rgba(251,250,246,.9);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px}
+@media(min-width:900px){.ph.big{grid-row:span 2;aspect-ratio:auto}}
+.ph.big{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:900px){.ph.big{grid-column:auto}}
+
+/* about */
+.about .wrap{display:grid;gap:40px}
+@media(min-width:940px){.about .wrap{grid-template-columns:1.1fr 1fr;align-items:center}}
+.founder{background:var(--dg);border-radius:22px;padding:30px;display:grid;gap:16px}
+.founder .avatar{width:72px;height:72px;border-radius:50%;background:var(--pool);display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:600;font-size:26px}
+.founder b{font-family:var(--display);font-weight:600;font-size:22px;font-stretch:110%}
+.founder small{color:var(--muted);font-weight:600}
+
+/* reviews */
+.reviews{background:#F3EFE5}
+.reviews .grid{display:grid;gap:16px;margin-top:40px}
+@media(min-width:860px){.reviews .grid{grid-template-columns:repeat(3,1fr)}}
+.rv{border:2px dashed #C9BFA8;border-radius:16px;padding:24px}
+.rv p{color:var(--muted);margin-bottom:14px}
+.rv small{font-weight:600}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+
+/* area */
+.area .wrap{display:grid;gap:40px}
+@media(min-width:940px){.area .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.county{border-radius:22px;overflow:hidden;background:#E3EEF1}
+
+/* contact */
+.contact{background:var(--sunset);color:#1B0E07}
+.contact .eyebrow{color:#1B0E07}
+.contact .intro{color:#3D1F12}
+.contact .wrap{display:grid;gap:40px}
+@media(min-width:940px){.contact .wrap{grid-template-columns:1fr 1fr;align-items:start}}
+.big-link{display:block;font-family:var(--display);font-weight:600;font-stretch:115%;font-size:clamp(30px,5vw,54px);letter-spacing:-.03em;text-decoration:none;line-height:1.05;margin-top:24px}
+.big-link:hover{text-decoration:underline;text-underline-offset:6px}
+.mail{display:inline-block;margin-top:10px;font-weight:600;font-size:18px}
+form{background:var(--white);border-radius:20px;padding:26px;display:grid;gap:16px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:50px}
+textarea{min-height:110px;resize:vertical}
+.form-msg{font-size:15px;color:var(--pool);font-weight:600;min-height:1.4em}
+
+footer{padding:32px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Yard<span>Worx</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Area</a></li>
+    </ul></nav>
+    <a class="btn btn-pool" href="tel:+16193801411">Call us</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <h1 data-hero>Less lawn. <span>More backyard</span></h1>
+      <p class="lede" data-hero>Landscape design and backyard remodels across San Diego County: pavers, turf, drought-tolerant planting and lighting, designed as one plan.</p>
+      <div class="ctas" data-hero>
+        <a class="btn btn-sun" href="#contact">Get a free quote</a>
+        <a class="btn btn-outline" href="tel:+16193801411">(619) 380-1411</a>
+      </div>
+    </div>
+    <div data-hero>
+      <div class="ba" id="ba" style="--pos:50%">
+        <!-- BEFORE: thirsty lawn -->
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#CFE3EA"/>
+          <rect y="150" width="400" height="150" fill="#B8B36A"/>
+          <path d="M0 150h400" stroke="#9A9550" stroke-width="2"/>
+          <g fill="#A39E55"><ellipse cx="80" cy="210" rx="40" ry="10"/><ellipse cx="260" cy="240" rx="60" ry="12"/><ellipse cx="330" cy="190" rx="30" ry="8"/></g>
+          <rect x="40" y="70" width="320" height="80" fill="#E9E4D8"/><rect x="40" y="62" width="320" height="10" fill="#C9C2B0"/>
+          <rect x="170" y="100" width="60" height="50" fill="#BDB6A3"/>
+          <g stroke="#7F7A44" stroke-width="2" stroke-linecap="round"><path d="M120 280v-10M126 282v-8M300 275v-9M306 277v-7"/></g>
+          <circle cx="250" cy="44" r="18" fill="#F7E6A6"/>
+        </svg>
+        <!-- AFTER: xeriscape + pavers + fire -->
+        <svg class="after" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#F7C9A4"/>
+          <rect width="400" height="110" fill="#FBD9B8"/>
+          <circle cx="250" cy="46" r="20" fill="#F26B3A"/>
+          <rect y="150" width="400" height="150" fill="#EADFC8"/>
+          <rect x="40" y="70" width="320" height="80" fill="#E9E4D8"/><rect x="40" y="62" width="320" height="10" fill="#C9C2B0"/>
+          <rect x="170" y="100" width="60" height="50" fill="#0E2A35"/>
+          <!-- paver patio -->
+          <path d="M110 160h180l40 90H70z" fill="#C9B89A"/>
+          <g stroke="#B3A281" stroke-width="1.5"><path d="M100 180h200M90 200h220M82 220h236M75 240h250M150 160l-15 90M200 160v90M250 160l15 90"/></g>
+          <!-- fire pit -->
+          <ellipse cx="200" cy="215" rx="30" ry="9" fill="#3A3F44"/>
+          <path d="M192 212c-3-10 6-14 4-22 8 6 10 14 6 22M204 212c-2-7 4-9 3-15 6 4 6 10 4 15" fill="#F26B3A"/>
+          <!-- turf strip -->
+          <path d="M0 260h70l-10 40H0zM330 250h70v50h-60z" fill="#6E9F5B"/>
+          <!-- agave and grasses -->
+          <g fill="#4F8C83"><path d="M40 245l-14-30 18 24 2-34 6 34 16-26-10 32z"/><path d="M360 238l-12-26 16 20 2-30 6 30 14-22-8 28z"/></g>
+          <g stroke="#8A9A5B" stroke-width="2" stroke-linecap="round"><path d="M320 200l-6-22M326 200v-24M332 200l6-22M60 196l-6-20M66 196v-22M72 196l6-20"/></g>
+          <!-- lights -->
+          <g fill="#FFE7A3"><circle cx="100" cy="176" r="3"/><circle cx="300" cy="176" r="3"/></g>
+        </svg>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: slide to reveal the remodelled backyard">
+        <div class="handle" aria-hidden="true"></div>
+        <span class="tagL">Before</span><span class="tagR">After</span>
+      </div>
+      <p class="ba-cap">Illustration only. Drag the handle to compare a thirsty lawn with a remodelled yard.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2>Everything the remodel needs, from one crew</h2>
+    <p class="intro">Design and build come from the same team, so the plan you sign off is the yard you get.</p>
+    <div class="svc-list">
+      <div class="svc-item wide" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
+        <div><h3>Backyard remodels &amp; landscape design</h3><p>A full plan for the whole yard: where the patio goes, what gets planted, how it's watered and lit.</p></div>
+      </div>
+      <div class="svc-item" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/></svg>
+        <div><h3>Hardscaping &amp; pavers</h3><p>Patios, paths and seating areas built to last.</p></div>
+      </div>
+      <div class="svc-item" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 20h18M5 20l1-6M9 20l-.5-8M12 20V10M15 20l.5-8M19 20l-1-6"/></svg>
+        <div><h3>Artificial turf</h3><p>Green all year without the mowing or the water bill.</p></div>
+      </div>
+      <div class="svc-item" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7M12 14l-6-8M12 14l6-8M12 14V3M12 14l-8-2M12 14l8-2"/></svg>
+        <div><h3>Xeriscape</h3><p>Drought-tolerant planting that suits the San Diego climate.</p></div>
+      </div>
+      <div class="svc-item" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg>
+        <div><h3>Irrigation</h3><p>Watering systems that reach the plants and skip the patio.</p></div>
+      </div>
+      <div class="svc-item" data-reveal>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
+        <div><h3>Landscape lighting</h3><p>Lighting so the yard still works after the sun goes down.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2>Recent backyards</h2>
+    <p class="intro">Project photos go here.</p>
+    <div class="gallery">
+      <div class="ph big" data-reveal><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="250" fill="#EADFC8"/><path d="M0 170h400v80H0z" fill="#D9C9A8"/><path d="M60 250l60-80h160l60 80z" fill="#C9B89A"/><circle cx="330" cy="60" r="22" fill="#F7C9A4"/></svg><span>Project photo: full backyard remodel</span></div>
+      <div class="ph" data-reveal><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="#D7E7E1"/><path d="M0 140h200v60H0z" fill="#6E9F5B"/></svg><span>Project photo: turf</span></div>
+      <div class="ph" data-reveal><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="#F3E3CC"/><path d="M80 150l-14-40 20 30 4-50 8 50 18-34-12 44z" fill="#4F8C83"/></svg><span>Project photo: xeriscape</span></div>
+      <div class="ph" data-reveal><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="#0E2A35"/><circle cx="100" cy="100" r="40" fill="#14394A"/><circle cx="100" cy="100" r="8" fill="#FFE7A3"/></svg><span>Project photo: lighting</span></div>
+      <div class="ph" data-reveal><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="#E1D5BE"/><g stroke="#C9B89A" stroke-width="3"><path d="M0 50h200M0 100h200M0 150h200M50 0v50M120 50v50M70 100v50M150 150v50"/></g></svg><span>Project photo: pavers</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="eyebrow">About</p>
+      <h2>Designed by the person who builds it</h2>
+      <p class="intro">YardWorx is led by founder and lead designer Dillon Ellinwood. Every project starts with a design for the whole yard, so the patio, planting, water and light work together instead of being added one at a time.</p>
+    </div>
+    <div class="founder" data-reveal>
+      <div class="avatar" aria-hidden="true">DE</div>
+      <div><b>Dillon Ellinwood</b><br><small>Founder &amp; Lead Designer</small></div>
+      <p style="color:var(--muted)">Photo of Dillon on a job site goes here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2>From San Diego homeowners</h2>
+    <div class="grid">
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+    </div>
+    <p class="note">Placeholder cards. Real Google reviews would go here once approved.</p>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="eyebrow">Area served</p>
+      <h2>All of San Diego County</h2>
+      <p class="intro">From the coast to the inland valleys. If you're in the county, we'll come out and take a look.</p>
+    </div>
+    <div class="county" data-reveal>
+      <svg viewBox="0 0 480 320" role="img" aria-label="Stylized map of San Diego County with the coastline on the left">
+        <rect width="480" height="320" fill="#E3EEF1"/>
+        <path d="M110 0h370v320H70c10-40 0-70 14-110s-4-70 10-110S100 30 110 0z" fill="#EADFC8"/>
+        <path d="M110 0c-10 30 4 60-12 100s4 70-10 110S80 280 70 320" fill="none" stroke="#0B5E7A" stroke-width="2"/>
+        <g fill="#0B5E7A"><circle cx="128" cy="250" r="6"/><circle cx="118" cy="120" r="5"/><circle cx="210" cy="200" r="5"/><circle cx="300" cy="230" r="5"/><circle cx="250" cy="90" r="5"/></g>
+        <g font-family="Manrope,sans-serif" font-size="13" font-weight="700" fill="#10232B">
+          <text x="140" y="254">San Diego</text><text x="130" y="124">North County coast</text><text x="222" y="204">Inland</text><text x="312" y="234">East County</text><text x="262" y="94">North County inland</text>
+        </g>
+        <text x="20" y="300" font-family="Manrope,sans-serif" font-size="12" fill="#4F6168">Pacific Ocean</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="eyebrow">Get a free quote</p>
+      <h2>Tell us what the yard should be</h2>
+      <p class="intro">Call, email, or send the form. We'll come out, look at the space and talk through options.</p>
+      <a class="big-link" href="tel:+16193801411">(619) 380-1411</a>
+      <a class="mail" href="mailto:hello@yardworxlandscaping.com">hello@yardworxlandscaping.com</a>
+    </div>
+    <form id="quote" novalidate data-reveal>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>What are you thinking about?
+        <select name="project"><option>Full backyard remodel</option><option>Pavers or patio</option><option>Artificial turf</option><option>Xeriscape</option><option>Irrigation</option><option>Lighting</option></select>
+      </label>
+      <label>Anything else?<textarea name="notes"></textarea></label>
+      <button class="btn btn-pool" type="submit">Send quote request</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>YardWorx Landscaping · San Diego County, CA</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var ba=document.getElementById('ba'), r=ba.querySelector('input');
+  function set(v){ba.style.setProperty('--pos',v+'%');}
+  r.addEventListener('input',function(){set(r.value);});
+  document.getElementById('quote').addEventListener('submit',function(e){
+    e.preventDefault();
+    this.querySelector('.form-msg').textContent="This is a concept preview, so the form isn't connected yet. On the live site this would go straight to YardWorx.";
+  });
+  if(!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  var mm=gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)",function(){
+    if(window.Lenis){
+      var lenis=new Lenis({autoRaf:false,anchors:{offset:-70}});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(t){lenis.raf(t*1000);});
+      gsap.ticker.lagSmoothing(0);
+    }
+    var o={v:88};
+    var tl=gsap.timeline({defaults:{ease:"power3.out"}});
+    tl.from("[data-hero]",{y:26,autoAlpha:0,duration:.7,stagger:.1})
+      .fromTo(o,{v:88},{v:50,duration:1.3,ease:"power2.inOut",onUpdate:function(){set(o.v.toFixed(1));r.value=Math.round(o.v);}},"-=.2");
+    gsap.set("[data-reveal]",{y:22,autoAlpha:0});
+    ScrollTrigger.batch("[data-reveal]",{start:"top 88%",once:true,
+      onEnter:function(els){gsap.to(els,{y:0,autoAlpha:1,duration:.6,stagger:.07,ease:"power2.out"});}});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quetzal Landscapes · Outdoor living, designed and built in San Diego</title>
+<meta name="description" content="Family-owned San Diego landscape contractor since 2011. Patios, pavers, retaining walls, outdoor kitchens, fire features and pergolas, designed in 3D first. CSLB #1082680.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:opsz,wght@6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+:root{
+  --concrete:#DCDAD4;   /* poured concrete */
+  --slab:#ECEAE5;
+  --graphite:#22252A;   /* drafting pencil */
+  --plume:#0C5A4A;      /* quetzal tail green */
+  --breast:#A3241B;     /* quetzal breast red, used once or twice */
+  --rule:#B9B6AE;
+  --muted:#5B5E62;
+  --display:"Archivo",system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:70px}
+body{background:var(--concrete);color:var(--graphite);font-family:var(--serif);font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--plume);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+
+.concept{background:var(--graphite);color:#E6E4DF;font-family:var(--display);font-size:13px;text-align:center;padding:7px 16px}
+
+header{position:sticky;top:0;z-index:40;background:rgba(220,218,212,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:600;font-stretch:125%;font-size:17px;letter-spacing:.01em}
+header nav ul{display:none;list-style:none;padding:0;gap:28px;font-family:var(--display);font-size:15px}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--plume)}
+@media(min-width:940px){header nav ul{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-family:var(--display);font-weight:600;font-size:16px;text-decoration:none;border:0;border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.btn-plume{background:var(--plume);color:#fff}
+.btn-plume:hover{background:#0A4B3E}
+.btn-line{box-shadow:inset 0 0 0 1.5px var(--graphite)}
+.btn-line:hover{background:var(--graphite);color:var(--concrete)}
+header .btn{min-height:42px;padding:0 16px;font-size:15px}
+
+/* HERO: elevation drawing */
+.hero{padding:56px 0 0}
+.hero .head{display:grid;gap:24px}
+@media(min-width:960px){.hero .head{grid-template-columns:1.3fr 1fr;align-items:end}}
+.hero h1{font-family:var(--display);font-weight:600;font-stretch:112%;font-size:clamp(40px,7.6vw,96px);line-height:.95;letter-spacing:-.025em}
+.hero h1 i{font-family:var(--serif);font-weight:400;font-style:normal;font-stretch:100%;letter-spacing:-.01em;color:var(--plume)}
+.hero .lede{color:var(--muted);max-width:40ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sheet{margin-top:44px;background:var(--slab);border:1px solid var(--rule);position:relative}
+.sheet svg{width:100%;height:auto}
+.titleblock{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--rule)}
+.titleblock div{padding:12px 16px;border-right:1px solid var(--rule)}
+.titleblock div:nth-child(2n){border-right:0}
+.titleblock span{display:block;color:var(--muted)}
+.titleblock b{font-family:var(--display);font-weight:600;font-size:15px}
+@media(min-width:760px){.titleblock{grid-template-columns:repeat(4,1fr)}.titleblock div:nth-child(2n){border-right:1px solid var(--rule)}.titleblock div:last-child{border-right:0}}
+@media(max-width:759px){.callouts{display:none}}
+.draw path,.draw line,.draw rect,.draw circle,.draw polyline{vector-effect:non-scaling-stroke}
+
+section{padding:96px 0}
+.label{font-family:var(--mono);font-size:13px;color:var(--plume);margin-bottom:14px}
+h2{font-family:var(--display);font-weight:600;font-stretch:108%;font-size:clamp(32px,5vw,58px);line-height:1;letter-spacing:-.02em;max-width:20ch}
+.intro{color:var(--muted);max-width:58ch;margin-top:16px}
+
+/* services: material schedule */
+.schedule{margin-top:48px;display:grid;gap:0;border-top:2px solid var(--graphite)}
+.row{display:grid;grid-template-columns:1fr;gap:4px 28px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-family:var(--display);font-weight:600;font-size:23px;letter-spacing:-.01em}
+.row p{color:var(--muted)}
+.row .mono{color:var(--muted)}
+@media(min-width:860px){.row{grid-template-columns:110px minmax(0,1fr) minmax(0,1.5fr);align-items:baseline}}
+
+/* process: real sequence */
+.process{background:var(--graphite);color:#E6E4DF}
+.process .label{color:#7FC1AE}
+.process .intro{color:#B0B3B6}
+.steps{display:grid;gap:2px;margin-top:48px;counter-reset:s}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#2A2E33;padding:30px 26px 34px}
+.step .n{font-family:var(--display);font-weight:600;font-stretch:125%;font-size:56px;line-height:1;color:#3E454C}
+.step h3{font-family:var(--display);font-weight:600;font-size:24px;margin:18px 0 8px}
+.step p{color:#B0B3B6;font-size:17px}
+.step.mark .n{color:#7FC1AE}
+
+/* about */
+.about .wrap{display:grid;gap:48px}
+@media(min-width:940px){.about .wrap{grid-template-columns:1fr 1fr}}
+.cred{border:1px solid var(--rule);background:var(--slab)}
+.cred div{display:flex;justify-content:space-between;gap:16px;padding:16px 20px;border-bottom:1px solid var(--rule)}
+.cred div:last-child{border-bottom:0}
+.cred span{color:var(--muted)}
+.cred b{font-family:var(--display);font-weight:600;font-size:16px;text-align:right}
+
+/* reviews */
+.reviews .grid{display:grid;gap:20px;margin-top:44px}
+@media(min-width:860px){.reviews .grid{grid-template-columns:repeat(3,1fr)}}
+.rv{border:1.5px dashed #9C9A93;padding:26px;background:rgba(236,234,229,.6)}
+.rv p{color:var(--muted);margin-bottom:16px}
+.rv small{font-family:var(--display);font-size:14px;font-weight:600}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.badge{font-family:var(--display);font-size:15px;padding:10px 16px;border:1px solid var(--graphite)}
+.badge b{font-weight:600}
+
+/* area */
+.area{border-top:1px solid var(--rule)}
+.towns{display:flex;flex-wrap:wrap;gap:0;margin-top:40px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.towns li{list-style:none;flex:1 1 180px;padding:22px 20px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font-family:var(--display);font-weight:600;font-size:20px}
+.towns li span{display:block;font-family:var(--mono);font-weight:400;font-size:12px;color:var(--muted);margin-top:4px}
+.towns{padding:0}
+
+/* contact */
+.contact{background:var(--plume);color:#EAF2EF}
+.contact .wrap{display:grid;gap:44px}
+@media(min-width:940px){.contact .wrap{grid-template-columns:1fr 1fr;align-items:start}}
+.contact .label{color:#9FD3C3}
+.contact .intro{color:#C9DED7}
+.lines a{display:block;font-family:var(--display);font-weight:600;font-stretch:110%;font-size:clamp(26px,3.6vw,40px);text-decoration:none;letter-spacing:-.01em;line-height:1.2;margin-top:6px;word-break:break-word}
+.lines a:hover{text-decoration:underline;text-underline-offset:6px}
+.lines .mono{color:#9FD3C3;margin-top:24px;display:block}
+form{background:var(--slab);color:var(--graphite);padding:28px;display:grid;gap:16px}
+label{font-family:var(--display);font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font-family:var(--display);font-size:16px;padding:12px 14px;border:1px solid #A9A69E;background:#fff;border-radius:2px;min-height:48px;color:var(--graphite)}
+textarea{min-height:110px;resize:vertical}
+.form-msg{font-family:var(--display);font-size:15px;color:var(--plume);min-height:1.4em}
+
+footer{padding:34px 0;font-family:var(--display);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Quetzal Landscapes, home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 26C10 22 14 14 15 4c1 10 5 18 11 22" fill="none" stroke="#0C5A4A" stroke-width="2.4" stroke-linecap="round"/><path d="M15 4v22" stroke="#22252A" stroke-width="1.4"/><circle cx="15" cy="12" r="2.4" fill="#A3241B"/></svg>
+      Quetzal
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Area</a></li>
+    </ul></nav>
+    <a class="btn btn-plume" href="#contact">Request a quote</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="head">
+      <h1 data-hero>The backyard, <i>drawn</i> before it's built</h1>
+      <div data-hero>
+        <p class="lede">Patios, retaining walls, outdoor kitchens, fire features and pergolas across San Diego. You see your yard in 3D before we break ground.</p>
+        <div class="ctas">
+          <a class="btn btn-plume" href="tel:+18582221454">Call (858) 222-1454</a>
+          <a class="btn btn-line" href="#contact">Request a quote</a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="sheet" data-hero>
+      <svg class="draw" viewBox="0 0 1200 430" role="img" aria-label="Line drawing of a backyard: a pergola over an outdoor kitchen, a fire pit on a paver patio, a stepped retaining wall and lighting, with labels for each">
+        <g fill="none" stroke="#22252A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <!-- ground -->
+          <path class="ln" d="M20 360H1180"/>
+          <!-- paver patio courses -->
+          <path class="ln" d="M120 360v-10h660v10M120 350h660" />
+          <path class="ln" d="M160 350v10M200 350v10M240 350v10M280 350v10M320 350v10M360 350v10M400 350v10M440 350v10M480 350v10M520 350v10M560 350v10M600 350v10M640 350v10M680 350v10M720 350v10M760 350v10" stroke-width="1"/>
+          <!-- pergola -->
+          <path class="ln" d="M150 350V150M420 350V150M130 150h310M130 138h310M130 138v12M440 138v12"/>
+          <path class="ln" d="M170 138v-8M200 138v-8M230 138v-8M260 138v-8M290 138v-8M320 138v-8M350 138v-8M380 138v-8M410 138v-8" stroke-width="1"/>
+          <!-- kitchen -->
+          <path class="ln" d="M190 350V270h200v80M182 270h216M230 270v-14h40v14M300 300h60v40h-60zM210 300h60v40h-60z"/>
+          <!-- fire pit -->
+          <path class="ln" d="M540 350v-38h150v38M530 312h170"/>
+          <path class="flame" d="M590 312c-6-18 10-24 6-40 14 10 20 24 14 40M620 312c-4-12 8-16 6-28 10 8 12 18 8 28" stroke="#A3241B"/>
+          <!-- stepped retaining wall -->
+          <path class="ln" d="M800 360V300h120v-50h120v-50h140"/>
+          <path class="ln" d="M800 320h120M800 340h120M920 270h120M920 290h120M920 310h120M1040 220h140M1040 240h140M1040 260h140M1040 280h140" stroke-width="1"/>
+          <!-- planting -->
+          <path class="ln" d="M960 250c0-26 18-38 30-52 10 14 26 26 26 52M1100 200c0-30 14-44 28-60 12 16 30 30 30 60" stroke="#0C5A4A"/>
+          <!-- lights -->
+          <path class="ln" d="M500 360v-30M780 360v-30" />
+          <circle class="ln" cx="500" cy="326" r="5"/><circle class="ln" cx="780" cy="326" r="5"/>
+        </g>
+        <!-- callouts -->
+        <g class="callouts" font-family="IBM Plex Mono, monospace" font-size="13" fill="#5B5E62">
+          <g stroke="#5B5E62" stroke-width="1" fill="none"><path d="M285 130V80h40"/><path d="M290 270v-40"/><path d="M615 270V200h40"/><path d="M450 355v40h-40"/><path d="M1100 200v-60h-40"/><path d="M500 320v-60"/></g>
+          <text x="330" y="84">A · Pergola</text>
+          <text x="232" y="224">B · Outdoor kitchen</text>
+          <text x="660" y="204">C · Fire feature</text>
+          <text x="250" y="400">D · Paver patio</text>
+          <text x="900" y="144">E · Retaining wall</text>
+          <text x="455" y="254">F · Lighting</text>
+        </g>
+      </svg>
+      <figcaption class="titleblock mono">
+        <div><span>Project</span><b>Your backyard</b></div>
+        <div><span>Drawn by</span><b>Quetzal Landscapes</b></div>
+        <div><span>Licence</span><b>CSLB #1082680 · C-27</b></div>
+        <div><span>Since</span><b>2011</b></div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="label">Services</p>
+    <h2>Hardscape, structures and the planting around them</h2>
+    <p class="intro">One team designs and builds the whole yard, so the patio, walls, lighting and irrigation are planned together.</p>
+    <div class="schedule">
+      <div class="row" data-reveal><span class="mono">Stone</span><h3>Pavers &amp; patios</h3><p>Patios, walkways and driveways laid in pavers or poured concrete.</p></div>
+      <div class="row" data-reveal><span class="mono">Structure</span><h3>Retaining walls</h3><p>Walls that hold a slope back and turn it into level, usable ground.</p></div>
+      <div class="row" data-reveal><span class="mono">Fire</span><h3>Fire features</h3><p>Fire pits and fire features that keep the yard in use after sunset.</p></div>
+      <div class="row" data-reveal><span class="mono">Cook</span><h3>Outdoor kitchens</h3><p>Built-in counters and cooking areas designed into the patio.</p></div>
+      <div class="row" data-reveal><span class="mono">Shade</span><h3>Pergolas &amp; decks</h3><p>Pergolas and decks for shade and a place to sit.</p></div>
+      <div class="row" data-reveal><span class="mono">Ground</span><h3>Artificial grass &amp; garden design</h3><p>Artificial turf and planting plans that suit the San Diego climate.</p></div>
+      <div class="row" data-reveal><span class="mono">Systems</span><h3>Irrigation, lighting &amp; fences</h3><p>Irrigation, landscape lighting and fencing to finish the job.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <p class="label">How a project runs</p>
+    <h2>You approve the drawing before anything gets dug up</h2>
+    <p class="intro">Projects range from a single patio to a full backyard rebuild. Every one goes through the same three stages.</p>
+    <div class="steps">
+      <div class="step" data-reveal><div class="n">1</div><h3>Site visit</h3><p>We walk the yard with you, measure it, and talk through how you want to use the space.</p></div>
+      <div class="step mark" data-reveal><div class="n">2</div><h3>3D design</h3><p>You get a 3D rendering of the finished yard, and we adjust it until it's right.</p></div>
+      <div class="step" data-reveal><div class="n">3</div><h3>Build</h3><p>Our licensed crew builds what you approved, from the base layers to the final light fixture.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="label">About</p>
+      <h2>Family-owned, building in San Diego since 2011</h2>
+      <p class="intro">Quetzal Landscapes is a family business working out of Kearny Mesa. We take on the structural parts of a yard, such as walls, patios and outdoor rooms, and design them so they look like they were always meant to be there.</p>
+    </div>
+    <div data-reveal>
+      <div class="cred">
+        <div><span>Licence</span><b>CSLB #1082680, C-27 Landscaping</b></div>
+        <div><span>Founded</span><b>2011</b></div>
+        <div><span>Office</span><b>7710 Balboa Ave, Ste 308, San Diego 92111</b></div>
+        <div><span>Recognition</span><b>Best of Houzz 2025</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <p class="label">Reviews</p>
+    <h2>From clients who've lived with the result</h2>
+    <div class="badges" data-reveal>
+      <span class="badge"><b>5.0</b> on Houzz</span>
+      <span class="badge"><b>Best of Houzz</b> 2025</span>
+    </div>
+    <div class="grid">
+      <figure class="rv" data-reveal><p>Client review goes here, quoted with permission.</p><small>Client name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Client review goes here, quoted with permission.</p><small>Client name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Client review goes here, quoted with permission.</p><small>Client name · Neighborhood</small></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <p class="label">Area served</p>
+    <h2>Across San Diego County</h2>
+    <p class="intro">Our office is in Kearny Mesa. These are some of the neighborhoods we regularly build in.</p>
+    <ul class="towns" data-reveal>
+      <li>San Diego<span>HQ · Kearny Mesa</span></li>
+      <li>La Jolla<span>Coastal</span></li>
+      <li>Del Mar<span>Coastal</span></li>
+      <li>Rancho Santa Fe<span>North County</span></li>
+      <li>Coronado<span>Coastal</span></li>
+      <li>Poway<span>Inland</span></li>
+      <li>Point Loma<span>Coastal</span></li>
+      <li>Nearby areas<span>Ask us</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="label">Request a quote</p>
+      <h2>Tell us about the yard</h2>
+      <p class="intro">Send a few lines about the space and what you have in mind. We'll set up a site visit.</p>
+      <div class="lines">
+        <span class="mono">Phone</span><a href="tel:+18582221454">(858) 222-1454</a>
+        <span class="mono">Email</span><a href="mailto:Info@quetzallandscapes.com">Info@quetzallandscapes.com</a>
+        <span class="mono">Office</span><p style="margin-top:6px">7710 Balboa Ave, Ste 308<br>San Diego, CA 92111</p>
+      </div>
+    </div>
+    <form id="quote" novalidate data-reveal>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Project
+        <select name="project"><option>Patio or pavers</option><option>Retaining wall</option><option>Outdoor kitchen</option><option>Fire feature</option><option>Pergola or deck</option><option>Full backyard</option><option>Something else</option></select>
+      </label>
+      <label>About the space<textarea name="notes"></textarea></label>
+      <button class="btn btn-plume" type="submit">Send quote request</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Quetzal Landscapes, Inc. · CSLB #1082680 · San Diego, CA</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();
+  this.querySelector('.form-msg').textContent="This is a concept preview, so the form isn't connected yet. On the live site this would go to Quetzal's inbox.";
+});
+(function(){
+  if(!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  var mm=gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)",function(){
+    if(window.Lenis){
+      var lenis=new Lenis({autoRaf:false,anchors:{offset:-70}});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(t){lenis.raf(t*1000);});
+      gsap.ticker.lagSmoothing(0);
+    }
+    var lines=gsap.utils.toArray(".draw .ln, .draw .flame");
+    lines.forEach(function(el){
+      var len=el.getTotalLength?el.getTotalLength():600;
+      el.style.strokeDasharray=len; el.style.strokeDashoffset=len;
+    });
+    var tl=gsap.timeline({defaults:{ease:"power3.out"}});
+    tl.from("[data-hero]",{y:24,autoAlpha:0,duration:.7,stagger:.12})
+      .to(lines,{strokeDashoffset:0,duration:1.4,stagger:.05,ease:"power2.inOut"},"-=.3")
+      .from(".callouts",{autoAlpha:0,duration:.6},"-=.4");
+    gsap.set("[data-reveal]",{y:22,autoAlpha:0});
+    ScrollTrigger.batch("[data-reveal]",{start:"top 88%",once:true,
+      onEnter:function(els){gsap.to(els,{y:0,autoAlpha:1,duration:.6,stagger:.08,ease:"power2.out"});}});
+  });
+})();
+</script>
+</body>
+</html>

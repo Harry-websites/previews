@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JDM Electric · Santee electrician for EV chargers, panels and repairs</title>
+<meta name="description" content="JDM Electric, a licensed C-10 electrician in Santee serving San Diego. EV charger installs, panel upgrades, new circuits, battery backup and repairs. Call (619) 400-7278.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --bg:#F3F4F6; --surface:#FFFFFF; --ink:#141A2E; --ink-2:#3B4359; --muted:#5D6579;
+    --line:rgba(20,26,46,.10); --deep:#161D36; --deep-2:#212A4A;
+    --charge:#34B377; --charge-ink:#1D7A4D;
+    --r-ctl:10px; --r-card:16px; --ease:cubic-bezier(.2,.7,.2,1);
+    --display:"Red Hat Display",system-ui,sans-serif; --body:"Red Hat Text",system-ui,sans-serif; --mono:"Red Hat Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+  svg{display:block;max-width:100%}
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--charge);outline-offset:3px}
+  .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+  .concept{background:var(--ink);color:#CDD2DE;font-size:13px;text-align:center;padding:6px 16px;font-family:var(--mono)}
+
+  header.nav{position:sticky;top:0;z-index:40;background:rgba(243,244,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:600;font-size:20px;white-space:nowrap}
+  .brand svg{width:28px;height:28px}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;color:var(--ink-2)}
+  .nav ul a{text-decoration:none;transition:color .2s var(--ease)}
+  .nav ul a:hover{color:var(--ink)}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r-ctl);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .15s var(--ease),border-color .2s var(--ease)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:18px;height:18px}
+  .btn-ink{background:var(--ink);color:#fff}
+  .btn-ink:hover{background:#252D48}
+  .btn-charge{background:var(--charge);color:var(--ink)}
+  .btn-charge:hover{background:#45C487}
+  .btn-out{border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+  .btn-out:hover{border-color:var(--ink-2)}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:15px}
+  @media(max-width:599px){.nav .btn .label{display:none}.nav .btn{width:44px;padding:0}}
+  .num{font-family:var(--mono);font-weight:500}
+
+  .hero{padding:56px 0 80px}
+  .hero .wrap{display:grid;gap:48px;align-items:center}
+  .tagline{font-family:var(--mono);font-size:14px;color:var(--charge-ink)}
+  .hero h1{margin-top:16px;font-family:var(--display);font-weight:600;font-size:clamp(42px,6.6vw,78px);line-height:1.02;letter-spacing:-.025em;max-width:14ch}
+  .hero p.lede{margin-top:20px;color:var(--ink-2);max-width:46ch;font-size:clamp(17px,2vw,19px)}
+  .hero .actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .hero .fine{margin-top:16px;font-size:14px;color:var(--muted)}
+  @media(min-width:960px){.hero{padding:72px 0 104px}.hero .wrap{grid-template-columns:1.1fr 1fr;gap:64px}}
+
+  /* charger visual */
+  .unit{background:var(--deep);border-radius:24px;padding:28px;color:#DDE3F0;box-shadow:0 24px 48px -28px rgba(20,26,46,.6)}
+  .unit .top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:13px;color:#9AA4C0}
+  .unit .soc{margin-top:28px;display:flex;align-items:baseline;gap:8px}
+  .unit .soc b{font-family:var(--display);font-weight:500;font-size:80px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+  .unit .soc span{font-size:16px;color:#9AA4C0}
+  .bar{margin-top:20px;height:16px;border-radius:8px;background:var(--deep-2);overflow:hidden}
+  .bar i{display:block;height:100%;width:100%;background:var(--charge);border-radius:8px;transform-origin:left;transform:scaleX(.8)}
+  .unit dl{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);border-radius:12px;overflow:hidden}
+  .unit dl div{background:var(--deep-2);padding:14px 16px}
+  .unit dt{font-size:13px;color:#9AA4C0}
+  .unit dd{font-family:var(--mono);color:#fff;font-size:15px;margin-top:2px}
+  .unit .cap{margin-top:16px;font-size:13px;color:#9AA4C0}
+
+  section{padding:96px 0}
+  .eyebrow{font-family:var(--mono);font-size:14px;color:var(--charge-ink);margin-bottom:12px}
+  h2{font-family:var(--display);font-weight:600;font-size:clamp(34px,4.6vw,52px);line-height:1.06;letter-spacing:-.02em;max-width:18ch}
+  .intro{margin-top:16px;color:var(--ink-2);max-width:58ch}
+
+  .offers{background:var(--deep);color:#DDE3F0;padding:24px 0}
+  .offers ul{list-style:none;display:grid;gap:12px}
+  .offers li{display:flex;gap:12px;align-items:center;font-size:16px}
+  .offers svg{width:18px;height:18px;color:var(--charge);flex:none}
+  @media(min-width:900px){.offers ul{grid-template-columns:repeat(3,1fr)}}
+
+  .svc-grid{margin-top:48px;display:grid;gap:16px}
+  @media(min-width:720px){.svc-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1040px){.svc-grid{grid-template-columns:repeat(6,1fr)}.svc{grid-column:span 2}.svc.wide{grid-column:span 3}}
+  .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:24px}
+  .svc svg{width:24px;height:24px;color:var(--ink-2)}
+  .svc h3{margin-top:16px;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.25}
+  .svc p{margin-top:6px;color:var(--muted);font-size:16px}
+  .svc.wide{background:var(--deep);color:#fff;border-color:transparent}
+  .svc.wide svg{color:var(--charge)}
+  .svc.wide p{color:#AEB7CF}
+
+  .how{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .how .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.how .wrap{grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}}
+  .steps{list-style:none;counter-reset:s;display:grid;gap:0;border-top:1px solid var(--line)}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .steps li::before{content:counter(s);font-family:var(--mono);font-size:14px;color:var(--charge-ink);border:1px solid var(--line);border-radius:8px;width:32px;height:32px;display:grid;place-items:center}
+  .steps h3{font-family:var(--display);font-weight:600;font-size:20px}
+  .steps p{color:var(--muted);font-size:16px}
+
+  .about .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1.2fr 1fr;gap:80px;align-items:start}}
+  .facts{border-top:1px solid var(--line)}
+  .facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .facts dt{color:var(--muted)}
+  .facts dd{font-family:var(--mono);text-align:right}
+
+  .reviews{background:var(--surface);border-top:1px solid var(--line)}
+  .score{display:flex;flex-wrap:wrap;gap:40px;margin-top:32px}
+  .score div{display:flex;align-items:baseline;gap:10px}
+  .score b{font-family:var(--display);font-size:56px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+  .score span{color:var(--ink-2);font-size:15px}
+  .rv-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+  .rv{border:1.5px dashed rgba(20,26,46,.28);border-radius:var(--r-card);padding:24px;background:var(--bg)}
+  .rv .ph{font-family:var(--mono);font-size:12px;color:var(--charge-ink);margin-bottom:10px}
+  .rv p{color:var(--muted);font-size:16px}
+  .rv .who{margin-top:16px;font-size:14px;color:var(--muted);font-family:var(--mono)}
+
+  .area ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .area li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:var(--surface)}
+  .pay{margin-top:40px;font-size:15px;color:var(--muted)}
+  .pay b{color:var(--ink-2);font-weight:600}
+
+  .contact{background:var(--deep);color:#DDE3F0;padding-bottom:128px}
+  .contact h2{color:#fff}.contact .eyebrow{color:var(--charge)}.contact .intro{color:#AEB7CF}
+  .c-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.c-grid{grid-template-columns:1.3fr 1fr 1fr}}
+  .c-item{border:1px solid rgba(255,255,255,.1);background:var(--deep-2);border-radius:var(--r-card);padding:24px}
+  .c-item .lbl{font-size:14px;color:#9AA4C0}
+  .c-item a,.c-item .val{display:block;margin-top:6px;font-size:17px;color:#fff;text-decoration:none}
+  .c-item a:hover{text-decoration:underline}
+  .c-item.big a{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.4vw,38px);font-variant-numeric:tabular-nums}
+  footer{background:var(--ink);color:#99A1B5;font-size:14px;padding:24px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media(min-width:900px){footer{padding-bottom:24px}}
+  .callbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50}
+  .callbar .btn{width:100%;box-shadow:0 8px 24px -8px rgba(20,26,46,.55)}
+  @media(min-width:900px){.callbar{display:none}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="JDM Electric, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#141A2E"/><path d="M18 5l-9 13h6l-2 9 9-13h-6z" fill="#34B377"/></svg>
+      JDM Electric
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li><li><a href="#how">How we work</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-ink" href="tel:+16194007278" aria-label="Call (619) 400-7278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="label num">(619) 400-7278</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1" style="padding-top:56px">
+  <div class="wrap">
+    <div class="copy">
+      <p class="tagline">We aren’t satisfied until you are</p>
+      <h1 id="h1">Your Santee electrician, with the price up front</h1>
+      <p class="lede">EV chargers, panel upgrades, new circuits and repairs for homes across Santee and San Diego. Dominic talks you through more than one option before anything gets replaced.</p>
+      <div class="actions">
+        <a class="btn btn-ink" href="tel:+16194007278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call <span class="num">(619) 400-7278</span></a>
+        <a class="btn btn-out" href="#services">See services</a>
+      </div>
+      <p class="fine">Free phone consultations · Licensed, bonded and insured</p>
+    </div>
+    <figure class="unit" aria-label="Illustration of a home EV charger display">
+      <div class="top"><span>Home charger</span><span>JDM Electric install</span></div>
+      <div class="soc"><b id="soc">80</b><span>% charged</span></div>
+      <div class="bar"><i id="socbar"></i></div>
+      <dl>
+        <div><dt>Circuit</dt><dd>Dedicated</dd></div>
+        <div><dt>Panel</dt><dd>Checked first</dd></div>
+        <div><dt>Backup</dt><dd>Franklin, LG</dd></div>
+        <div><dt>Quote</dt><dd>Up front</dd></div>
+      </dl>
+      <p class="cap">Illustration only</p>
+    </figure>
+  </div>
+</section>
+
+<div class="offers" role="region" aria-label="Discounts">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>10% off for new customers</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>10% off for military</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>10% off for seniors</li>
+  </ul>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 id="svc-h">What we wire, fix and install</h2>
+    <div class="svc-grid">
+      <article class="svc wide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="3" width="10" height="18" rx="2"/><path d="M14 9h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V8l-2-2M8 8l-2 4h4l-2 4"/></svg><h3>EV charger installs</h3><p>Home chargers for Tesla and other EVs, with the panel and circuit checked before we start.</p></article>
+      <article class="svc wide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 9l-2 4h4l-2 4"/></svg><h3>Home battery backup</h3><p>Certified installer for Franklin whole-home and LG Home 8 energy storage systems.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h2M9 11h2M9 15h2M13 7h2M13 11h2M13 15h2"/></svg><h3>Panel and electrical upgrades</h3><p>More capacity for chargers, appliances and additions.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg><h3>New circuits</h3><p>Dedicated circuits for dryers, hot tubs, jacuzzis and other big appliances.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><circle cx="10" cy="10" r=".5"/><circle cx="14" cy="10" r=".5"/><path d="M12 14v2"/></svg><h3>Repairs</h3><p>Breakers that keep tripping, dead outlets and wiring faults found and fixed.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><h3>Lighting</h3><p>New lighting installed and old fixtures upgraded.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h6"/><circle cx="3" cy="7" r="1"/><circle cx="21" cy="17" r="1"/></svg><h3>Wiring</h3><p>New and replacement wiring, done to code.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg><h3>Same-day work</h3><p>Call early and ask about same-day availability.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">How we work</p>
+      <h2 id="how-h">Options first, replacement last</h2>
+      <p class="intro">Not every problem needs a new panel. You get the choices, what each one costs and an honest opinion on which makes sense.</p>
+    </div>
+    <ol class="steps">
+      <li><div><h3>Call for a free consultation</h3><p>Describe what’s going on and get a sense of the fix over the phone.</p></div></li>
+      <li><div><h3>Get your options and prices</h3><p>More than one way to solve it, each priced up front.</p></div></li>
+      <li><div><h3>Pick one, and we do the work</h3><p>Licensed, bonded and insured.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-h">A small Santee crew, 22 years in</h2>
+      <p class="intro">JDM Electric is run by Dominic, a licensed C-10 electrical contractor, with a team of four. After 22 years in business, the approach is simple: up-front pricing, honest advice and more than one way to solve the problem.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Owner</dt><dd>Dominic</dd></div>
+      <div><dt>License</dt><dd>CA C-10</dd></div>
+      <div><dt>Coverage</dt><dd>Licensed, bonded, insured</dd></div>
+      <div><dt>In business</dt><dd>22 years</dd></div>
+      <div><dt>Team</dt><dd>4 people</dd></div>
+      <div><dt>Thumbtack</dt><dd>Top Pro 2022, hired 71 times</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2 id="rv-h">What customers say</h2>
+    <div class="score">
+      <div><b>4.9</b><span>on Thumbtack<br>43 reviews, 96% five-star</span></div>
+    </div>
+    <p class="intro">Customers mention fast responses, same-day work, honest advice and reasonable, clear pricing.</p>
+    <div class="rv-grid">
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A Thumbtack review about an EV charger install, quoted with permission.</p><figcaption class="who">Reviewer name · Thumbtack</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a same-day or emergency call.</p><figcaption class="who">Reviewer name · Thumbtack</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a panel upgrade or new circuit.</p><figcaption class="who">Reviewer name · Yelp</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <p class="eyebrow">Area served</p>
+    <h2 id="area-h">Santee and San Diego</h2>
+    <p class="intro">Based in Santee, working across San Diego. Call to check your address.</p>
+    <ul><li>Santee</li><li>San Diego</li><li>Santee 92071</li></ul>
+    <p class="pay"><b>Payment:</b> credit card, cash, check, Apple Pay, Google Pay, Samsung Pay, Venmo, Zelle and Cash App.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="ct-h">Call for a free consultation</h2>
+    <p class="intro">Call for current hours and the next opening.</p>
+    <div class="c-grid">
+      <div class="c-item big"><span class="lbl">Phone</span><a href="tel:+16194007278">(619) 400-7278</a></div>
+      <div class="c-item"><span class="lbl">Based in</span><span class="val">Santee, CA 92071</span></div>
+      <div class="c-item"><span class="lbl">Discounts</span><span class="val">10% off for new customers, military and seniors</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 JDM Electric · CA C-10 electrical contractor</span><span>Concept preview by Harry, not the official site</span></div></footer>
+<div class="callbar"><a class="btn btn-charge" href="tel:+16194007278"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (619) 400-7278</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap||!window.ScrollTrigger)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  var mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',function(){
+    gsap.from('.hero .copy > *',{y:16,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.07});
+    // the charger fills from 20% to 80% once on load
+    var soc=document.getElementById('soc'),s={v:20};
+    gsap.fromTo('#socbar',{scaleX:.2},{scaleX:.8,duration:1.6,ease:'power2.out',delay:.3});
+    gsap.to(s,{v:80,duration:1.6,ease:'power2.out',delay:.3,onUpdate:function(){soc.textContent=Math.round(s.v)}});
+    ScrollTrigger.batch('.svc, .steps li, .rv, .c-item',{start:'top 88%',once:true,onEnter:function(els){gsap.from(els,{y:16,autoAlpha:0,duration:.5,ease:'power3.out',stagger:.05})}});
+  });
+});
+</script>
+</body>
+</html>

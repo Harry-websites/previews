@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RJC Plumbing · 24-hour plumber in City Heights, San Diego</title>
+<meta name="description" content="RJC Plumbing, 3069 54th St, San Diego 92105. Open 24 hours for clogs, leaks, backups and water heaters. Call (619) 255-0425.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --chalk:#F4F3EE; --paper:#FFFFFF; --ink:#101828; --ink-2:#3A4356; --muted:#5B6476;
+    --line:rgba(16,24,40,.12); --cobalt:#1F3D8F; --cobalt-2:#2A4BA3; --night:#142A66;
+    --signal:#F6C343; --signal-ink:#7A5800;
+    --r-ctl:8px; --r-card:12px; --ease:cubic-bezier(.2,.7,.2,1);
+    --display:"Archivo",system-ui,sans-serif; --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--chalk)}
+  svg{display:block}
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .concept{background:var(--ink);color:#D0D5DF;font-size:13px;text-align:center;padding:6px 16px}
+
+  .d{font-family:var(--display);font-stretch:72%;font-weight:600;letter-spacing:-.01em;line-height:.98}
+
+  header.nav{position:sticky;top:0;z-index:40;background:var(--cobalt);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand .mark{font-family:var(--display);font-stretch:62%;font-weight:600;font-size:22px;background:var(--signal);color:var(--ink);padding:2px 8px;border-radius:6px;line-height:1.2}
+  .brand .name{font-family:var(--display);font-stretch:100%;font-weight:500;font-size:18px}
+  .nav ul{display:none;list-style:none;gap:24px;font-size:15px}
+  .nav ul a{text-decoration:none;opacity:.85;transition:opacity .2s var(--ease)}
+  .nav ul a:hover{opacity:1}
+  @media(min-width:880px){.nav ul{display:flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:var(--r-ctl);font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .15s var(--ease)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px;height:20px}
+  .btn-signal{background:var(--signal);color:var(--ink)}
+  .btn-signal:hover{background:#FFD267}
+  .btn-line{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-line:hover{border-color:#fff}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:15px}
+
+  .hero{background:var(--cobalt);color:#fff;padding:56px 0 72px;overflow:hidden}
+  .hero .wrap{display:grid;gap:48px;align-items:center}
+  .open{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:#DCE3F5;border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px}
+  .open i{width:8px;height:8px;border-radius:50%;background:var(--signal);display:block}
+  .hero h1{margin-top:20px;font-size:clamp(56px,10vw,112px);text-transform:none}
+  .hero h1 span{color:var(--signal)}
+  .hero p.lede{margin-top:20px;max-width:40ch;color:#DCE3F5;font-size:clamp(17px,2vw,19px)}
+  .hero .actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .dial{width:min(420px,100%);margin-inline:auto;aspect-ratio:1}
+  .dial-cap{text-align:center;margin-top:16px;color:#DCE3F5;font-size:15px;font-variant-numeric:tabular-nums}
+  @media(min-width:900px){.hero{padding:80px 0 96px}.hero .wrap{grid-template-columns:1.15fr 1fr}}
+
+  section{padding:88px 0}
+  .kicker{font-size:15px;font-weight:700;color:var(--cobalt);margin-bottom:12px}
+  h2{font-size:clamp(40px,6vw,64px)}
+  .intro{margin-top:16px;color:var(--ink-2);max-width:56ch}
+
+  .svc-list{margin-top:40px;list-style:none;border-top:2px solid var(--ink)}
+  .svc-list li{display:grid;grid-template-columns:28px 1fr;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .svc-list svg{width:24px;height:24px;color:var(--cobalt);grid-row:span 2;margin-top:4px}
+  .svc-list h3{font-family:var(--display);font-stretch:85%;font-weight:600;font-size:24px;line-height:1.2}
+  .svc-list p{color:var(--muted);font-size:16px}
+  @media(min-width:880px){.svc-list li{grid-template-columns:28px 320px 1fr;align-items:baseline}.svc-list svg{grid-row:auto}.svc-list p{margin-top:0}}
+
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;gap:40px}
+  .note{border-left:4px solid var(--signal);background:var(--chalk);padding:20px 24px;border-radius:0 var(--r-card) var(--r-card) 0}
+  .note b{display:block;font-family:var(--display);font-stretch:85%;font-size:20px;margin-bottom:6px}
+  .note p{color:var(--ink-2);font-size:16px}
+  @media(min-width:880px){.about .wrap{grid-template-columns:1.2fr 1fr;gap:72px;align-items:center}}
+
+  .rv-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+  .rv-head p{color:var(--ink-2);max-width:44ch}
+  .rv-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:880px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+  .rv{border:1.5px dashed rgba(16,24,40,.3);border-radius:var(--r-card);padding:24px;background:rgba(255,255,255,.5)}
+  .rv .ph{font-size:13px;font-weight:700;color:var(--signal-ink);margin-bottom:10px}
+  .rv p{color:var(--muted);font-size:16px}
+  .rv .who{margin-top:16px;font-size:14px;color:var(--muted)}
+
+  .area{background:var(--night);color:#fff}
+  .area .kicker{color:var(--signal)}
+  .area .intro{color:#C9D3EE}
+  .area .wrap{display:grid;gap:40px;align-items:center}
+  .addr{font-family:var(--display);font-stretch:85%;font-weight:500;font-size:clamp(28px,3.4vw,36px);line-height:1.2}
+  .addr small{display:block;font-family:var(--body);font-size:15px;color:#C9D3EE;margin-top:8px;font-stretch:100%}
+  .area .map{border-radius:var(--r-card);overflow:hidden;background:var(--cobalt);aspect-ratio:4/3}
+  @media(min-width:880px){.area .wrap{grid-template-columns:1fr 1fr;gap:64px}}
+
+  .contact{padding-bottom:120px}
+  .big-call{display:block;margin-top:32px;text-decoration:none;background:var(--signal);color:var(--ink);border-radius:var(--r-card);padding:28px 24px;transition:background-color .2s var(--ease)}
+  .big-call:hover{background:#FFD267}
+  .big-call span{display:block;font-size:16px;font-weight:700}
+  .big-call b{display:block;font-family:var(--display);font-stretch:72%;font-weight:600;font-size:clamp(40px,11vw,96px);line-height:1;margin-top:8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .c-meta{margin-top:24px;display:grid;gap:16px;color:var(--ink-2)}
+  @media(min-width:720px){.c-meta{grid-template-columns:repeat(3,1fr)}}
+  .c-meta div{border-top:1px solid var(--line);padding-top:12px}
+  .c-meta dt{font-size:14px;color:var(--muted)}
+
+  footer{background:var(--ink);color:#9AA3B5;font-size:14px;padding:24px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media(min-width:880px){footer{padding-bottom:24px}}
+  .callbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50}
+  .callbar .btn{width:100%;box-shadow:0 8px 24px -8px rgba(16,24,40,.55)}
+  @media(min-width:880px){.callbar{display:none}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="RJC Plumbing, home"><span class="mark">RJC</span><span class="name">Plumbing</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Area</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-signal" href="tel:+16192550425" aria-label="Call (619) 255-0425">Call now</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="copy">
+      <span class="open"><i aria-hidden="true"></i>Open 24 hours, every day</span>
+      <h1 id="h1" class="d">Clogged, leaking or backed up? <span>We pick up.</span></h1>
+      <p class="lede">RJC Plumbing fixes homes across City Heights and San Diego at any hour, from emergency sink backups to water heaters and kitchen and bath installs.</p>
+      <div class="actions">
+        <a class="btn btn-signal" href="tel:+16192550425"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(619) 255-0425</a>
+        <a class="btn btn-line" href="#services">See services</a>
+      </div>
+    </div>
+    <figure>
+      <svg class="dial" viewBox="0 0 400 400" role="img" aria-labelledby="dial-t">
+        <title id="dial-t">A 24-hour clock. RJC Plumbing is open at every hour.</title>
+        <circle cx="200" cy="200" r="190" fill="#142A66"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#F6C343" stroke-width="22"/>
+        <g id="ticks"></g>
+        <g id="hand">
+          <line x1="200" y1="200" x2="200" y2="84" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="200" cy="84" r="9" fill="#fff"/>
+        </g>
+        <circle cx="200" cy="200" r="12" fill="#fff"/>
+      </svg>
+      <figcaption class="dial-cap" id="nowcap">Every hour of the day</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2 id="svc-h" class="d">What we fix</h2>
+    <ul class="svc-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg><h3>Emergency clogs, leaks and backups</h3><p>Sinks, toilets and drains that won’t clear, and water where it shouldn’t be. Day or night.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15c0-1.5 2-2 2-4 0 2 2 2.5 2 4a2 2 0 0 1-4 0z"/></svg><h3>Water heaters</h3><p>No hot water? Repairs and replacements to get it running again.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 10V6a3 3 0 0 1 6 0M4 10h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM9 18l-1 3M15 18l1 3"/></svg><h3>Kitchen and bath</h3><p>Installs and upgrades for sinks, faucets, toilets and showers.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-6h4v6"/></svg><h3>Residential plumbing</h3><p>Everyday repairs and maintenance for houses and apartments.</p></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 21V9h6v12M10 13h10v8M14 13V5h4v8M3 21h18"/></svg><h3>New construction</h3><p>Plumbing for new builds and additions, roughed in and finished.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <p class="kicker">About</p>
+      <h2 id="about-h" class="d">A local shop on 54th Street</h2>
+      <p class="intro">RJC Plumbing works out of 3069 54th St in City Heights. The phone is answered around the clock, including evenings and weekends, so a backed-up sink at midnight doesn’t have to wait until morning.</p>
+    </div>
+    <div class="note">
+      <b>The San Diego RJC Plumbing</b>
+      <p>There’s an unrelated company with the same name in Maine. This is RJC Plumbing in San Diego, CA 92105, reachable at (619) 255-0425.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <div class="rv-head">
+      <div><p class="kicker">Reviews</p><h2 id="rv-h" class="d">From the neighbors</h2></div>
+      <p>On Yelp, customers say we answer evening and weekend calls and fix water heaters and sink backups quickly.</p>
+    </div>
+    <div class="rv-grid">
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A customer review from Yelp, quoted with permission.</p><figcaption class="who">Reviewer name · Yelp</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a late-night or weekend call.</p><figcaption class="who">Reviewer name · Yelp</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a water heater repair.</p><figcaption class="who">Reviewer name · Yelp</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Area served</p>
+      <h2 id="area-h" class="d">City Heights and around</h2>
+      <p class="intro">Based on 54th Street, serving City Heights, Rolando and the surrounding San Diego neighborhoods. Not sure if you’re in range? Call and ask.</p>
+      <p class="addr" style="margin-top:32px">3069 54th St, Ste 1<small>San Diego, CA 92105</small></p>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 400 300" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="300" fill="#1F3D8F"/>
+        <g stroke="#3A5BB5" stroke-width="2">
+          <path d="M0 60h400M0 120h400M0 180h400M0 240h400"/><path d="M60 0v300M140 0v300M220 0v300M300 0v300M370 0v300"/>
+        </g>
+        <path d="M220 0v300" stroke="#6B86D0" stroke-width="6"/>
+        <g font-family="Atkinson Hyperlegible, sans-serif" font-size="13" fill="#DCE3F5">
+          <text x="228" y="290">54th St</text>
+        </g>
+        <circle cx="220" cy="170" r="14" fill="#F6C343"/><circle cx="220" cy="170" r="5" fill="#101828"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2 id="ct-h" class="d">Call any hour</h2>
+    <a class="big-call" href="tel:+16192550425"><span>Tap to call RJC Plumbing</span><b>(619) 255-0425</b></a>
+    <dl class="c-meta">
+      <div><dt>Hours</dt><dd>Open 24 hours</dd></div>
+      <div><dt>Address</dt><dd>3069 54th St, Ste 1, San Diego 92105</dd></div>
+      <div><dt>Best way to reach us</dt><dd>Phone, day or night</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 RJC Plumbing, San Diego</span><span>Concept preview by Harry, not the official site</span></div></footer>
+<div class="callbar"><a class="btn btn-signal" href="tel:+16192550425"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 24/7 · (619) 255-0425</a></div>
+
+<script>
+// 24-hour dial ticks and live San Diego time
+(function(){
+  var g=document.getElementById('ticks'), ns='http://www.w3.org/2000/svg';
+  for(var h=0;h<24;h++){
+    var a=h/24*Math.PI*2, major=h%6===0, r1=major?112:120, r2=130;
+    var l=document.createElementNS(ns,'line');
+    l.setAttribute('x1',200+Math.sin(a)*r1);l.setAttribute('y1',200-Math.cos(a)*r1);
+    l.setAttribute('x2',200+Math.sin(a)*r2);l.setAttribute('y2',200-Math.cos(a)*r2);
+    l.setAttribute('stroke','#DCE3F5');l.setAttribute('stroke-width',major?4:2);l.setAttribute('stroke-linecap','round');
+    g.appendChild(l);
+    if(major){var t=document.createElementNS(ns,'text');t.setAttribute('x',200+Math.sin(a)*92);t.setAttribute('y',200-Math.cos(a)*92+6);
+      t.setAttribute('text-anchor','middle');t.setAttribute('fill','#DCE3F5');t.setAttribute('font-size','16');t.setAttribute('font-family','Atkinson Hyperlegible, sans-serif');
+      t.textContent=String(h).padStart(2,'0');g.appendChild(t);}
+  }
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var hh=+parts.find(function(p){return p.type==='hour'}).value%24, mm=+parts.find(function(p){return p.type==='minute'}).value;
+    window.__dialDeg=(hh+mm/60)/24*360;
+    document.getElementById('hand').setAttribute('transform','rotate('+window.__dialDeg+' 200 200)');
+    var nice=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'}).format(new Date());
+    document.getElementById('nowcap').textContent='It’s '+nice+' in San Diego, and we’re open';
+  }catch(e){}
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap||!window.ScrollTrigger)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  var mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',function(){
+    var hand=document.getElementById('hand'),dial={d:0};
+    var tl=gsap.timeline({defaults:{ease:'power3.out'}});
+    tl.from('.hero .copy > *',{y:16,autoAlpha:0,duration:.6,stagger:.07})
+      .fromTo(dial,{d:0},{d:window.__dialDeg||0,duration:1.1,ease:'power2.inOut',onUpdate:function(){hand.setAttribute('transform','rotate('+dial.d+' 200 200)')}},.2);
+    ScrollTrigger.batch('.svc-list li, .rv, .big-call',{start:'top 88%',once:true,onEnter:function(els){gsap.from(els,{y:16,autoAlpha:0,duration:.5,ease:'power3.out',stagger:.05})}});
+  });
+});
+</script>
+</body>
+</html>

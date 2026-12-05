@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapp Electric · Family electricians in San Diego since 1978</title>
+<meta name="description" content="Zapp Electric, Inc. Family-owned, third-generation electricians serving San Diego since 1978. Panels, outlets, lighting, ceiling fans and wiring. Call (888) 430-9277.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;600&family=Chivo+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --steel:#E4E6E8; --plate:#F4F5F6; --white:#FFFFFF; --ink:#1A1D21; --ink-2:#40454D; --muted:#5F656E;
+    --line:rgba(26,29,33,.12); --gun:#2A2E34; --gun-2:#353A42;
+    --red:#C7361F; --red-ink:#A62B17;
+    --r-ctl:8px; --r-card:12px; --ease:cubic-bezier(.2,.7,.2,1);
+    --sans:"Chivo",system-ui,sans-serif; --mono:"Chivo Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--steel);-webkit-font-smoothing:antialiased}
+  svg{display:block;max-width:100%}
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+  .concept{background:var(--ink);color:#CFD3D8;font-size:13px;text-align:center;padding:6px 16px;font-family:var(--mono)}
+
+  header.nav{position:sticky;top:0;z-index:40;background:rgba(228,230,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:20px;letter-spacing:-.01em;white-space:nowrap}
+  .brand small{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:400}
+  .brand svg{width:28px;height:28px}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;color:var(--ink-2)}
+  .nav ul a{text-decoration:none;transition:color .2s var(--ease)}
+  .nav ul a:hover{color:var(--ink)}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r-ctl);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .15s var(--ease),border-color .2s var(--ease)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:18px;height:18px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:#B02E19}
+  .btn-out{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-out:hover{background:rgba(26,29,33,.05)}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:15px}
+  @media(max-width:599px){.nav .btn .label{display:none}.nav .btn{width:44px;padding:0}.brand small{display:none}}
+  .num{font-family:var(--mono);font-weight:500}
+
+  .hero{padding:56px 0 80px}
+  .hero .wrap{display:grid;gap:48px;align-items:center}
+  .since{font-family:var(--mono);font-size:14px;color:var(--red-ink)}
+  .hero h1{margin-top:16px;font-weight:600;font-size:clamp(42px,6.4vw,76px);line-height:1.02;letter-spacing:-.03em;max-width:14ch}
+  .hero p.lede{margin-top:20px;color:var(--ink-2);max-width:46ch;font-size:clamp(17px,2vw,19px)}
+  .hero .actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .hero .fine{margin-top:16px;font-size:14px;color:var(--muted)}
+  @media(min-width:960px){.hero{padding:72px 0 104px}.hero .wrap{grid-template-columns:1.05fr 1fr;gap:64px}}
+
+  /* breaker panel */
+  .panel{background:linear-gradient(180deg,#D3D6DA,#C4C8CD);border-radius:16px;padding:20px;box-shadow:0 24px 48px -28px rgba(26,29,33,.55),inset 0 1px 0 rgba(255,255,255,.6)}
+  .panel .door{background:var(--gun);border-radius:10px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .brk{display:flex;align-items:center;gap:10px;background:var(--gun-2);border-radius:6px;padding:10px;min-height:52px}
+  .sw{position:relative;width:22px;height:34px;border-radius:4px;background:#1C1F23;flex:none}
+  .sw i{position:absolute;left:3px;right:3px;height:14px;border-radius:3px;background:#E9EBEE;top:17px;transition:top .2s var(--ease)}
+  .brk.on .sw i{top:3px}
+  .brk span{font-family:var(--mono);font-size:12px;line-height:1.3;color:#C9CED5}
+  .brk b{display:block;color:#fff;font-weight:500;font-size:12px}
+  .panel .label{margin-top:14px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:#4A5059}
+  .panel .label em{font-style:normal;color:var(--red-ink)}
+  @media(min-width:600px){.brk span{font-size:13px}.brk b{font-size:13px}}
+
+  section{padding:96px 0}
+  .eyebrow{font-family:var(--mono);font-size:14px;color:var(--red-ink);margin-bottom:12px}
+  h2{font-weight:600;font-size:clamp(34px,4.6vw,52px);line-height:1.06;letter-spacing:-.025em;max-width:18ch}
+  .intro{margin-top:16px;color:var(--ink-2);max-width:58ch}
+
+  .strip{background:var(--gun);color:#D7DBE0}
+  .strip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08)}
+  .strip li{background:var(--gun);padding:20px 16px}
+  .strip b{display:block;font-weight:500;font-size:26px;color:#fff;line-height:1.15;font-variant-numeric:tabular-nums}
+  .strip span{font-size:14px;color:#A3AAB4}
+  @media(min-width:900px){.strip ul{grid-template-columns:repeat(4,1fr)}.strip li{padding:28px 24px}}
+
+  /* directory */
+  .dir{margin-top:48px;background:var(--plate);border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
+  .dir-head{display:flex;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:13px;color:var(--muted);background:var(--white)}
+  .dir ol{list-style:none;display:grid}
+  .dir li{display:grid;grid-template-columns:40px 1fr;gap:4px 16px;padding:18px 20px;border-bottom:1px solid var(--line)}
+  .dir li .c{font-family:var(--mono);font-size:14px;color:var(--red-ink);padding-top:3px}
+  .dir h3{font-weight:500;font-size:20px;line-height:1.3}
+  .dir p{grid-column:2;color:var(--muted);font-size:16px}
+  @media(min-width:900px){.dir ol{grid-template-columns:1fr 1fr}.dir li:nth-child(odd){border-right:1px solid var(--line)}}
+
+  .about{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1.2fr 1fr;gap:80px;align-items:start}}
+  .facts{border-top:1px solid var(--line)}
+  .facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .facts dt{color:var(--muted)}
+  .facts dd{font-family:var(--mono);text-align:right}
+
+  .rv-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+  .rv{border:1.5px dashed rgba(26,29,33,.3);border-radius:var(--r-card);padding:24px;background:rgba(255,255,255,.5)}
+  .rv .ph{font-family:var(--mono);font-size:12px;color:var(--red-ink);margin-bottom:10px}
+  .rv p{color:var(--muted);font-size:16px}
+  .rv .who{margin-top:16px;font-size:14px;color:var(--muted);font-family:var(--mono)}
+
+  .area{background:var(--plate);border-top:1px solid var(--line)}
+  .area ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .area li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:var(--white)}
+
+  .contact{background:var(--gun);color:#D7DBE0;padding-bottom:128px}
+  .contact h2{color:#fff}.contact .eyebrow{color:#F08A77}.contact .intro{color:#A3AAB4}
+  .c-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.c-grid{grid-template-columns:1.3fr 1fr 1fr}}
+  .c-item{border:1px solid rgba(255,255,255,.1);background:var(--gun-2);border-radius:var(--r-card);padding:24px}
+  .c-item .lbl{font-size:14px;color:#A3AAB4}
+  .c-item a,.c-item .val{display:block;margin-top:6px;font-size:17px;color:#fff;text-decoration:none}
+  .c-item a:hover{text-decoration:underline}
+  .c-item.big a{font-weight:600;font-size:clamp(30px,3.4vw,38px);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  footer{background:var(--ink);color:#9AA0A8;font-size:14px;padding:24px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media(min-width:900px){footer{padding-bottom:24px}}
+  .callbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50}
+  .callbar .btn{width:100%;box-shadow:0 8px 24px -8px rgba(26,29,33,.55)}
+  @media(min-width:900px){.callbar{display:none}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Zapp Electric, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#2A2E34"/><rect x="11" y="6" width="10" height="20" rx="2" fill="#1C1F23"/><rect x="13" y="8" width="6" height="8" rx="1.5" fill="#C7361F"/></svg>
+      Zapp Electric <small>since 1978</small>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#area">Area</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-red" href="tel:+18884309277" aria-label="Call (888) 430-9277"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="label num">(888) 430-9277</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1" style="padding-top:56px">
+  <div class="wrap">
+    <div class="copy">
+      <p class="since">Family owned and operated since 1978</p>
+      <h1 id="h1">Three generations wiring San Diego homes</h1>
+      <p class="lede">Zapp Electric handles panels, outlets, lighting, fans and wiring for homes and businesses, from a family shop on Twain Avenue in Grantville.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="tel:+18884309277"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call <span class="num">(888) 430-9277</span></a>
+        <a class="btn btn-out" href="#services">See services</a>
+      </div>
+      <p class="fine">CA license #897958 · Fully insured</p>
+    </div>
+    <figure class="panel" aria-label="Illustration of a breaker panel with each circuit labeled as one of Zapp Electric’s services">
+      <div class="door">
+        <div class="brk"><div class="sw"><i></i></div><span><b>Panels</b>upgrade, repair</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Outlets</b>switches</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Lighting</b>recessed</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Fans</b>ceiling</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Wiring</b>new, repair</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Smoke</b>detectors</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Thermostats</b>install</span></div>
+        <div class="brk"><div class="sw"><i></i></div><span><b>Commercial</b>shops, offices</span></div>
+      </div>
+      <figcaption class="label"><span>Zapp Electric, Inc.</span><em>Est. 1978</em></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip">
+  <ul class="wrap" style="width:100%;max-width:none">
+    <li><b>1978</b><span>Serving San Diego since</span></li>
+    <li><b>3rd gen</b><span>Electrician in the family</span></li>
+    <li><b>#897958</b><span>CA contractor license</span></li>
+    <li><b>Insured</b><span>Fully insured</span></li>
+  </ul>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 id="svc-h">Every circuit in the house</h2>
+    <p class="intro">Residential and commercial electrical work, from a single outlet to a new breaker panel.</p>
+    <div class="dir">
+      <div class="dir-head"><span>Panel directory</span><span>Zapp Electric</span></div>
+      <ol>
+        <li><span class="c">01</span><h3>Breaker panels and fuse boxes</h3><p>Repairs and upgrades, including replacing old fuse boxes.</p></li>
+        <li><span class="c">02</span><h3>Switches and outlets</h3><p>New installs and repairs for switches and outlets that don’t work.</p></li>
+        <li><span class="c">03</span><h3>Lighting</h3><p>Light fixtures installed, including recessed lighting.</p></li>
+        <li><span class="c">04</span><h3>Ceiling fans</h3><p>Fan installation, with or without lights.</p></li>
+        <li><span class="c">05</span><h3>Wiring</h3><p>New wiring and repairs to existing wiring.</p></li>
+        <li><span class="c">06</span><h3>Smoke detectors</h3><p>Smoke detectors installed and replaced.</p></li>
+        <li><span class="c">07</span><h3>Thermostats</h3><p>Thermostat installation and repair.</p></li>
+        <li><span class="c">08</span><h3>Commercial work</h3><p>Electrical service for shops and offices.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-h">A family business since 1978</h2>
+      <p class="intro">Zapp Electric, Inc. has served San Diego since 1978. It’s family owned and operated, and today’s electrician is the third generation in the trade. The shop is at 4401 Twain Avenue in Grantville, close to Allied Gardens, and the company is licensed with the CSLB and fully insured.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Serving San Diego since</dt><dd>1978</dd></div>
+      <div><dt>Ownership</dt><dd>Family owned</dd></div>
+      <div><dt>Generation</dt><dd>Third</dd></div>
+      <div><dt>License</dt><dd>CA #897958</dd></div>
+      <div><dt>Insurance</dt><dd>Fully insured</dd></div>
+      <div><dt>Work</dt><dd>Residential, commercial</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2 id="rv-h">Worked with us? Tell your neighbors</h2>
+    <p class="intro">We’re starting to collect reviews online. If we’ve done work for you, a short review helps other San Diego homeowners find a local family electrician.</p>
+    <div class="rv-grid">
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>The first customer review will appear here, quoted with permission.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a panel upgrade or rewiring job.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about lighting or a ceiling fan install.</p><figcaption class="who">Reviewer name · Houzz</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <p class="eyebrow">Area served</p>
+    <h2 id="area-h">Grantville, Allied Gardens and San Diego</h2>
+    <p class="intro">Based in 92120 and working across San Diego, including La Mesa. Call to check your address.</p>
+    <ul><li>Grantville</li><li>Allied Gardens</li><li>La Mesa</li><li>San Diego</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="ct-h">Call Zapp Electric</h2>
+    <p class="intro">Weekdays 8am to 5pm, closed Saturday. Call to confirm hours.</p>
+    <div class="c-grid">
+      <div class="c-item big"><span class="lbl">Phone</span><a href="tel:+18884309277">(888) 430-9277</a></div>
+      <div class="c-item"><span class="lbl">Shop</span><span class="val">4401 Twain Ave, Suite 4, San Diego 92120</span></div>
+      <div class="c-item"><span class="lbl">Hours</span><span class="val">Mon to Fri, 8am to 5pm</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Zapp Electric, Inc. · CA license #897958</span><span>Concept preview by Harry, not the official site</span></div></footer>
+<div class="callbar"><a class="btn btn-red" href="tel:+18884309277"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (888) 430-9277</a></div>
+
+<script>
+// without JS animation, breakers simply show "on"
+document.querySelectorAll('.brk').forEach(function(b){b.classList.add('on')});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap||!window.ScrollTrigger)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  var mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',function(){
+    gsap.from('.hero .copy > *',{y:16,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.07});
+    // breakers flip on one by one
+    var brks=gsap.utils.toArray('.brk');
+    brks.forEach(function(b){b.classList.remove('on')});
+    brks.forEach(function(b,i){gsap.delayedCall(.5+i*.12,function(){b.classList.add('on')})});
+    ScrollTrigger.batch('.dir li, .rv, .c-item',{start:'top 90%',once:true,onEnter:function(els){gsap.from(els,{y:12,autoAlpha:0,duration:.45,ease:'power3.out',stagger:.04})}});
+  });
+});
+</script>
+</body>
+</html>

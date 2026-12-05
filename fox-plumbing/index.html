@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox Plumbing · Third-generation, veteran-owned plumbers in Kearny Mesa, San Diego</title>
+<meta name="description" content="Fox Plumbing, run by third-generation plumber Steve Fox since 1992. Water heaters, slab leaks, gas lines, video inspection and 24/7 emergency service. Call 619-286-6325.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600&family=Karla:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --sage:#ECEFE9; --paper:#F8F9F6; --ink:#17201D; --ink-2:#3C4843; --muted:#5D6964;
+    --line:rgba(23,32,29,.12); --spruce:#1E3B33; --spruce-2:#27493F; --brass:#C9A24E; --brass-ink:#7A5B1C;
+    --r-ctl:8px; --r-card:14px; --ease:cubic-bezier(.2,.7,.2,1);
+    --display:"Zilla Slab",Georgia,serif; --body:"Karla",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--sage);-webkit-font-smoothing:antialiased}
+  svg{display:block;max-width:100%}
+  a{color:inherit}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+  .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+  .concept{background:var(--ink);color:#CBD3CF;font-size:13px;text-align:center;padding:6px 16px;font-family:var(--mono)}
+
+  header.nav{position:sticky;top:0;z-index:40;background:rgba(236,239,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:600;font-size:22px}
+  .brand svg{width:30px;height:30px}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;color:var(--ink-2)}
+  .nav ul a{text-decoration:none;transition:color .2s var(--ease)}
+  .nav ul a:hover{color:var(--ink)}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r-ctl);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .15s var(--ease),border-color .2s var(--ease)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:18px;height:18px}
+  .btn-spruce{background:var(--spruce);color:#fff}
+  .btn-spruce:hover{background:var(--spruce-2)}
+  .btn-brass{background:var(--brass);color:var(--ink)}
+  .btn-brass:hover{background:#D6B263}
+  .btn-out{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-out:hover{background:rgba(23,32,29,.05)}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:15px}
+  .brand{white-space:nowrap}
+  @media(max-width:599px){.nav .btn .num{display:none}.nav .btn{width:44px;padding:0}.coupon{grid-template-columns:1fr;gap:12px}}
+  .num{font-family:var(--mono);font-weight:500}
+
+  .hero{padding:56px 0 72px}
+  .hero .wrap{display:grid;gap:48px;align-items:center}
+  .badges{display:flex;flex-wrap:wrap;gap:8px}
+  .badge{font-family:var(--mono);font-size:13px;color:var(--ink-2);border:1px solid var(--line);background:var(--paper);padding:4px 10px;border-radius:6px}
+  .hero h1{margin-top:24px;font-family:var(--display);font-weight:600;font-size:clamp(44px,7vw,84px);line-height:1;letter-spacing:-.015em;max-width:13ch}
+  .hero p.lede{margin-top:20px;color:var(--ink-2);max-width:46ch;font-size:clamp(17px,2vw,19px)}
+  .hero .actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .plate{background:var(--spruce);border-radius:var(--r-card);padding:16px;box-shadow:0 20px 40px -24px rgba(23,32,29,.6)}
+  .plate svg{width:100%;height:auto}
+  .plate figcaption{font-family:var(--mono);font-size:12px;color:#9FB5AC;display:flex;justify-content:space-between;padding:8px 4px 0}
+  @media(min-width:960px){.hero{padding:80px 0 104px}.hero .wrap{grid-template-columns:1.1fr 1fr;gap:64px}}
+
+  section{padding:96px 0}
+  .eyebrow{font-family:var(--mono);font-size:14px;color:var(--brass-ink);margin-bottom:12px}
+  h2{font-family:var(--display);font-weight:600;font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.01em;max-width:18ch}
+  .intro{margin-top:16px;color:var(--ink-2);max-width:58ch}
+
+  /* family line */
+  .family{background:var(--spruce);color:#E3EAE6}
+  .family h2{color:#fff}
+  .family .eyebrow{color:var(--brass)}
+  .family .intro{color:#B7C8C0}
+  .tl{position:relative;margin-top:56px;display:grid;gap:40px;padding-left:32px}
+  .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:rgba(255,255,255,.14)}
+  .tl .rail{position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--brass);transform-origin:top;}
+  .tl .st{position:relative}
+  .tl .st::before{content:"";position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--spruce);border:2px solid var(--brass)}
+  .tl .when{font-family:var(--mono);font-size:14px;color:var(--brass)}
+  .tl h3{font-family:var(--display);font-weight:500;font-size:26px;color:#fff;margin-top:4px}
+  .tl p{color:#B7C8C0;max-width:40ch;margin-top:4px}
+  @media(min-width:900px){
+    .tl{grid-template-columns:repeat(4,1fr);padding-left:0;padding-top:40px;gap:32px}
+    .tl::before,.tl .rail{left:0;right:0;top:7px;bottom:auto;width:auto;height:2px}
+    .tl .rail{transform-origin:left}
+    .tl .st::before{left:0;top:-40px}
+  }
+
+  /* services */
+  .svc-grid{margin-top:48px;display:grid;gap:16px}
+  @media(min-width:720px){.svc-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-card);padding:24px}
+  .svc svg{width:24px;height:24px;color:var(--spruce)}
+  .svc h3{margin-top:16px;font-family:var(--display);font-weight:500;font-size:22px;line-height:1.25}
+  .svc p{margin-top:6px;color:var(--muted);font-size:16px}
+  .svc.em{background:var(--spruce);color:#fff;border-color:transparent}
+  .svc.em svg{color:var(--brass)}
+  .svc.em p{color:#B7C8C0}
+
+  /* coupon + pricing */
+  .deal .wrap{display:grid;gap:40px;align-items:center}
+  @media(min-width:900px){.deal .wrap{grid-template-columns:1fr 1fr;gap:64px}}
+  .coupon{position:relative;background:var(--paper);border:2px dashed var(--brass-ink);border-radius:var(--r-card);padding:32px 28px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+  .coupon b{font-family:var(--display);font-weight:600;font-size:clamp(64px,9vw,96px);line-height:.9;color:var(--spruce)}
+  .coupon b small{display:block;font-size:24px;letter-spacing:.02em}
+  .coupon p{color:var(--ink-2);font-size:16px}
+  .coupon .code{margin-top:12px;font-family:var(--mono);font-size:14px;color:var(--brass-ink)}
+  .pricing{list-style:none;margin-top:24px;display:grid;gap:12px}
+  .pricing li{display:grid;grid-template-columns:20px 1fr;gap:12px;color:var(--ink-2)}
+  .pricing svg{width:18px;height:18px;margin-top:4px;color:var(--spruce)}
+
+  /* about */
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1.2fr 1fr;gap:80px;align-items:start}}
+  .facts{border-top:1px solid var(--line)}
+  .facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .facts dt{color:var(--muted)}
+  .facts dd{font-family:var(--mono);text-align:right}
+
+  /* reviews */
+  .score{display:flex;flex-wrap:wrap;gap:40px;margin-top:32px}
+  .score div{display:flex;align-items:baseline;gap:10px}
+  .score b{font-family:var(--display);font-size:56px;font-weight:600;line-height:1;color:var(--spruce);font-variant-numeric:tabular-nums}
+  .score span{color:var(--ink-2);font-size:15px}
+  .rv-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+  .rv{border:1.5px dashed rgba(23,32,29,.3);border-radius:var(--r-card);padding:24px;background:rgba(255,255,255,.45)}
+  .rv .ph{font-family:var(--mono);font-size:12px;color:var(--brass-ink);margin-bottom:10px}
+  .rv p{color:var(--muted);font-size:16px}
+  .rv .who{margin-top:16px;font-size:14px;color:var(--muted);font-family:var(--mono)}
+
+  /* area + contact */
+  .area{background:var(--sage)}
+  .area ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+  .area li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:var(--paper)}
+  .contact{background:var(--spruce);color:#E3EAE6;padding-bottom:128px}
+  .contact h2{color:#fff}.contact .eyebrow{color:var(--brass)}.contact .intro{color:#B7C8C0}
+  .c-grid{margin-top:40px;display:grid;gap:16px}
+  @media(min-width:900px){.c-grid{grid-template-columns:1.3fr 1fr 1fr}}
+  .c-item{border:1px solid rgba(255,255,255,.12);background:var(--spruce-2);border-radius:var(--r-card);padding:24px}
+  .c-item .lbl{font-size:14px;color:#9FB5AC}
+  .c-item a,.c-item .val{display:block;margin-top:6px;font-family:var(--mono);font-size:17px;color:#fff;text-decoration:none;word-break:break-word}
+  .c-item a:hover{text-decoration:underline}
+  .c-item.big a{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.4vw,38px)}
+  footer{background:var(--ink);color:#93A09A;font-size:14px;padding:24px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media(min-width:900px){footer{padding-bottom:24px}}
+  .callbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;display:flex;gap:8px}
+  .callbar .btn{flex:1;box-shadow:0 8px 24px -8px rgba(23,32,29,.55)}
+  .callbar .btn-brass{flex:0 0 auto}
+  @media(min-width:900px){.callbar{display:none}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fox Plumbing, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3B33"/><path d="M8 24V9l5 5h6l5-5v15l-8 4z" fill="none" stroke="#C9A24E" stroke-width="2" stroke-linejoin="round"/></svg>
+      Fox Plumbing
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#family">Our family</a></li><li><a href="#services">Services</a></li><li><a href="#coupon">Coupon</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-spruce" href="tel:+16192866325" aria-label="Call 619-286-6325"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num">619-286-6325</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1" style="padding-top:56px">
+  <div class="wrap">
+    <div class="copy">
+      <div class="badges"><span class="badge">Veteran-owned</span><span class="badge">Third generation</span><span class="badge">CA lic. #789831</span></div>
+      <h1 id="h1">Three generations of San Diego plumbing</h1>
+      <p class="lede">Steve Fox took over the family business in 1992. Today Fox Plumbing handles water heaters, slab leaks, gas lines and drain problems from Kearny Mesa, with emergency service around the clock.</p>
+      <div class="actions">
+        <a class="btn btn-spruce" href="tel:+16192866325"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call <span class="num">619-286-6325</span></a>
+        <a class="btn btn-out" href="#coupon">Get $25 off</a>
+      </div>
+    </div>
+    <figure class="plate">
+      <svg viewBox="0 0 480 340" role="img" aria-label="Line drawing of a copper water line with a shutoff valve, tee and elbow fittings">
+        <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#2C5146" stroke-width="1"/></pattern></defs>
+        <rect width="480" height="340" fill="url(#grid)"/>
+        <g class="draw" fill="none" stroke="#C9A24E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 250H150"/><path d="M20 270H150"/>
+          <rect x="150" y="238" width="44" height="44" rx="4"/>
+          <path d="M194 250H260M194 270H260"/>
+          <path d="M260 238h40v44h-40z"/>
+          <path d="M270 238V120M290 238V120"/>
+          <path d="M262 120h36v-14h-36z"/>
+          <path d="M300 250H380a40 40 0 0 0 40-40V80M300 270H380a60 60 0 0 0 60-60V80"/>
+          <path d="M412 80h36v-14h-36z"/>
+          <path d="M172 238v-40M152 198h40M162 198v-24h20v24"/>
+        </g>
+        <g fill="none" stroke="#9FB5AC" stroke-width="1" stroke-dasharray="3 4"><path d="M20 300H150M260 300h40"/><path d="M20 294v12M150 294v12M260 294v12M300 294v12"/></g>
+        <g font-family="JetBrains Mono, monospace" font-size="11" fill="#9FB5AC">
+          <text x="60" y="318">supply</text><text x="250" y="318">tee</text>
+          <text x="120" y="168">shutoff</text><text x="300" y="112">to fixture</text><text x="384" y="58">to heater</text>
+        </g>
+      </svg>
+      <figcaption><span>Fox Plumbing</span><span>Kearny Mesa, San Diego</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="family" id="family" aria-labelledby="fam-h">
+  <div class="wrap">
+    <p class="eyebrow">Our family</p>
+    <h2 id="fam-h">The trade, handed down</h2>
+    <p class="intro">Plumbing runs in the Fox family. Steve is the third generation to do this work, and a veteran. He’s run Fox Plumbing since 1992.</p>
+    <div class="tl" role="list">
+      <span class="rail" aria-hidden="true"></span>
+      <div class="st" role="listitem"><span class="when">First generation</span><h3>Where it started</h3><p>The family’s first plumber learns the trade.</p></div>
+      <div class="st" role="listitem"><span class="when">Second generation</span><h3>Passed down</h3><p>The work and the standards move to the next Fox.</p></div>
+      <div class="st" role="listitem"><span class="when">1992</span><h3>Steve takes over</h3><p>Steve Fox, third generation, takes over the family business.</p></div>
+      <div class="st" role="listitem"><span class="when">Today</span><h3>Kearny Mesa</h3><p>Veteran-owned and working from Magnatron Blvd, with 24/7 emergency service.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 id="svc-h">What we work on</h2>
+    <div class="svc-grid">
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15c0-1.5 2-2 2-4 0 2 2 2.5 2 4a2 2 0 0 1-4 0z"/></svg><h3>Tankless and standard water heaters</h3><p>Repairs, replacements and upgrades to tankless.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 18h18M5 18v-5h14v5"/><path d="M12 13V9c0-2 2-3 2-5"/></svg><h3>Slab leaks</h3><p>Leaks under the foundation located and repaired.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg><h3>Gas lines</h3><p>Gas line installation and repair for appliances and heaters.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg><h3>Video inspection</h3><p>A camera down the line shows what’s wrong before anything gets dug up.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="13" r="6"/><path d="M12 7V3M9 3h6M12 13l3-2"/></svg><h3>Pumps and sewage ejectors</h3><p>Installation, service and replacement.</p></article>
+      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h12l-2 7H8z"/><path d="M8 10v8a4 4 0 0 0 8 0v-8"/></svg><h3>Water filtration</h3><p>Filtration systems for cleaner water at the tap.</p></article>
+      <article class="svc em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>24/7 emergency service</h3><p>Burst pipe, no hot water or a backup after hours: call 619-286-6325.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="deal" id="coupon" aria-labelledby="deal-h">
+  <div class="wrap">
+    <div class="coupon">
+      <b>$25<small>off</small></b>
+      <div>
+        <p>Mention this coupon when you call Fox Plumbing to book.</p>
+        <p class="code">Terms confirmed when you book</p>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">Straight answers on price</p>
+      <h2 id="deal-h">Know the costs before we arrive</h2>
+      <ul class="pricing">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Ask about any trip, estimate or diagnostic fee when you book, so nothing comes as a surprise.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Ask for the price of the job before work starts.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Calling after hours? Ask about after-hours rates before anyone drives out.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-h">A family name on every job</h2>
+      <p class="intro">Fox Plumbing is owned and run by Steve Fox, a veteran and third-generation plumber who took over the family business in 1992. The shop is in Kearny Mesa.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Owner</dt><dd>Steve Fox</dd></div>
+      <div><dt>Running the business since</dt><dd>1992</dd></div>
+      <div><dt>Generation</dt><dd>Third</dd></div>
+      <div><dt>Ownership</dt><dd>Veteran-owned</dd></div>
+      <div><dt>License</dt><dd>CA #789831</dd></div>
+      <div><dt>Emergency</dt><dd>24/7</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <h2 id="rv-h">What customers say</h2>
+    <div class="score">
+      <div><b>4.7</b><span>on Google<br>30 reviews</span></div>
+    </div>
+    <p class="intro">Customers most often mention that someone answers after hours, and the quality of the work.</p>
+    <div class="rv-grid">
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A Google review, quoted with the customer’s permission.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about an after-hours emergency call.</p><figcaption class="who">Reviewer name · Yelp</figcaption></figure>
+      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A review about a water heater or slab leak job.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="area-h" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Area served</p>
+    <h2 id="area-h">From Kearny Mesa across San Diego</h2>
+    <p class="intro">The shop is at 5575 Magnatron Blvd in Kearny Mesa. Call to check we cover your neighborhood.</p>
+    <ul><li>Kearny Mesa</li><li>San Diego 92111</li><li>Greater San Diego, call to confirm</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="ct-h">Call Fox Plumbing</h2>
+    <p class="intro">Emergency service runs 24/7. Call for regular office hours.</p>
+    <div class="c-grid">
+      <div class="c-item big"><span class="lbl">Phone</span><a href="tel:+16192866325">619-286-6325</a></div>
+      <div class="c-item"><span class="lbl">Email</span><a href="mailto:info@foxplumbing.com">info@foxplumbing.com</a></div>
+      <div class="c-item"><span class="lbl">Shop</span><span class="val">5575 Magnatron Blvd, Ste I, San Diego 92111</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Fox Plumbing · CA license #789831 · Veteran-owned</span><span>Concept preview by Harry, not the official site</span></div></footer>
+<div class="callbar">
+  <a class="btn btn-spruce" href="tel:+16192866325"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 619-286-6325</a>
+  <a class="btn btn-brass" href="#coupon">$25 off</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap||!window.ScrollTrigger)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  var mm=gsap.matchMedia();
+  mm.add({wide:'(min-width: 900px)',ok:'(prefers-reduced-motion: no-preference)'},function(ctx){
+    if(!ctx.conditions.ok)return;
+    gsap.from('.hero .copy > *',{y:16,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.07});
+    // draw the pipe plate once on load
+    document.querySelectorAll('.draw > *').forEach(function(el){var L=el.getTotalLength?el.getTotalLength():0;if(L){el.style.strokeDasharray=L;el.style.strokeDashoffset=L;}});
+    gsap.to('.draw > *',{strokeDashoffset:0,duration:1.2,ease:'power2.inOut',stagger:.06,delay:.2});
+    // the family line fills as you read it
+    gsap.fromTo('.tl .rail',ctx.conditions.wide?{scaleX:0,scaleY:1}:{scaleY:0,scaleX:1},{scaleX:1,scaleY:1,ease:'none',scrollTrigger:{trigger:'.tl',start:'top 75%',end:'bottom 55%',scrub:true}});
+    ScrollTrigger.batch('.svc, .rv, .coupon, .c-item',{start:'top 88%',once:true,onEnter:function(els){gsap.from(els,{y:16,autoAlpha:0,duration:.5,ease:'power3.out',stagger:.05})}});
+  });
+});
+</script>
+</body>
+</html>

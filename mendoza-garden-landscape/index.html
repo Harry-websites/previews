@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mendoza Garden &amp; Landscape · Lawn care and gardening in San Diego</title>
+<meta name="description" content="Mowing, gardening, planting and sprinkler work for homes and businesses around Mira Mesa and San Diego. Free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+:root{
+  --leaf:#1E3A2B;      /* deep hedge green */
+  --leaf-2:#2C5340;
+  --blade:#C6DE5E;     /* fresh-cut chartreuse */
+  --morning:#F2F5EC;   /* pale dew */
+  --soil:#4E3B2A;
+  --ink:#16201A;
+  --muted:#55625A;
+  --line:#D5DDCB;
+  --r:14px;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:72px}
+body{font-family:var(--body);color:var(--ink);background:var(--morning);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blade);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+.concept{background:var(--ink);color:#E8EDE4;font-size:13px;text-align:center;padding:7px 16px}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(242,245,236,.92);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.1}
+.brand small{display:block;font-family:var(--body);font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0}
+.nav ul{display:none;list-style:none;padding:0;gap:26px;font-weight:500;font-size:15px}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-blade{background:var(--blade);color:var(--leaf)}
+.btn-blade:hover{background:#D5EA74}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px;background:var(--leaf);color:#fff}
+@media(min-width:900px){.nav ul{display:flex}}
+
+/* HERO */
+.hero{position:relative;background:var(--leaf);color:#F2F5EC;overflow:hidden}
+.stripes{position:absolute;inset:0;display:grid;grid-template-columns:repeat(8,1fr);opacity:.9}
+.stripes span{display:block;transform-origin:top}
+.stripes span:nth-child(odd){background:#22412F}
+.stripes span:nth-child(even){background:#1B3527}
+.hero .wrap{position:relative;padding:72px 0 64px;display:grid;gap:40px}
+.hero h1{font-family:var(--display);font-weight:600;font-size:clamp(44px,10vw,104px);line-height:.92;letter-spacing:-.035em;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--blade)}
+.hero p.lede{font-size:19px;max-width:44ch;color:#D6E0D0;margin-top:22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:26px;margin-top:34px;border-top:1px solid rgba(255,255,255,.16);font-size:15px;color:#C9D4C3}
+.proof b{font-family:var(--display);font-weight:600;color:#fff;font-size:22px;display:block;line-height:1.1}
+.mower{position:absolute;right:-30px;bottom:-10px;width:min(46vw,460px);opacity:.95;pointer-events:none}
+@media(max-width:720px){.mower{display:none}}
+
+section{padding:88px 0}
+.kicker{font-weight:600;color:var(--leaf-2);font-size:15px;margin-bottom:10px}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(32px,5.4vw,54px);line-height:1;letter-spacing:-.03em;max-width:18ch}
+.intro{color:var(--muted);max-width:56ch;margin-top:14px}
+
+/* services: a weekly round, not a feature grid */
+.round{margin-top:44px;border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:1fr;gap:6px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.job h3{font-family:var(--display);font-weight:600;font-size:24px;letter-spacing:-.015em;display:flex;align-items:center;gap:12px}
+.job h3 svg{flex:none;color:var(--leaf-2)}
+.job p{color:var(--muted);max-width:52ch}
+.job .tag{font-size:14px;font-weight:600;color:var(--soil)}
+@media(min-width:820px){.job{grid-template-columns:minmax(0,22rem) minmax(0,1fr) 8rem;align-items:baseline}.job .tag{text-align:right}}
+
+/* about */
+.about{background:#fff;border-block:1px solid var(--line)}
+.about .wrap{display:grid;gap:44px}
+@media(min-width:900px){.about .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.facts div{background:var(--morning);padding:22px}
+.facts b{display:block;font-family:var(--display);font-size:36px;font-weight:600;letter-spacing:-.03em;color:var(--leaf);line-height:1}
+.facts span{font-size:15px;color:var(--muted)}
+.about p+p{margin-top:14px}
+
+/* reviews */
+.reviews .grid{display:grid;gap:18px;margin-top:40px}
+@media(min-width:820px){.reviews .grid{grid-template-columns:repeat(3,1fr)}}
+.rv{border:1.5px dashed #A9B7A0;border-radius:var(--r);padding:24px;background:rgba(255,255,255,.5)}
+.rv p{color:var(--muted);margin:0 0 16px}
+.rv small{font-weight:600;font-size:14px}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+
+/* area */
+.area{background:var(--leaf);color:#EEF2EA}
+.area .wrap{display:grid;gap:40px}
+@media(min-width:900px){.area .wrap{grid-template-columns:1fr 1.1fr;align-items:center}}
+.area .kicker{color:var(--blade)}
+.area .intro{color:#C9D4C3}
+.map{border-radius:var(--r);overflow:hidden;background:#22412F}
+
+/* contact */
+.contact .wrap{display:grid;gap:40px}
+@media(min-width:900px){.contact .wrap{grid-template-columns:1fr 1fr}}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:16px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #C2CDB8;border-radius:10px;background:var(--morning);color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.form-msg{font-size:15px;color:var(--leaf-2);min-height:1.4em}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pay span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:#E3EAD9}
+.placeholder{display:inline-block;background:#FFF6C9;border:1px dashed #C9A93A;padding:2px 8px;border-radius:6px;font-size:15px}
+
+footer{padding:36px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Mendoza Garden and Landscape, home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#1E3A2B"/><path d="M7 25V12l5 7 5-7 5 7 5-7v13" fill="none" stroke="#C6DE5E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Mendoza<small>Garden &amp; Landscape</small></span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#area">Area</a></li>
+    </ul></nav>
+    <a class="btn" href="#contact">Free estimate</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="stripes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <svg class="mower" viewBox="0 0 460 300" aria-hidden="true">
+    <g fill="none" stroke="#C6DE5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M120 230h220l-18-70H150z"/><path d="M322 160l70-110"/><path d="M380 48h40"/>
+      <circle cx="160" cy="250" r="26"/><circle cx="310" cy="250" r="26"/><circle cx="160" cy="250" r="6"/><circle cx="310" cy="250" r="6"/>
+      <path d="M40 286h400" opacity=".5"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1 data-hero>Your yard, kept <em>sharp</em> all year</h1>
+      <p class="lede" data-hero>Mowing, gardening, planting and sprinkler work for homes and businesses around Mira Mesa and the rest of San Diego. A crew of six, on the job since 2013.</p>
+      <div class="ctas" data-hero>
+        <a class="btn btn-blade" href="#contact">Get a free estimate</a>
+        <a class="btn btn-ghost" href="#services">See what we do</a>
+      </div>
+      <div class="proof" data-hero>
+        <div><b>4.9 / 5</b>84 reviews on Thumbtack</div>
+        <div><b>120</b>jobs booked on Thumbtack</div>
+        <div><b>Top Pro</b>Thumbtack, 2022 to 2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2>From the first cut to the last sprinkler head</h2>
+    <p class="intro">Book one job or put your yard on a regular visit. Every estimate is free.</p>
+    <div class="round">
+      <article class="job" data-reveal>
+        <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 20h18M6 20V11M10 20V8M14 20v-9M18 20V9"/></svg>Mowing &amp; trimming</h3>
+        <p>Clean lines along the edges, hedges trimmed back, clippings cleared before we leave.</p>
+        <span class="tag">Weekly or one-off</span>
+      </article>
+      <article class="job" data-reveal>
+        <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 21V10M12 10c0-4 3-6 7-6 0 4-3 6-7 6zM12 13c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg>Full lawn care</h3>
+        <p>Ongoing care that keeps grass healthy through the dry months as well as the green ones.</p>
+        <span class="tag">Ongoing</span>
+      </article>
+      <article class="job" data-reveal>
+        <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 21l6-6M14 4l6 6-7 7-6-6z"/></svg>Gardening &amp; weeding</h3>
+        <p>Beds weeded, plants tidied and dead growth cleared, so the garden looks looked-after.</p>
+        <span class="tag">Weekly or one-off</span>
+      </article>
+      <article class="job" data-reveal>
+        <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20h16M8 20c0-5 1.5-8 4-10 2.5 2 4 5 4 10M12 10V4"/></svg>Planting &amp; garden replacement</h3>
+        <p>Starting from bare soil or replacing a tired garden: we plant it, then keep it maintained.</p>
+        <span class="tag">Project</span>
+      </article>
+      <article class="job" data-reveal>
+        <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg>Sprinkler &amp; drip installation</h3>
+        <p>New sprinkler and drip lines put in so water goes to the roots instead of the sidewalk.</p>
+        <span class="tag">Project</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="kicker">About</p>
+      <h2>A local crew that shows up when it says it will</h2>
+      <p class="intro">Mendoza Garden &amp; Landscape is run by Desiderio Mendoza and has looked after San Diego yards since 2013. Customers keep coming back for the same reasons: careful work, quick replies and a crew that arrives on time.</p>
+      <p class="intro">We work on homes and commercial properties. Estimates are free, and you can pay however suits you.</p>
+    </div>
+    <div class="facts" data-reveal>
+      <div><b>2013</b><span>in business since</span></div>
+      <div><b>6</b><span>people on the crew</span></div>
+      <div><b>4.9</b><span>average rating, 84 Thumbtack reviews</span></div>
+      <div><b>95%</b><span>of those reviews are five-star</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <p class="kicker">Reviews</p>
+    <h2>What customers say</h2>
+    <div class="grid">
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+      <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
+    </div>
+    <p class="note">Placeholder cards. Real reviews from Mendoza's Thumbtack profile would go here once approved.</p>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="kicker">Area served</p>
+      <h2>Mira Mesa and across San Diego</h2>
+      <p class="intro">Based around Mira Mesa (92126), working on homes and commercial properties across the city. Not sure if we reach you? Ask for an estimate and we'll tell you.</p>
+    </div>
+    <div class="map" data-reveal>
+      <svg viewBox="0 0 520 340" role="img" aria-label="Simple map showing Mira Mesa at the centre of the service area in San Diego">
+        <rect width="520" height="340" fill="#22412F"/>
+        <g stroke="#2E5640" stroke-width="1">
+          <path d="M0 60h520M0 120h520M0 180h520M0 240h520M0 300h520M80 0v340M160 0v340M240 0v340M320 0v340M400 0v340M480 0v340"/>
+        </g>
+        <path d="M0 250c60-10 90 30 140 20s70-50 120-40 90 60 140 50 80-30 120-20v80H0z" fill="#1B3527"/>
+        <circle cx="270" cy="150" r="118" fill="none" stroke="#C6DE5E" stroke-width="1.5" stroke-dasharray="5 7" opacity=".7"/>
+        <circle cx="270" cy="150" r="9" fill="#C6DE5E"/>
+        <text x="286" y="146" fill="#F2F5EC" font-family="Figtree,sans-serif" font-size="17" font-weight="600">Mira Mesa</text>
+        <text x="286" y="166" fill="#C9D4C3" font-family="Figtree,sans-serif" font-size="13">92126</text>
+        <text x="40" y="320" fill="#9DB096" font-family="Figtree,sans-serif" font-size="13">San Diego, CA</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div data-reveal>
+      <p class="kicker">Contact</p>
+      <h2>Ask for a free estimate</h2>
+      <p class="intro">Tell us about the yard and what it needs. We'll reply to set up a time to take a look.</p>
+      <p class="intro" style="margin-top:22px"><strong>Phone:</strong> <span class="placeholder">phone number</span><br><strong>Email:</strong> <span class="placeholder">email address</span></p>
+      <div class="pay" aria-label="Payment methods accepted"><span>Cash</span><span>Check</span><span>Venmo</span><span>Zelle</span></div>
+    </div>
+    <form id="estimate" novalidate data-reveal>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone or email<input name="contact" autocomplete="email" required></label>
+      <label>What do you need?
+        <select name="service">
+          <option>Mowing &amp; trimming</option><option>Full lawn care</option><option>Gardening &amp; weeding</option><option>Planting &amp; garden replacement</option><option>Sprinkler &amp; drip installation</option><option>Something else</option>
+        </select>
+      </label>
+      <label>Anything we should know?<textarea name="notes"></textarea></label>
+      <button class="btn btn-blade" type="submit" style="background:var(--leaf);color:#fff">Send estimate request</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Mendoza Garden &amp; Landscape · San Diego, CA</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+document.getElementById('estimate').addEventListener('submit', function(e){
+  e.preventDefault();
+  this.querySelector('.form-msg').textContent = "This is a concept preview, so the form isn't connected yet. On the live site this would go straight to Mendoza.";
+});
+(function(){
+  if(!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  var mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", function(){
+    if(window.Lenis){
+      var lenis = new Lenis({autoRaf:false, anchors:{offset:-72}});
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(function(t){ lenis.raf(t*1000); });
+      gsap.ticker.lagSmoothing(0);
+    }
+    var tl = gsap.timeline({defaults:{ease:"power3.out"}});
+    tl.from(".stripes span",{scaleY:0,duration:.9,stagger:.07,ease:"power2.inOut"})
+      .from("[data-hero]",{y:28,autoAlpha:0,duration:.7,stagger:.1},"-=.5")
+      .from(".mower",{x:80,autoAlpha:0,duration:.8},"-=.6");
+    gsap.set("[data-reveal]",{y:24,autoAlpha:0});
+    ScrollTrigger.batch("[data-reveal]",{start:"top 88%",once:true,
+      onEnter:function(els){gsap.to(els,{y:0,autoAlpha:1,duration:.6,stagger:.08,ease:"power2.out"});}});
+  });
+})();
+</script>
+</body>
+</html>
