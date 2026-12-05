@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manila Fast Food &amp; Desserts · Filipino turo-turo in Mira Mesa</title>
+<meta name="description" content="Family-run Filipino turo-turo on Mira Mesa Blvd. Pick two dishes over rice or pancit: lechon kawali, sinigang, adobo, kaldereta and more. Takeout and catering. Call (858) 578-0968.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --tile:#ECEFEC; --surface:#FFFFFF; --soy:#23170F; --soy-2:#4A3A2E; --muted:#6A5E55;
+    --annatto:#B23F1B; --annatto-deep:#8E2F12; --kalamansi:#7FA82A; --leaf:#46691A;
+    --yolk:#F2B330; --steel:#C5CBCC; --steel-2:#DDE2E2; --line:rgba(35,23,15,.14);
+    --r:10px; --ease:cubic-bezier(.2,.7,.2,1);
+    --board:"Big Shoulders Display",Impact,sans-serif; --body:"Instrument Sans",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--soy);background:var(--tile);-webkit-font-smoothing:antialiased}
+  svg{display:block;max-width:100%}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  .skip{position:absolute;left:-1000px;top:8px;background:var(--soy);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--yolk);outline-offset:3px}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .concept{background:var(--soy);color:#D9CFC6;font-size:13px;text-align:center;padding:8px 16px}
+
+  header.nav{position:sticky;top:0;z-index:40;background:rgba(236,239,236,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1}
+  .brand svg{width:38px;height:40px;flex:none}
+  .brand b{font-family:var(--board);font-weight:700;font-size:23px;display:block}
+  .brand small{font-size:12px;color:var(--muted);font-weight:500}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;font-weight:500;color:var(--soy-2)}
+  .nav ul a{text-decoration:none}
+  .nav ul a:hover{color:var(--annatto)}
+  @media(min-width:900px){.nav ul{display:flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 24px;border-radius:var(--r);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:background-color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn svg{width:18px;height:20px}
+  .btn-red{background:var(--annatto);color:#fff}
+  .btn-red:hover{background:var(--annatto-deep)}
+  .btn-line{border-color:var(--soy);color:var(--soy);background:transparent}
+  .btn-line:hover{background:rgba(35,23,15,.06)}
+  .nav .btn{min-height:44px;padding:0 16px;font-size:15px}
+
+  /* hero */
+  .hero{padding:48px 0 64px}
+  .hero .wrap{display:grid;gap:40px;align-items:center}
+  @media(min-width:980px){.hero .wrap{grid-template-columns:1fr 1.05fr}}
+  .hero .where{font-weight:600;color:var(--leaf);margin-bottom:16px}
+  .hero h1{font-family:var(--board);font-weight:700;font-size:clamp(52px,8.6vw,104px);line-height:.9;letter-spacing:-.01em}
+  .hero h1 .red{color:var(--annatto)}
+  .hero .lede{font-size:clamp(18px,2vw,20px);color:var(--soy-2);max-width:40ch;margin:24px 0 28px}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .gloss{margin-top:24px;font-size:15px;color:var(--muted)}
+  .gloss i{font-style:normal;font-weight:600;color:var(--soy)}
+  .line-art{background:var(--steel-2);border-radius:16px;padding:20px;border:1px solid var(--line)}
+  .line-art svg{width:100%;height:auto}
+
+  /* hours band */
+  .band{background:var(--soy);color:#F3EBE3}
+  .band .wrap{display:grid;gap:16px;padding:24px 0}
+  @media(min-width:820px){.band .wrap{grid-template-columns:repeat(3,auto);justify-content:space-between;align-items:center}}
+  .band div{display:flex;gap:12px;align-items:center}
+  .band svg{width:22px;height:24px;color:var(--yolk);flex:none}
+  .band b{font-weight:600}
+
+  section{padding:88px 0}
+  h2{font-family:var(--board);font-weight:600;font-size:clamp(40px,5.6vw,64px);line-height:.95;margin-bottom:16px}
+  .sub{color:var(--soy-2);font-size:18px;max-width:58ch}
+  .label{font-weight:600;color:var(--annatto);font-size:15px;margin-bottom:8px}
+
+  /* plate builder */
+  .builder{display:grid;gap:28px;margin-top:40px;align-items:start}
+  @media(min-width:980px){.builder{grid-template-columns:1.35fr .9fr}}
+  .trays{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:620px){.trays{grid-template-columns:repeat(3,1fr)}}
+  .tray{position:relative;text-align:left;background:var(--surface);border:2px solid var(--steel);border-radius:var(--r);padding:16px 16px 16px;cursor:pointer;min-height:112px;display:flex;flex-direction:column;gap:4px;transition:border-color .2s var(--ease),background-color .2s var(--ease),transform .15s var(--ease)}
+  .tray:hover{border-color:var(--soy-2)}
+  .tray:active{transform:scale(.98)}
+  .tray .sw{width:40px;height:12px;border-radius:5px;margin-bottom:8px}
+  .tray b{font-weight:600;font-size:17px;line-height:1.2}
+  .tray span{font-size:14px;color:var(--muted);line-height:1.35}
+  .tray .daily{position:absolute;top:12px;right:12px;font-size:11px;font-weight:600;color:var(--leaf);background:#EAF2DA;padding:2px 8px;border-radius:99px}
+  .tray[aria-pressed="true"]{border-color:var(--annatto);background:#FBEFEA}
+  .tray[aria-pressed="true"]::after{content:"";position:absolute;bottom:12px;right:12px;width:20px;height:20px;border-radius:50%;background:var(--annatto) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat}
+  .plate-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;position:sticky;top:92px}
+  .plate-card h3{font-family:var(--board);font-weight:700;font-size:30px;line-height:1}
+  .base{display:flex;gap:8px;margin:16px 0 12px}
+  .base button{flex:1;min-height:44px;border-radius:999px;border:2px solid var(--steel);background:transparent;font-weight:600;cursor:pointer}
+  .base button[aria-pressed="true"]{background:var(--soy);border-color:var(--soy);color:#fff}
+  .plate{width:100%;max-width:300px;margin:8px auto}
+  .plate .slot{transition:fill .25s var(--ease)}
+  .summary{min-height:52px;font-weight:600;font-size:17px;margin-top:8px}
+  .hint{font-size:14px;color:var(--muted);margin-top:8px}
+  .reset{background:none;border:0;color:var(--annatto);font-weight:600;cursor:pointer;text-decoration:underline;padding:12px 0;min-height:44px}
+  .changes{margin-top:20px;font-size:15px;color:var(--muted)}
+
+  /* services */
+  .services{background:var(--surface)}
+  .svc-grid{display:grid;gap:0;margin-top:36px;border-top:2px solid var(--soy)}
+  @media(min-width:760px){.svc-grid{grid-template-columns:1fr 1fr}}
+  .svc{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:16px}
+  @media(min-width:760px){.svc:nth-child(odd){padding-right:32px}.svc:nth-child(even){padding-left:32px;border-left:1px solid var(--line)}}
+  .svc svg{width:36px;height:36px;color:var(--annatto)}
+  .svc h3{font-size:20px;font-weight:600;line-height:1.25;margin-bottom:4px}
+  .svc p{color:var(--soy-2)}
+  .svc.big h3{font-family:var(--board);font-size:32px;font-weight:700}
+
+  /* about */
+  .about .wrap{display:grid;gap:40px;align-items:center}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1fr 1fr}}
+  .about p.body{color:var(--soy-2);font-size:18px;max-width:52ch}
+  .about p.body+p.body{margin-top:16px}
+  .early{background:var(--yolk);border-radius:16px;padding:32px;color:var(--soy)}
+  .early strong{display:block;font-family:var(--board);font-weight:700;font-size:clamp(36px,5vw,54px);line-height:.95;margin-bottom:12px}
+
+  /* reviews */
+  .reviews{background:var(--steel-2)}
+  .rev-grid{display:grid;gap:16px;margin-top:32px}
+  @media(min-width:820px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+  .rev{border:2px dashed rgba(35,23,15,.3);border-radius:var(--r);padding:24px;min-height:160px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.5)}
+  .rev .ph{font-size:13px;font-weight:600;color:var(--annatto)}
+  .rev p{color:var(--muted)}
+  .rev .who{margin-top:auto;font-weight:600;font-size:15px;color:var(--soy-2)}
+
+  /* visit */
+  .visit .wrap{display:grid;gap:36px}
+  @media(min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr}}
+  .addr{font-family:var(--board);font-weight:700;font-size:clamp(34px,4.4vw,48px);line-height:1;margin:8px 0 20px}
+  .hours{width:100%;border-collapse:collapse;margin:20px 0 8px;font-size:16px}
+  .hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+  .hours th{font-weight:600}
+  .hours td{color:var(--soy-2);text-align:right}
+  .note{font-size:14px;color:var(--muted)}
+  .nearby{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .nearby li{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:15px}
+
+  /* form */
+  form{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;gap:16px}
+  form h3{font-family:var(--board);font-weight:700;font-size:32px;line-height:1}
+  .row2{display:grid;gap:16px}
+  @media(min-width:560px){.row2{grid-template-columns:1fr 1fr}}
+  label{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+  input,textarea{width:100%;font:inherit;font-size:16px;min-height:48px;padding:12px 16px;border:1.5px solid var(--steel);border-radius:8px;background:#FBFBFA;color:var(--soy)}
+  textarea{min-height:100px;resize:vertical}
+  input:focus,textarea:focus{outline:none;border-color:var(--annatto);box-shadow:0 0 0 3px rgba(178,63,27,.2)}
+  .form-help{font-size:14px;color:var(--muted)}
+
+  footer{background:var(--soy);color:#BFB2A7;font-size:14px;padding:28px 0 92px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  footer a{color:#F3EBE3}
+  @media(min-width:760px){footer{padding-bottom:28px}}
+  .callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;padding-bottom:env(safe-area-inset-bottom)}
+  .callbar .btn{width:100%;box-shadow:0 8px 24px rgba(35,23,15,.3)}
+  @media(min-width:760px){.callbar{display:none}}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Manila Fast Food and Desserts, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="10" width="44" height="30" rx="6" fill="#B23F1B"/><rect x="7" y="15" width="16" height="20" rx="3" fill="#F2B330"/><rect x="25" y="15" width="16" height="9" rx="3" fill="#FFFFFF"/><rect x="25" y="26" width="16" height="9" rx="3" fill="#7FA82A"/></svg>
+      <span><b>Manila</b><small>Fast Food &amp; Desserts</small></span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#line">Today's line</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Hours &amp; location</a></li>
+    </ul></nav>
+    <a class="btn btn-red" href="tel:+18585780968"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <p class="where">Filipino food on Mira Mesa Blvd</p>
+      <h1 id="hero-title"><span class="hl">Point at it.</span><br><span class="hl red">We'll plate it.</span></h1>
+      <p class="lede">A family-run turo-turo with a full line of home-style Filipino dishes. Pick two and have them over rice or pancit.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+18585780968"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(858) 578-0968</a>
+        <a class="btn btn-line" href="#line">See what's on the line</a>
+      </div>
+      <p class="gloss"><i>Turo-turo</i> means "point-point": you choose by pointing at the trays.</p>
+    </div>
+    <div class="line-art">
+      <svg viewBox="0 0 600 400" role="img" aria-label="Illustration of a steam table seen from above, with six trays of Filipino dishes">
+        <rect x="0" y="0" width="600" height="400" rx="12" fill="#C5CBCC"/>
+        <rect x="14" y="14" width="572" height="372" rx="8" fill="#B4BBBC"/>
+        <g class="pan"><rect x="30" y="30" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="40" y="40" width="150" height="140" rx="6" fill="#9A4A1F"/><g fill="#C9762E"><rect x="54" y="56" width="34" height="26" rx="5"/><rect x="98" y="62" width="36" height="24" rx="5"/><rect x="142" y="54" width="34" height="28" rx="5"/><rect x="60" y="100" width="36" height="26" rx="5"/><rect x="106" y="104" width="34" height="24" rx="5"/><rect x="146" y="98" width="30" height="28" rx="5"/><rect x="70" y="140" width="34" height="24" rx="5"/><rect x="120" y="142" width="40" height="24" rx="5"/></g><g fill="#F3E3C3"><rect x="54" y="56" width="34" height="7" rx="3"/><rect x="98" y="62" width="36" height="7" rx="3"/><rect x="142" y="54" width="34" height="7" rx="3"/><rect x="60" y="100" width="36" height="7" rx="3"/><rect x="106" y="104" width="34" height="7" rx="3"/><rect x="146" y="98" width="30" height="7" rx="3"/></g></g>
+        <g class="pan"><rect x="215" y="30" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="225" y="40" width="150" height="140" rx="6" fill="#D8C27A"/><g fill="#9CB65A"><circle cx="262" cy="80" r="16"/><circle cx="330" cy="72" r="14"/><circle cx="300" cy="130" r="18"/><circle cx="346" cy="140" r="12"/></g><g fill="#E8A86A"><rect x="250" y="120" width="26" height="16" rx="4"/><rect x="316" y="96" width="24" height="16" rx="4"/></g><path d="M240 160 q20-10 40 0 t40 0 t40 0" stroke="#B49B4C" stroke-width="3" fill="none"/></g>
+        <g class="pan"><rect x="400" y="30" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="410" y="40" width="150" height="140" rx="6" fill="#5A2E19"/><g fill="#7C4426"><rect x="428" y="58" width="30" height="24" rx="6"/><rect x="470" y="64" width="34" height="22" rx="6"/><rect x="516" y="56" width="28" height="26" rx="6"/><rect x="436" y="104" width="34" height="24" rx="6"/><rect x="486" y="110" width="30" height="22" rx="6"/><rect x="450" y="146" width="40" height="20" rx="6"/></g><g fill="#2F1A0E"><circle cx="520" cy="146" r="5"/><circle cx="436" cy="150" r="4"/></g></g>
+        <g class="pan"><rect x="30" y="210" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="40" y="220" width="150" height="140" rx="6" fill="#B5531F"/><g fill="#E39A3A"><rect x="56" y="240" width="22" height="22" rx="4"/><rect x="92" y="250" width="22" height="22" rx="4"/><rect x="130" y="238" width="22" height="22" rx="4"/><rect x="66" y="290" width="22" height="22" rx="4"/><rect x="118" y="296" width="22" height="22" rx="4"/></g><g fill="#5F8F2A"><circle cx="160" cy="300" r="6"/><circle cx="80" cy="330" r="6"/></g><g fill="#D4472C"><rect x="146" y="262" width="14" height="10" rx="3"/><rect x="100" y="330" width="14" height="10" rx="3"/></g></g>
+        <g class="pan"><rect x="215" y="210" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="225" y="220" width="150" height="140" rx="6" fill="#E4C36A"/><path d="M236 240 q20 10 40 0 t40 0 t40 0 M236 262 q20 10 40 0 t40 0 t40 0 M236 284 q20 10 40 0 t40 0 t40 0 M236 306 q20 10 40 0 t40 0 t40 0 M236 328 q20 10 40 0 t40 0 t40 0" stroke="#D0A748" stroke-width="5" fill="none"/><g fill="#7FA82A"><rect x="254" y="248" width="18" height="8" rx="3"/><rect x="320" y="300" width="18" height="8" rx="3"/></g><g fill="#B23F1B"><rect x="298" y="266" width="12" height="8" rx="3"/><rect x="262" y="320" width="12" height="8" rx="3"/></g></g>
+        <g class="pan"><rect x="400" y="210" width="170" height="160" rx="10" fill="#E8ECEC"/><rect x="410" y="220" width="150" height="140" rx="6" fill="#F0E2BE"/><g fill="#C88A3A" transform="rotate(-18 485 290)"><rect x="420" y="250" width="70" height="18" rx="9"/><rect x="480" y="268" width="70" height="18" rx="9"/><rect x="428" y="290" width="70" height="18" rx="9"/><rect x="474" y="312" width="70" height="18" rx="9"/></g></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Tuesday to Sunday,</b> morning until late afternoon</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Closed Mondays</b></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v3M12 18v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg><span><b>Come early:</b> favorites can sell out</span></div>
+  </div>
+</div>
+
+<section id="line" aria-labelledby="line-title">
+  <div class="wrap">
+    <p class="label">How it works</p>
+    <h2 id="line-title">Build your plate</h2>
+    <p class="sub">Every combo is two dishes with rice, or pancit instead of rice. Tap two trays to see your plate, then point to them at the counter.</p>
+    <div class="builder">
+      <div class="trays" role="group" aria-label="Dishes on the line">
+        <button class="tray" type="button" aria-pressed="false" data-dish="Lechon kawali" data-color="#C9762E"><span class="sw" style="background:#C9762E"></span><span class="daily">Usually daily</span><b>Lechon kawali</b><span>Crispy fried pork belly</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Sinigang" data-color="#9CB65A"><span class="sw" style="background:#9CB65A"></span><span class="daily">Usually daily</span><b>Sinigang</b><span>Sour tamarind soup</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Chicken adobo" data-color="#5A2E19"><span class="sw" style="background:#5A2E19"></span><b>Chicken adobo</b><span>Braised in soy, vinegar and garlic</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Beef kaldereta" data-color="#B5531F"><span class="sw" style="background:#B5531F"></span><b>Beef kaldereta</b><span>Tomato-based beef stew</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Pork menudo" data-color="#D4472C"><span class="sw" style="background:#D4472C"></span><b>Pork menudo</b><span>Pork and vegetables in tomato sauce</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Sisig" data-color="#8A4B22"><span class="sw" style="background:#8A4B22"></span><b>Sisig</b><span>Chopped, seasoned pork</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="BBQ pork" data-color="#A3361C"><span class="sw" style="background:#A3361C"></span><b>BBQ pork</b><span>Grilled pork skewers</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Lechon" data-color="#B86A2A"><span class="sw" style="background:#B86A2A"></span><b>Lechon</b><span>Roast pork</span></button>
+        <button class="tray" type="button" aria-pressed="false" data-dish="Lumpia" data-color="#C88A3A"><span class="sw" style="background:#C88A3A"></span><b>Lumpia</b><span>Filipino spring rolls</span></button>
+      </div>
+      <aside class="plate-card" aria-labelledby="plate-title">
+        <h3 id="plate-title">Your plate</h3>
+        <div class="base" role="group" aria-label="Choose a base">
+          <button type="button" aria-pressed="true" data-base="rice">Rice</button>
+          <button type="button" aria-pressed="false" data-base="pancit">Pancit</button>
+        </div>
+        <svg class="plate" viewBox="0 0 300 300" aria-hidden="true">
+          <circle cx="150" cy="150" r="140" fill="#F6F6F3" stroke="#DDE2E2" stroke-width="4"/>
+          <circle cx="150" cy="150" r="112" fill="#FFFFFF"/>
+          <path id="base-shape" d="M150 150 L150 40 A110 110 0 0 1 245 205 Z" fill="#F7F4EC" stroke="#E7E1D2" stroke-width="2"/>
+          <g id="noodles" opacity="0"><path d="M168 70 q14 10 28 0 M176 98 q16 10 32 0 M184 126 q16 10 32 0 M190 154 q16 10 30 0 M200 182 q12 8 22 0" stroke="#D9B355" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+          <path class="slot" id="slot1" d="M150 150 L245 205 A110 110 0 0 1 55 205 Z" fill="#EEF0EE" stroke="#DDE2E2" stroke-width="2"/>
+          <path class="slot" id="slot2" d="M150 150 L55 205 A110 110 0 0 1 150 40 Z" fill="#EEF0EE" stroke="#DDE2E2" stroke-width="2"/>
+        </svg>
+        <p class="summary" id="summary" aria-live="polite">Pick two dishes to fill your plate.</p>
+        <p class="hint">This is a guide to ordering, not an online order</p>
+        <button class="reset" type="button" id="reset">Start over</button>
+      </aside>
+    </div>
+    <p class="changes">The line changes day to day, so not every dish is out every day. Call ahead if you're coming for something specific.</p>
+  </div>
+</section>
+
+<section class="services" id="catering" aria-labelledby="svc-title">
+  <div class="wrap">
+    <p class="label">More than lunch</p>
+    <h2 id="svc-title">Catering, takeout and room for the family</h2>
+    <div class="svc-grid">
+      <div class="svc big reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 15h18M5 15a7 7 0 0 1 14 0M12 8V6M2 18h20"/></svg><div><h3>Catering</h3><p>Feeding a party, an office or the whole family? Call us to talk through dishes and how much you'll need.</p></div></div>
+      <div class="svc big reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1.5 12h-11zM9 8V6a3 3 0 0 1 6 0v2"/></svg><div><h3>Takeout</h3><p>Every combo packs up to go. Point, pay and head back to work or home.</p></div></div>
+      <div class="svc reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M14 20c0-2.8 1.3-5 4-5s4 2.2 4 5"/></svg><div><h3>Good for groups and kids</h3><p>Bring the family. There's something on the line for everyone.</p></div></div>
+      <div class="svc reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><div><h3>Parking and cards accepted</h3><p>Parking on site, and we take credit cards.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div>
+      <p class="label">About us</p>
+      <h2 id="about-title">A family kitchen in Mira Mesa</h2>
+      <p class="body">Manila Fast Food &amp; Desserts is an independent, family-run Filipino restaurant. We cook the dishes people grew up with and set them out on the line each morning.</p>
+      <p class="body">Regulars know the routine: come in, look over the trays, point at what you want, and you're eating in minutes.</p>
+    </div>
+    <div class="early reveal">
+      <strong>The early crowd eats best</strong>
+      <p>We cook a fresh line each morning, and the popular dishes can be gone by early afternoon. Come before lunch for the full choice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <p class="label">What people say</p>
+    <h2 id="rev-title">Reviews</h2>
+    <p class="sub">Customer reviews will go here, quoted with permission.</p>
+    <div class="rev-grid">
+      <figure class="rev reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+      <figure class="rev reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+      <figure class="rev reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div>
+      <p class="label">Hours &amp; location</p>
+      <h2 id="visit-title" class="sr">Visit us</h2>
+      <p class="addr">8979 Mira Mesa Blvd<br>San Diego, CA 92126</p>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=8979+Mira+Mesa+Blvd+San+Diego+CA+92126" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line" href="tel:+18585780968">(858) 578-0968</a>
+      </div>
+      <table class="hours">
+        <caption class="note" style="caption-side:bottom;text-align:left;padding-top:8px">Hours can change. Please call to confirm before you visit.</caption>
+        <tr><th scope="row">Tuesday to Saturday</th><td>Morning to about 5pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>Morning to late afternoon</td></tr>
+        <tr><th scope="row">Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note" style="margin-top:18px">Close to home for:</p>
+      <ul class="nearby"><li>Mira Mesa</li><li>Miramar</li><li>Scripps Ranch</li><li>Sorrento Valley</li><li>Rancho Peñasquitos</li></ul>
+    </div>
+    <form id="cater" aria-labelledby="form-title" novalidate>
+      <h3 id="form-title">Ask about catering</h3>
+      <p class="form-help">Fill this in and it opens an email to us with the details.</p>
+      <div class="row2">
+        <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="row2">
+        <div><label for="f-date">Event date</label><input id="f-date" name="date" type="date"></div>
+        <div><label for="f-people">How many people?</label><input id="f-people" name="people" type="number" min="1" inputmode="numeric"></div>
+      </div>
+      <div><label for="f-msg">Dishes you're thinking of</label><textarea id="f-msg" name="msg"></textarea></div>
+      <button class="btn btn-red" type="submit">Email my request</button>
+      <p class="form-help">Or email <a href="mailto:manilafastfoodndesserts@yahoo.com">manilafastfoodndesserts@yahoo.com</a> directly.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Manila Fast Food &amp; Desserts · 8979 Mira Mesa Blvd, San Diego · <a href="tel:+18585780968">(858) 578-0968</a></span>
+    <span>Concept preview by Harry, not the official site</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-red" href="tel:+18585780968"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (858) 578-0968</a></div>
+
+<script>
+(function(){
+  var picks=[], base='rice';
+  var trays=[].slice.call(document.querySelectorAll('.tray'));
+  var s1=document.getElementById('slot1'), s2=document.getElementById('slot2');
+  var sum=document.getElementById('summary'), noodles=document.getElementById('noodles'), baseShape=document.getElementById('base-shape');
+  function render(){
+    trays.forEach(function(t){t.setAttribute('aria-pressed',picks.indexOf(t)>-1?'true':'false')});
+    s1.setAttribute('fill',picks[0]?picks[0].dataset.color:'#EEF0EE');
+    s2.setAttribute('fill',picks[1]?picks[1].dataset.color:'#EEF0EE');
+    noodles.setAttribute('opacity',base==='pancit'?'1':'0');
+    baseShape.setAttribute('fill',base==='pancit'?'#F0DFA8':'#F7F4EC');
+    var b=base==='pancit'?'with pancit':'over rice';
+    if(!picks.length) sum.textContent='Pick two dishes to fill your plate.';
+    else if(picks.length===1) sum.textContent=picks[0].dataset.dish+' '+b+'. Pick one more.';
+    else sum.textContent=picks[0].dataset.dish+' and '+picks[1].dataset.dish+' '+b+'.';
+    if(window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&picks.length){gsap.fromTo(picks.length===1?s1:s2,{scale:.9,transformOrigin:'150px 150px'},{scale:1,duration:.35,ease:'power2.out'});}
+  }
+  trays.forEach(function(t){t.addEventListener('click',function(){
+    var i=picks.indexOf(t);
+    if(i>-1) picks.splice(i,1); else { if(picks.length===2) picks.shift(); picks.push(t); }
+    render();
+  })});
+  [].forEach.call(document.querySelectorAll('.base button'),function(btn){btn.addEventListener('click',function(){
+    base=btn.dataset.base;
+    [].forEach.call(document.querySelectorAll('.base button'),function(x){x.setAttribute('aria-pressed',x===btn?'true':'false')});
+    render();
+  })});
+  document.getElementById('reset').addEventListener('click',function(){picks=[];render();});
+  document.getElementById('cater').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target, name=f.name.value.trim();
+    if(!name){f.name.setCustomValidity('Enter your name so we know who to reply to.');f.name.reportValidity();f.name.setCustomValidity('');f.name.focus();return;}
+    var body='Name: '+name+'\nPhone: '+f.phone.value+'\nEvent date: '+f.date.value+'\nPeople: '+f.people.value+'\n\n'+f.msg.value;
+    location.href='mailto:manilafastfoodndesserts@yahoo.com?subject='+encodeURIComponent('Catering request from '+name)+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap) return;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  if(reduce) return;
+  var tl=gsap.timeline({defaults:{ease:'power3.out'}});
+  tl.from('.hl',{yPercent:60,autoAlpha:0,duration:.7,stagger:.14})
+    .from('.hero .lede,.hero .ctas,.hero .gloss',{y:14,autoAlpha:0,duration:.5,stagger:.08},'-=.35')
+    .from('.pan',{y:18,autoAlpha:0,duration:.45,stagger:{each:.07,from:'start'}},'-=.6');
+  ScrollTrigger.batch('.reveal',{start:'top 88%',once:true,onEnter:function(els){gsap.from(els,{y:22,autoAlpha:0,duration:.6,stagger:.08,ease:'power2.out'})}});
+  ScrollTrigger.batch('.tray',{start:'top 92%',once:true,onEnter:function(els){gsap.from(els,{y:16,autoAlpha:0,duration:.4,stagger:.04,ease:'power2.out',clearProps:'transform,opacity,visibility'})}});
+});
+</script>
+</body>
+</html>

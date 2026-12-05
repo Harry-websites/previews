@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiko's Place Seafood · Baja fish tacos in Mission Valley since 1983</title>
+<meta name="description" content="Family-owned Baja-style fish taco truck, from a San Felipe recipe, since 1983. Mission Center Rd at Hazard Center Dr, Mission Valley. Happy hour 2–5pm daily.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<style>
+  :root{
+    --foam:#EEF6F4; --white:#FFFFFF; --ink:#0B2A30; --ink-2:#2F4C51; --muted:#52696D;
+    --truck:#0F6E68; --truck-deep:#0B4F4B; --sea:#0B3B44;
+    --sun:#F6C445; --chili:#C2382B; --line:rgba(11,42,48,.14);
+    --r:12px; --ease:cubic-bezier(.2,.7,.2,1);
+    --sign:"Shrikhand",Georgia,serif; --body:"Figtree",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--foam);-webkit-font-smoothing:antialiased}
+  svg{display:block;max-width:100%}
+  a{color:inherit}
+  img{max-width:100%}
+  .skip{position:absolute;left:-1000px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .concept{background:var(--ink);color:#C9D8D6;font-size:13px;text-align:center;padding:8px 16px}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:40;background:var(--truck-deep);color:#fff}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--sign);font-size:22px;line-height:1;color:var(--sun)}
+  .brand svg{width:36px;height:36px;flex:none}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;font-weight:500}
+  .nav ul a{text-decoration:none;color:#D5ECE9;transition:color .2s var(--ease)}
+  .nav ul a:hover{color:#fff}
+  @media(min-width:880px){.nav ul{display:flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:background-color .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn svg{width:18px;height:20px}
+  .btn-sun{background:var(--sun);color:var(--ink)}
+  .btn-sun:hover{background:#FFD566}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-ink{background:var(--ink);color:#fff}
+  .btn-ink:hover{background:var(--sea)}
+  .nav .btn{min-height:44px;padding:0 16px;font-size:15px}
+  .nav .btn span.long{display:none}
+  @media(min-width:520px){.nav .btn span.long{display:inline}}
+
+  /* awning */
+  .awning{display:block;width:100%;height:48px;background:var(--truck-deep)}
+  .awning svg{width:100%;height:48px}
+
+  /* hero */
+  .hero{background:var(--truck);color:#fff;position:relative;overflow:hidden;padding:36px 0 0}
+  .hero .wrap{display:grid;gap:36px;align-items:end}
+  @media(min-width:960px){.hero .wrap{grid-template-columns:1.15fr .85fr;gap:24px}}
+  .hero-copy{padding-bottom:40px}
+  .hero .kicker{font-weight:600;color:#CFEAE6;font-size:16px;margin-bottom:16px}
+  .hero h1{font-family:var(--sign);font-weight:400;font-size:clamp(46px,9vw,96px);line-height:.98;color:var(--sun);letter-spacing:-.005em;text-shadow:0 3px 0 var(--truck-deep)}
+  .hero h1 em{font-style:normal;color:#fff;display:block}
+  .hero p.lede{font-size:clamp(18px,2vw,21px);max-width:31ch;margin:24px 0 28px;color:#E6F4F2}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-art{align-self:end;position:relative;max-width:520px;width:100%;justify-self:center}
+  .hero-art svg{width:100%;height:auto}
+  .hero-art .badge{position:absolute;right:2%;top:-8px;width:120px;height:120px}
+  @media(min-width:960px){.hero-art .badge{width:140px;height:140px;right:-4%;top:-28px}}
+
+  /* happy hour band */
+  .hh{background:var(--sun);color:var(--ink)}
+  .hh .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding:20px 0}
+  .hh strong{font-family:var(--sign);font-weight:400;font-size:24px;line-height:1.1}
+  .hh p{font-size:17px;font-weight:500}
+  .hh .price{font-weight:600;white-space:nowrap}
+
+  section{padding:88px 0}
+  .eyebrow{color:var(--chili);font-weight:600;font-size:15px;margin-bottom:12px}
+  h2{font-family:var(--sign);font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1.04;color:var(--sea);margin-bottom:20px}
+  .intro{max-width:56ch;color:var(--ink-2);font-size:18px}
+
+  /* menu */
+  .menu-grid{display:grid;gap:20px;margin-top:40px}
+  @media(min-width:820px){.menu-grid{grid-template-columns:1.3fr 1fr 1fr}}
+  .dish{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:12px}
+  .dish svg{width:64px;height:64px}
+  .dish h3{font-size:22px;line-height:1.2;font-weight:600}
+  .dish p{color:var(--ink-2)}
+  .dish .tag{margin-top:auto;font-weight:600;color:var(--truck)}
+  .dish.feature{background:var(--sea);color:#fff;border-color:var(--sea)}
+  .dish.feature p{color:#CFE3E1}
+  .dish.feature .tag{color:var(--sun)}
+  .board-note{margin-top:24px;color:var(--muted);font-size:16px}
+
+  /* story */
+  .story{background:var(--white)}
+  .story .wrap{display:grid;gap:44px;align-items:center}
+  @media(min-width:900px){.story .wrap{grid-template-columns:1fr 1fr}}
+  .story p+p{margin-top:16px}
+  .story .body{color:var(--ink-2);font-size:18px;max-width:52ch}
+  .route{background:var(--foam);border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+  .route svg{width:100%;height:auto}
+  .route figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+
+  /* reviews */
+  .reviews-grid{display:grid;gap:20px;margin-top:36px}
+  @media(min-width:820px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
+  .review{border:2px dashed rgba(11,42,48,.28);border-radius:var(--r);padding:24px;min-height:172px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.55)}
+  .review .ph{font-size:13px;font-weight:600;color:var(--chili)}
+  .review p{color:var(--muted)}
+  .review .who{margin-top:auto;font-weight:600;color:var(--ink-2);font-size:15px}
+
+  /* find */
+  .find{background:var(--sea);color:#fff}
+  .find h2{color:var(--sun)}
+  .find .eyebrow{color:#F3A196}
+  .find .wrap{display:grid;gap:40px;align-items:start}
+  @media(min-width:900px){.find .wrap{grid-template-columns:.95fr 1.05fr}}
+  .facts{list-style:none;display:grid;gap:20px;margin:28px 0 32px}
+  .facts li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+  .facts svg{width:24px;height:24px;color:var(--sun);margin-top:3px}
+  .facts b{display:block;font-weight:600}
+  .facts span{color:#C7DDDB}
+  .near{color:#C7DDDB;font-size:16px;max-width:46ch}
+  .mapcard{background:#0E4A54;border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+  .mapcard svg{width:100%;height:auto}
+  .mapcard .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 20px;font-size:14px;color:#BBD3D1;border-top:1px solid rgba(255,255,255,.12)}
+  .mapcard a{color:var(--sun);font-weight:600}
+
+  /* contact */
+  .contact .wrap{display:grid;gap:32px}
+  @media(min-width:860px){.contact .wrap{grid-template-columns:1.1fr .9fr;align-items:center}}
+  .contact-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:grid;gap:16px}
+  .contact-card a.row{display:flex;align-items:center;gap:16px;text-decoration:none;font-weight:600;font-size:18px;padding:8px 0;min-height:44px}
+  .contact-card a.row:hover span{text-decoration:underline}
+  .contact-card svg{width:22px;height:24px;color:var(--truck);flex:none}
+  .contact-card small{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+
+  footer{background:var(--ink);color:#A9BEBC;font-size:14px;padding:28px 0 92px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media(min-width:760px){footer{padding-bottom:28px}}
+
+  /* sticky mobile call */
+  .callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;padding-bottom:env(safe-area-inset-bottom)}
+  .callbar .btn{width:100%;box-shadow:0 8px 24px rgba(11,42,48,.28)}
+  @media(min-width:760px){.callbar{display:none}}
+
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kiko's Place Seafood, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F6C445"/><path d="M9 25c5-7 13-9 21-6l7-5-2 9 2 9-7-5c-8 3-16 1-21-6z" fill="#0B4F4B"/><circle cx="17" cy="23" r="1.8" fill="#F6C445"/></svg>
+      Kiko's Place
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#find">Find the truck</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn-sun" href="tel:+16193417397"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call<span class="long"> the truck</span></span></a>
+  </div>
+</header>
+
+<main id="main">
+<div class="awning" aria-hidden="true">
+  <svg viewBox="0 0 1200 46" preserveAspectRatio="none">
+    <defs><pattern id="stripe" width="80" height="46" patternUnits="userSpaceOnUse"><rect width="40" height="46" fill="#FFFFFF"/><rect x="40" width="40" height="46" fill="#1FA197"/></pattern></defs>
+    <path d="M0 0H1200V26 Q1180 46 1160 26 Q1140 46 1120 26 Q1100 46 1080 26 Q1060 46 1040 26 Q1020 46 1000 26 Q980 46 960 26 Q940 46 920 26 Q900 46 880 26 Q860 46 840 26 Q820 46 800 26 Q780 46 760 26 Q740 46 720 26 Q700 46 680 26 Q660 46 640 26 Q620 46 600 26 Q580 46 560 26 Q540 46 520 26 Q500 46 480 26 Q460 46 440 26 Q420 46 400 26 Q380 46 360 26 Q340 46 320 26 Q300 46 280 26 Q260 46 240 26 Q220 46 200 26 Q180 46 160 26 Q140 46 120 26 Q100 46 80 26 Q60 46 40 26 Q20 46 0 26Z" fill="url(#stripe)"/>
+  </svg>
+</div>
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="kicker">Mission Center Rd at Hazard Center Dr</p>
+      <h1 id="hero-title"><span class="h-line">Baja fish tacos,</span> <em class="h-line">San Felipe style</em></h1>
+      <p class="lede">A family recipe that started on the beach in San Felipe, served from our truck in Mission Valley since 1983.</p>
+      <div class="ctas">
+        <a class="btn btn-sun" href="tel:+16193417397"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(619) 341-7397</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=5494+Mission+Center+Rd+San+Diego+CA+92108" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of two fish tacos on a paper boat with a lime wedge">
+        <ellipse cx="260" cy="350" rx="230" ry="26" fill="#0B4F4B"/>
+        <!-- paper boat -->
+        <path d="M60 250 L460 250 L420 340 L100 340 Z" fill="#FFFFFF"/>
+        <path d="M60 250 L460 250 L452 268 L68 268 Z" fill="#E3EEEC"/>
+        <path d="M100 340 L420 340" stroke="#C9DAD7" stroke-width="2"/>
+        <!-- taco 1 -->
+        <g class="taco t1">
+          <path d="M90 250 C90 150 250 150 250 250 Z" fill="#F2D27A"/>
+          <path d="M104 238 C110 185 160 170 196 178 C220 184 236 208 238 238 Z" fill="#E2A53A"/>
+          <path d="M112 226 C132 196 196 190 226 222" stroke="#C97C22" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M108 214 q20 -14 40 -4 q18 -16 38 -6 q20 -10 40 6" stroke="#7FBF4C" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M118 202 q30 -10 56 -4 q26 -6 48 8" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity=".95"/>
+          <circle cx="150" cy="196" r="5" fill="#C2382B"/><circle cx="188" cy="190" r="5" fill="#C2382B"/>
+        </g>
+        <!-- taco 2 -->
+        <g class="taco t2">
+          <path d="M240 250 C240 140 420 140 420 250 Z" fill="#F2D27A"/>
+          <path d="M256 238 C262 178 318 162 356 170 C384 176 404 204 406 238 Z" fill="#E2A53A"/>
+          <path d="M264 226 C288 190 358 184 394 218" stroke="#C97C22" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M260 212 q22 -16 44 -6 q20 -16 42 -6 q22 -10 44 8" stroke="#7FBF4C" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M270 198 q32 -12 62 -4 q28 -6 52 10" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity=".95"/>
+          <circle cx="306" cy="190" r="5" fill="#C2382B"/><circle cx="350" cy="184" r="5" fill="#C2382B"/>
+        </g>
+        <!-- lime -->
+        <g class="lime">
+          <path d="M408 300 a44 44 0 0 1 88 0 z" fill="#5E9E2F"/>
+          <path d="M416 300 a36 36 0 0 1 72 0 z" fill="#C6E27A"/>
+          <path d="M452 300 L428 276 M452 300 L452 266 M452 300 L476 276" stroke="#9CC84E" stroke-width="3"/>
+        </g>
+      </svg>
+      <svg class="badge" viewBox="0 0 140 140" role="img" aria-label="Family-owned since 1983">
+        <defs><path id="ring" d="M70 70 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs>
+        <circle cx="70" cy="70" r="66" fill="#C2382B"/>
+        <circle cx="70" cy="70" r="60" fill="none" stroke="#F6C445" stroke-width="2" stroke-dasharray="3 5"/>
+        <text font-family="Figtree,sans-serif" font-weight="600" font-size="12.5" fill="#FFFFFF" letter-spacing="2.2"><textPath href="#ring">FAMILY-OWNED · SAN FELIPE RECIPE ·</textPath></text>
+        <text x="70" y="66" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="13" fill="#F6C445">since</text>
+        <text x="70" y="92" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="30" fill="#FFFFFF">1983</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="hh">
+  <div class="wrap">
+    <strong>Happy hour, 2–5pm daily</strong>
+    <p>Two fish tacos and a drink, <span class="price">$13.99</span>. And a free cup of fish broth while you wait.</p>
+  </div>
+</div>
+
+<section id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <p class="eyebrow">At the window</p>
+    <h2 id="menu-title">What people line up for</h2>
+    <p class="intro">We keep it simple and do it the way Kiko did in San Felipe. Order at the window, grab a cup of broth, and your tacos come out hot.</p>
+    <div class="menu-grid">
+      <article class="dish feature reveal">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 46C6 22 58 22 58 46Z" fill="#F2D27A"/><path d="M12 42c2-12 14-16 22-15 8 1 14 7 16 15Z" fill="#E2A53A"/><path d="M12 38q8-6 14-2q8-6 14-2q8-4 14 2" stroke="#7FBF4C" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+        <h3>Baja-style fish tacos</h3>
+        <p>The recipe that started it all, unchanged since the beach days in San Felipe. This is the one to order first.</p>
+        <span class="tag">Our signature</span>
+      </article>
+      <article class="dish reveal">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#F6C445"/><path d="M32 18v15l9 6" stroke="#0B3B44" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+        <h3>Happy hour combo</h3>
+        <p>Every day from 2 to 5pm: two fish tacos and a drink for $13.99.</p>
+        <span class="tag">2–5pm daily</span>
+      </article>
+      <article class="dish reveal">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 26h36l-4 26H18Z" fill="#FFFFFF" stroke="#0F6E68" stroke-width="3"/><path d="M24 20c0-4 4-4 4-8M34 20c0-4 4-4 4-8" stroke="#52696D" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M17 34h30" stroke="#E2A53A" stroke-width="4"/></svg>
+        <h3>Cup of fish broth</h3>
+        <p>On the house while you wait for your order. Ask for it at the window.</p>
+        <span class="tag">Free with your order</span>
+      </article>
+    </div>
+    <p class="board-note">The full menu is posted on the board at the truck</p>
+  </div>
+</section>
+
+<section class="story" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2 id="story-title">From a beach in San Felipe to Mission Valley</h2>
+      <div class="body">
+        <p>Kiko's fish taco recipe started beachside in San Felipe, Baja California. In 1983 it crossed the border and found a home on a truck in San Diego.</p>
+        <p>More than forty years later it's still a family business. Today Kiko's children, Dulce and Xavier, run the truck and keep the recipe the way their dad made it.</p>
+      </div>
+    </div>
+    <figure class="route reveal">
+      <svg viewBox="0 0 420 420" role="img" aria-label="Map sketch: route from San Felipe, Baja California, north to San Diego">
+        <path d="M70 30 C110 60 130 120 150 170 C170 230 200 300 250 400" stroke="#C9DAD7" stroke-width="40" fill="none" stroke-linecap="round" opacity=".6"/>
+        <path d="M300 20 C290 120 300 200 330 300 C340 340 336 380 330 410" stroke="#BCD7D2" stroke-width="2" fill="none" stroke-dasharray="2 6"/>
+        <text x="306" y="300" font-family="Figtree,sans-serif" font-size="12" fill="#52696D" transform="rotate(78 306 300)">Sea of Cortez</text>
+        <path d="M40 60 L380 60" stroke="#52696D" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <text x="380" y="52" text-anchor="end" font-family="Figtree,sans-serif" font-size="12" fill="#52696D">US · Mexico</text>
+        <path id="trip" class="trip" d="M300 360 C280 280 230 220 190 160 C160 116 130 80 110 42" stroke="#C2382B" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="1 0"/>
+        <circle cx="300" cy="360" r="9" fill="#0F6E68"/>
+        <text x="282" y="392" font-family="Figtree,sans-serif" font-weight="600" font-size="16" fill="#0B2A30">San Felipe, BC</text>
+        <circle cx="110" cy="42" r="9" fill="#C2382B"/>
+        <text x="128" y="36" font-family="Figtree,sans-serif" font-weight="600" font-size="16" fill="#0B2A30">Mission Valley</text>
+        <text x="200" y="244" font-family="Shrikhand,Georgia,serif" font-size="22" fill="#0B3B44">1983</text>
+      </svg>
+      <figcaption>Not to scale</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <p class="eyebrow">Word of mouth</p>
+    <h2 id="reviews-title">Over a thousand reviews on Yelp</h2>
+    <p class="intro">A few of our favorites will go here, quoted with permission.</p>
+    <div class="reviews-grid">
+      <figure class="review reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+      <figure class="review reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+      <figure class="review reveal"><span class="ph">Review placeholder</span><p>A real customer review will be added here.</p><span class="who">Customer name, source</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="find" aria-labelledby="find-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Find the truck</p>
+      <h2 id="find-title">Parked in Mission Valley</h2>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>5494 Mission Center Rd</b><span>At Hazard Center Dr, San Diego, CA 92108</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Happy hour 2–5pm, every day</b><span>Call for today's hours</span></div></li>
+      </ul>
+      <p class="near">An easy stop from Linda Vista, Serra Mesa, Old Town and Fashion Valley, just off I-8 and the 163.</p>
+    </div>
+    <figure class="mapcard reveal">
+      <svg viewBox="0 0 560 360" role="img" aria-label="Simple street map showing the truck at Mission Center Road and Hazard Center Drive, south of Interstate 8">
+        <rect width="560" height="360" fill="#0E4A54"/>
+        <path d="M0 70 C140 60 300 84 560 66" stroke="#16606B" stroke-width="34" fill="none"/>
+        <text x="24" y="54" font-family="Figtree,sans-serif" font-size="13" fill="#8FB3B1">I-8</text>
+        <path d="M0 210 L560 210" stroke="#1B6C77" stroke-width="16"/>
+        <text x="24" y="238" font-family="Figtree,sans-serif" font-size="13" fill="#9FC2C0">Hazard Center Dr</text>
+        <path d="M300 0 L300 360" stroke="#1B6C77" stroke-width="18"/>
+        <text x="314" y="330" font-family="Figtree,sans-serif" font-size="13" fill="#9FC2C0" transform="rotate(-90 314 330)">Mission Center Rd</text>
+        <path d="M120 120 L120 360" stroke="#155E68" stroke-width="10"/>
+        <path d="M0 300 C200 290 360 316 560 296" stroke="#2E7F7A" stroke-width="10" opacity=".7"/>
+        <text x="420" y="330" font-family="Figtree,sans-serif" font-size="13" fill="#8FB3B1">San Diego River</text>
+        <g class="pin">
+          <circle cx="300" cy="210" r="30" fill="#F6C445" opacity=".22"/>
+          <path d="M300 214 c-14-16-20-26-20-36a20 20 0 0 1 40 0c0 10-6 20-20 36z" fill="#C2382B"/>
+          <circle cx="300" cy="178" r="7" fill="#F6C445"/>
+        </g>
+        <rect x="334" y="150" width="128" height="34" rx="17" fill="#F6C445"/>
+        <text x="398" y="172" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="14" fill="#0B2A30">Kiko's truck</text>
+      </svg>
+      <div class="cap"><span>Map sketch, not to scale</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=5494+Mission+Center+Rd+San+Diego+CA+92108" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </figure>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Questions? Give us a call</h2>
+      <p class="intro">The quickest way to reach us is by phone during the day. You can also send an email or a message on Facebook.</p>
+    </div>
+    <div class="contact-card">
+      <a class="row" href="tel:+16193417397"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(619) 341-7397<small>Call the truck</small></span></a>
+      <a class="row" href="mailto:kikosplace1983@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>kikosplace1983@gmail.com<small>Email</small></span></a>
+      <a class="row" href="https://www.facebook.com/kikosplaceseafood" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg><span>facebook.com/kikosplaceseafood<small>Facebook</small></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kiko's Place Seafood · Family-owned since 1983 · Mission Valley, San Diego</span>
+    <span>Concept preview by Harry, not the official site</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-ink" href="tel:+16193417397"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (619) 341-7397</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+  if(!window.gsap) return;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis&&!reduce){var lenis=new Lenis({autoRaf:false,anchors:{offset:-72}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);}
+  if(reduce) return;
+  var tl=gsap.timeline({defaults:{ease:'power3.out'}});
+  tl.from('.hero-copy > *',{y:20,autoAlpha:0,duration:.6,stagger:.08})
+    .from('.hero-art',{y:24,autoAlpha:0,duration:.7},'-=.4');
+  ScrollTrigger.batch('.reveal',{start:'top 88%',once:true,onEnter:function(els){gsap.from(els,{y:24,autoAlpha:0,duration:.6,stagger:.08,ease:'power2.out'})}});
+  var trip=document.querySelector('.trip');
+  if(trip){var len=trip.getTotalLength();gsap.fromTo(trip,{strokeDasharray:len,strokeDashoffset:len},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.route',start:'top 75%',end:'bottom 55%',scrub:.6}});}
+});
+</script>
+</body>
+</html>
