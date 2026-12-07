@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyndi Runs with Scissors · Cuts, color and wedding hair in Serra Mesa</title>
+<meta name="description" content="Independent stylist Cyndi at Blonden salon, 2697 Mission Village Dr, San Diego. Cuts, color and balayage, extensions, wedding and event hair. Evening and Saturday appointments. Call (619) 599-6921.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFD9D4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%231F3BDB%27/%3E%3Ccircle cx=%2711%27 cy=%2722%27 r=%275%27 fill=%27none%27 stroke=%27%23FFD9D4%27 stroke-width=%273%27/%3E%3Ccircle cx=%2721%27 cy=%2722%27 r=%275%27 fill=%27none%27 stroke=%27%23FFD9D4%27 stroke-width=%273%27/%3E%3Cpath d=%27M12 17L22 5M20 17L10 5%27 stroke=%27%23fff%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+<style>
+/* Direction: "cut paper". The name is the brand, so a pair of scissors and a dashed cut-here line run
+   through the page. Blush paper, cobalt ink, tomato handles, one handwritten aside in Cyndi's voice.
+   Inspiration: Figma DESIGN.md (black-on-white editorial frame broken by big hand-cut color blocks). */
+:root{
+  --blush:#FFD9D4; --blush-2:#FFECE9; --cobalt:#1F3BDB; --tomato:#D9361F; --ink:#1C1A22; --ink-2:#55525E;
+  --white:#FFFFFF; --line:rgba(28,26,34,.16);
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --hand:"Caveat",cursive;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:84px}
+body{font-family:var(--display);font-size:18px;line-height:1.55;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+::selection{background:var(--cobalt);color:var(--white)}
+svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--white);padding:12px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.weddings :focus-visible,footer :focus-visible{outline-color:var(--blush)}
+
+.concept{background:var(--ink);color:#E6E3EC;font-size:13px;text-align:center;padding:8px 16px}
+
+.nav{position:sticky;top:0;z-index:40;background:var(--blush);border-bottom:2px solid var(--ink)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}
+.brand svg{width:30px;height:30px;flex:none}
+.nav ul{display:flex;gap:28px;list-style:none;font-weight:600;font-size:16px}
+.nav ul a{text-decoration:none;display:inline-block;padding:10px 0;background:linear-gradient(var(--tomato),var(--tomato)) 0 100%/0 3px no-repeat;transition:background-size .22s var(--ease-out)}
+.nav ul a:hover{background-size:100% 3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;font-family:var(--display);font-weight:700;font-size:18px;text-decoration:none;border-radius:14px;border:2px solid var(--ink);cursor:pointer;transition:transform .16s var(--ease-out),background-color .16s ease,color .16s ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-cobalt{background:var(--cobalt);color:var(--white)}
+.btn-paper{background:var(--white);color:var(--ink)}
+.btn-blush{background:var(--blush);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){
+  .btn-cobalt:hover{background:#1830B8}
+  .btn-paper:hover,.btn-blush:hover{background:var(--ink);color:var(--white)}
+}
+.nav .btn{min-height:44px;padding:0 18px;font-size:16px}
+
+/* hero */
+.hero{background:var(--blush);overflow:hidden}
+.hero .wrap{min-height:min(calc(100svh - 108px),760px);display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:56px 0}
+.hero h1{font-weight:800;font-size:clamp(44px,6.2vw,92px);line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--cobalt)}
+.aside{font-family:var(--hand);font-size:34px;line-height:1;color:var(--tomato);margin-top:16px;transform:rotate(-2deg);transform-origin:left center}
+.lede{font-size:20px;color:#3F3B48;max-width:44ch;margin-top:20px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.shears{width:100%;max-width:400px;margin-inline:auto}
+
+/* cut line */
+.cutline{position:relative;height:72px;background:var(--white);overflow:hidden}
+.cutline::before{content:"";position:absolute;left:0;right:0;top:35px;border-top:3px dashed var(--ink)}
+.cutline .done{position:absolute;left:0;right:0;top:35px;height:3px;background:var(--ink);transform:scaleX(0);transform-origin:left center}
+.cutline svg{position:absolute;left:0;top:10px;width:52px;height:52px}
+
+section{padding:96px 0}
+h2{font-weight:800;font-size:clamp(34px,4.6vw,62px);line-height:1;letter-spacing:-.03em;max-width:16ch;text-wrap:balance}
+.sub{font-size:19px;color:var(--ink-2);max-width:54ch;margin-top:16px}
+
+/* services */
+.menu{list-style:none;margin-top:48px;border-top:2px solid var(--ink)}
+.menu li{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:baseline;padding:28px 0;border-bottom:2px solid var(--ink)}
+.menu h3{transition:color .2s ease}
+@media (hover:hover) and (pointer:fine){.menu li:hover h3{color:var(--cobalt)}}
+.menu h3{font-weight:800;font-size:clamp(26px,3vw,40px);line-height:1.05;letter-spacing:-.02em}
+.menu p{color:var(--ink-2)}
+.note{margin-top:28px;font-size:16px;color:var(--ink-2);max-width:60ch}
+
+/* weddings */
+.weddings{background:var(--cobalt);color:var(--white)}
+.weddings .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.weddings .sub{color:#DCE2FF}
+.plan{list-style:none;display:grid;gap:12px}
+.plan li{background:rgba(255,255,255,.12);border-radius:16px;padding:20px 24px}
+.plan b{display:block;font-size:20px}
+.plan span{color:#DCE2FF;font-size:16px}
+
+/* gallery */
+.tiles{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:220px 220px;gap:16px;margin-top:48px}
+.tile{border-radius:20px;overflow:hidden;border:2px solid var(--ink)}
+.tile:first-child{grid-row:span 2}
+.tile svg{width:100%;height:100%;transition:transform .5s var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.tile:hover svg{transform:scale(1.03)}}
+
+/* about + reviews */
+.about{background:var(--blush-2)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.yelp{font-weight:800;font-size:clamp(72px,9vw,128px);line-height:.9;letter-spacing:-.04em;color:var(--cobalt)}
+.yelp + p{font-weight:600;font-size:20px;margin-top:8px}
+.quote{border:2px dashed rgba(28,26,34,.4);border-radius:16px;padding:20px 24px;color:var(--ink-2);margin-top:16px}
+.quote b{display:block;color:var(--ink);margin-bottom:4px}
+
+/* book */
+.book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.hours{list-style:none;margin-top:32px;border-top:2px solid var(--ink)}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600}
+.hours li span:last-child{font-variant-numeric:tabular-nums}
+.hours .off{color:var(--ink-2);font-weight:400}
+.where{margin-top:28px;display:grid;gap:6px}
+.where a{font-weight:700}
+form{background:var(--blush);border:2px solid var(--ink);border-radius:24px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form h3{grid-column:1/-1;font-weight:800;font-size:28px;line-height:1.15;letter-spacing:-.02em}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-weight:400;font-size:17px;color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{grid-column:1/-1}
+.form-note{grid-column:1/-1;font-size:15px;color:#3F3B48}
+
+footer{background:var(--ink);color:#C9C5D1;font-size:14px;padding:28px 0 104px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.callbar{display:none}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:auto;padding:36px 0 48px;gap:24px}
+  .shears{max-width:220px}
+  .menu li,.weddings .wrap,.about .wrap,.book .wrap{grid-template-columns:1fr}
+  .menu li{gap:8px;padding:24px 0}
+  .weddings .wrap,.about .wrap,.book .wrap{gap:40px}
+  .tiles{grid-template-columns:1fr 1fr;grid-template-rows:200px 150px 150px}
+  .tile:first-child{grid-row:auto;grid-column:span 2}
+  section{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}
+  .callbar .btn{flex:1;min-height:52px;font-size:17px;padding:0 12px;box-shadow:0 6px 20px rgba(28,26,34,.25)}
+}
+@media (max-width:480px){
+  .hero h1{font-size:44px}
+  .aside{font-size:28px}
+  .lede{font-size:18px}
+  .actions .btn{width:100%}
+  .nav .btn span{display:none}
+  .brand{font-size:17px}
+  form{grid-template-columns:1fr;padding:24px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Cyndi Runs with Scissors, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="10" cy="24" r="5" fill="none" stroke="#D9361F" stroke-width="3"/><circle cx="22" cy="24" r="5" fill="none" stroke="#D9361F" stroke-width="3"/><path d="M12 19L23 4M20 19L9 4" stroke="#1C1A22" stroke-width="3" stroke-linecap="round"/></svg>
+      Cyndi Runs with Scissors
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#weddings">Weddings</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#book">Hours and booking</a></li>
+    </ul>
+    <a class="btn btn-cobalt" href="tel:+16195996921"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <h1 data-enter>Cuts, color and <em>wedding hair</em> by Cyndi</h1>
+      <p class="aside" data-enter>yes, she runs with scissors</p>
+      <p class="lede" data-enter>An independent stylist at Blonden salon in Serra Mesa. Evening appointments Tuesday to Friday, and Saturdays from 10.</p>
+      <div class="actions" data-enter>
+        <a class="btn btn-cobalt" href="#book">Request an appointment</a>
+        <a class="btn btn-paper" href="tel:+16195996921">Call (619) 599-6921</a>
+      </div>
+    </div>
+    <svg class="shears" viewBox="-170 -190 340 380" role="img" aria-label="A pair of scissors with red handles">
+      <path d="M-128 -120q14-14 28 0t28 0M84 -150q12-12 24 0t24 0M-140 30q12-12 24 0t24 0M96 60q12-12 24 0" fill="none" stroke="#1F3BDB" stroke-width="6" stroke-linecap="round"/>
+      <g class="half-b" transform="rotate(20)">
+        <path d="M-9 0L0 -168L9 0z" fill="#3A3742"/>
+        <path d="M-8 0h16l-10 64h-16z" fill="#1C1A22"/>
+        <ellipse cx="-20" cy="106" rx="30" ry="40" fill="none" stroke="#D9361F" stroke-width="16"/>
+      </g>
+      <g class="half-a" transform="rotate(-20)">
+        <path d="M-9 0L0 -168L9 0z" fill="#1C1A22"/>
+        <path d="M-8 0h16l10 64h-16z" fill="#1C1A22"/>
+        <ellipse cx="20" cy="106" rx="30" ry="40" fill="none" stroke="#D9361F" stroke-width="16"/>
+      </g>
+      <circle r="7" fill="#FFFFFF" stroke="#1C1A22" stroke-width="3"/>
+    </svg>
+  </div>
+</section>
+
+<div class="cutline" aria-hidden="true">
+  <div class="done"></div>
+  <svg viewBox="0 0 52 52"><g transform="translate(26 26) rotate(90)"><path d="M-3 0L3 -24L6 0z" fill="#1C1A22" transform="rotate(-18)"/><path d="M3 0L-3 -24L-6 0z" fill="#1C1A22" transform="rotate(18)"/><circle cx="-8" cy="14" r="6" fill="#fff" stroke="#D9361F" stroke-width="4"/><circle cx="8" cy="14" r="6" fill="#fff" stroke="#D9361F" stroke-width="4"/></g></svg>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What Cyndi does</h2>
+    <p class="sub">One stylist, start to finish. You book with Cyndi and she's the one behind the chair.</p>
+    <ul class="menu">
+      <li><h3>Cuts</h3><p>A fresh shape or a tidy trim, cut to how you wear your hair day to day.</p></li>
+      <li><h3>Color and balayage</h3><p>From a root touch-up to hand-painted balayage. Bring photos of what you like.</p></li>
+      <li><h3>Hair extensions</h3><p>Added length or fullness, matched to your color.</p></li>
+      <li><h3>Wedding and special-occasion hair</h3><p>Styling for the bride, the wedding party, or a night you want to look your best.</p></li>
+      <li><h3>Fashion show styling</h3><p>Hair for runway shows, styled to the designer's brief.</p></li>
+    </ul>
+    <p class="note">Cyndi works with KEVIN.MURPHY products. Prices go here once she confirms them. For a quote today, call <a href="tel:+16195996921">(619) 599-6921</a>.</p>
+  </div>
+</section>
+
+<section class="weddings" id="weddings">
+  <div class="wrap">
+    <div>
+      <h2>Getting married? Start with the date</h2>
+      <p class="sub">Wedding and event hair is planned around the calendar, so tell Cyndi the date first. Then the look you want and how many people need styling.</p>
+      <div class="actions"><a class="btn btn-blush" href="#book">Ask about your date</a></div>
+    </div>
+    <ul class="plan">
+      <li><b>Send the date and the headcount</b><span>Bride only, or the whole wedding party</span></li>
+      <li><b>Share the look</b><span>Photos help more than descriptions</span></li>
+      <li><b>Agree the plan</b><span>Cyndi confirms what's possible and when</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>Color, extensions and updos</h2>
+    <p class="sub">Photo spots for Cyndi's own work. The drawings hold the place until her pictures go in.</p>
+    <div class="tiles">
+      <div class="tile"><svg viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder drawing of long balayage waves"><rect width="400" height="460" fill="#FFD9D4"/><g fill="none" stroke-linecap="round" stroke-width="26"><path d="M90 -20q-60 120 0 240t-10 260" stroke="#6B4226"/><path d="M150 -20q-60 120 0 240t-10 260" stroke="#8A5A33"/><path d="M210 -20q-60 120 0 240t-10 260" stroke="#B98347"/><path d="M270 -20q-60 120 0 240t-10 260" stroke="#D9A860"/><path d="M330 -20q-60 120 0 240t-10 260" stroke="#EBCB8B"/></g></svg></div>
+      <div class="tile"><svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder drawing of copper color"><rect width="300" height="220" fill="#1F3BDB"/><g fill="none" stroke-linecap="round" stroke-width="20"><path d="M-10 60q80-50 160 0t170 0" stroke="#B5532A"/><path d="M-10 110q80-50 160 0t170 0" stroke="#D9703A"/><path d="M-10 160q80-50 160 0t170 0" stroke="#F0A070"/></g></svg></div>
+      <div class="tile"><svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder drawing of a braided updo"><rect width="300" height="220" fill="#FFECE9"/><g fill="none" stroke="#1C1A22" stroke-width="10" stroke-linecap="round"><path d="M150 20q-50 30 0 60t0 60 0 60"/><path d="M150 20q50 30 0 60t0 60 0 60"/></g><circle cx="150" cy="30" r="16" fill="#D9361F"/></svg></div>
+      <div class="tile"><svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder drawing of long extensions"><rect width="300" height="220" fill="#D9361F"/><g fill="none" stroke-linecap="round" stroke-width="16"><path d="M70 -10v240M110 -10v240M150 -10v240M190 -10v240M230 -10v240" stroke="#FFD9D4"/></g><path d="M40 120h220" stroke="#1C1A22" stroke-width="4" stroke-dasharray="10 8"/></svg></div>
+      <div class="tile"><svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder drawing of soft curls"><rect width="300" height="220" fill="#FFD9D4"/><g fill="none" stroke="#1F3BDB" stroke-width="12" stroke-linecap="round"><path d="M60 40a26 26 0 1 1 26 26a26 26 0 1 0 26 26"/><path d="M150 60a26 26 0 1 1 26 26a26 26 0 1 0 26 26"/><path d="M80 130a26 26 0 1 1 26 26"/></g></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Your stylist is the whole team</h2>
+      <p class="sub">Cyndi is an independent stylist who works out of Blonden salon on Mission Village Dr. She keeps evening and Saturday hours, so you can come in after work instead of taking time off for a haircut.</p>
+    </div>
+    <div>
+      <div class="yelp">~29</div>
+      <p>Yelp reviews, praising her skill and her personality.</p>
+      <div class="quote"><b>Review placeholder</b>A real client review goes here, picked by Cyndi.</div>
+      <div class="quote"><b>Review placeholder</b>A real client review goes here, picked by Cyndi.</div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Evenings and Saturdays</h2>
+      <!-- HOURS: from the MapQuest listing. Edit these rows if Cyndi's hours change. -->
+      <ul class="hours">
+        <li><span>Tuesday</span><span>2pm–7:30pm</span></li>
+        <li><span>Wednesday to Friday</span><span>5pm–7:30pm</span></li>
+        <li><span>Saturday</span><span>10am–2pm</span></li>
+        <li class="off"><span>Sunday and Monday</span><span>Closed</span></li>
+      </ul>
+      <div class="where">
+        <span>At Blonden salon, 2697 Mission Village Dr, San Diego, CA 92123</span>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2697+Mission+Village+Dr+San+Diego+CA+92123" target="_blank" rel="noopener">Get directions</a>
+        <a href="tel:+16195996921">(619) 599-6921</a>
+        <a href="mailto:CyndiRunsWithScissors@gmail.com">CyndiRunsWithScissors@gmail.com</a>
+      </div>
+    </div>
+    <!-- shortcut: no backend yet, so the form opens the visitor's email app with the request filled in. Swap for a real booking tool when the full site is built. -->
+    <form id="request" action="mailto:CyndiRunsWithScissors@gmail.com" method="post" enctype="text/plain">
+      <h3>Request an appointment</h3>
+      <label>Your name<input name="Name" autocomplete="name" required></label>
+      <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+      <label>Service
+        <select name="Service">
+          <option>Cut</option><option>Color or balayage</option><option>Hair extensions</option><option>Wedding or event hair</option><option>Fashion show styling</option>
+        </select>
+      </label>
+      <label>Day and time you'd like<input name="When" placeholder="Thursday after 5pm"></label>
+      <label class="full">Anything Cyndi should know<textarea name="Notes"></textarea></label>
+      <button class="btn btn-cobalt" type="submit">Send my request</button>
+      <p class="form-note" id="form-note" role="status">This opens your email app with the request ready to send. Cyndi confirms the time herself.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Cyndi Runs with Scissors · at Blonden, 2697 Mission Village Dr, San Diego</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-cobalt" href="tel:+16195996921">Call Cyndi</a>
+  <a class="btn btn-paper" href="#book">Request a time</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+// Appointment form: build a readable email instead of the browser's raw field dump
+document.getElementById('request').addEventListener('submit', function(e){
+  e.preventDefault();
+  const d = new FormData(this), lines = [];
+  d.forEach((v, k) => { if(String(v).trim()) lines.push(k + ': ' + v); });
+  location.href = 'mailto:CyndiRunsWithScissors@gmail.com?subject=' + encodeURIComponent('Appointment request from ' + d.get('Name')) + '&body=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('form-note').textContent = 'Your email app should now be open with the request. Press send there to reach Cyndi.';
+});
+(function(){
+  if(!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    const lenis = new Lenis({autoRaf:false, anchors:true});
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t*1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  // Hero: copy settles, then the scissors snip twice
+  gsap.timeline({defaults:{ease:'power3.out'}})
+    .from('.hero [data-enter]', {y:24, autoAlpha:0, duration:.6, stagger:.07, clearProps:'opacity,visibility,transform'})
+    .from('.shears', {autoAlpha:0, scale:.94, transformOrigin:'50% 50%', duration:.6}, .1)
+    .fromTo('.half-a', {rotation:-20, svgOrigin:'0 0'}, {rotation:-6, svgOrigin:'0 0', duration:.16, ease:'power2.in', yoyo:true, repeat:3}, .7)
+    .fromTo('.half-b', {rotation:20, svgOrigin:'0 0'}, {rotation:6, svgOrigin:'0 0', duration:.16, ease:'power2.in', yoyo:true, repeat:3}, .7);
+  // Dealt moment: the scissors run along the cut-here line as it scrolls past
+  const line = document.querySelector('.cutline'), snip = line.querySelector('svg');
+  gsap.timeline({scrollTrigger:{trigger:line, start:'top 88%', end:'top 30%', scrub:.4, invalidateOnRefresh:true}})
+    .to(snip, {x:() => line.offsetWidth - 52, ease:'none'}, 0)
+    .to('.cutline .done', {scaleX:1, ease:'none'}, 0);
+})();
+</script>
+</body>
+</html>
