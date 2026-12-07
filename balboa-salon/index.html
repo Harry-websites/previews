@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balboa Salon · Organic hair color in Clairemont, San Diego</title>
+<meta name="description" content="Organic hair color, cuts for women and men, waxing, threading and skin care at 5929 Balboa Ave, San Diego. Open Tuesday to Saturday 10am–6pm. Call 858-278-0799.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#DDE7D6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%2716%27 fill=%27%231F3B2D%27/%3E%3Cpath d=%27M10 6q8 8 0 20M16 6q8 8 0 20M22 6q8 8 0 20%27 fill=%27none%27 stroke=%27%23D9A441%27 stroke-width=%272.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+<style>
+/* Direction: "plant pigment". Organic color is the specialty, so the page is the color of eucalyptus
+   and the only loud thing on it is a lock of hair in five natural shades. Quiet serif, lots of air.
+   Inspiration: Starbucks DESIGN.md (green color-block rhythm, full-pill buttons, whisper-soft surfaces). */
+:root{
+  --sage:#DDE7D6; --mist:#F3F7F0; --forest:#1F3B2D; --forest-2:#2C5140; --copper:#A8481F; --honey:#D9A441;
+  --ink:#1B2A22; --ink-2:#4E5F55; --white:#FFFFFF; --line:rgba(27,42,34,.16);
+  --display:"Gilda Display",Georgia,serif; --body:"DM Sans",system-ui,sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:88px}
+body{font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--mist);-webkit-font-smoothing:antialiased}
+::selection{background:var(--forest);color:var(--white)}
+svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--forest);color:var(--white);padding:12px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.organic :focus-visible,footer :focus-visible{outline-color:var(--honey)}
+
+.concept{background:var(--forest);color:#DCE8DF;font-size:13px;text-align:center;padding:8px 16px}
+
+.nav{position:sticky;top:0;z-index:40;background:var(--sage);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{font-family:var(--display);font-size:26px;line-height:1;text-decoration:none;color:var(--forest);min-height:44px;display:flex;align-items:center}
+.nav ul{display:flex;gap:32px;list-style:none;font-weight:500;font-size:16px}
+.nav ul a{text-decoration:none;display:inline-block;padding:10px 0;background:linear-gradient(var(--copper),var(--copper)) 0 100%/0 1.5px no-repeat;transition:background-size .25s var(--ease-out)}
+.nav ul a:hover{background-size:100% 1.5px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;font-family:var(--body);font-weight:700;font-size:17px;text-decoration:none;border-radius:28px;border:1.5px solid var(--forest);cursor:pointer;transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-forest{background:var(--forest);color:var(--white)}
+.btn-line{color:var(--forest)}
+.btn-honey{background:var(--honey);border-color:var(--honey);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){
+  .btn-forest:hover{background:var(--forest-2)}
+  .btn-line:hover{background:var(--forest);color:var(--white)}
+  .btn-honey:hover{background:#E6B95F}
+}
+.nav .btn{min-height:44px;padding:0 20px;font-size:16px}
+
+/* hero */
+.hero{background:var(--sage);position:relative;overflow:hidden}
+.hero .wrap{min-height:min(calc(100svh - 112px),740px);display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:64px 0}
+.hero .wrap>*{min-width:0}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,5.4vw,80px);line-height:1.04;letter-spacing:-.015em;color:var(--forest);text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.lede{font-size:20px;color:#3C4D43;max-width:46ch;margin-top:24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.open{margin-top:24px;font-size:16px;color:#3C4D43}
+.lock{width:100%;max-width:380px;margin-inline:auto;height:min(64vh,560px)}
+.lock path{fill:none;stroke-linecap:round;stroke-width:24}
+
+section{padding:104px 0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(32px,4vw,56px);line-height:1.06;letter-spacing:-.01em;color:var(--forest);max-width:17ch;text-wrap:balance}
+.sub{font-size:19px;color:var(--ink-2);max-width:54ch;margin-top:20px}
+
+/* services */
+.services .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.list{list-style:none;border-top:1px solid var(--forest)}
+.list li{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:baseline}
+.list h3{font-family:var(--display);font-weight:400;font-size:27px;line-height:1.1;color:var(--forest)}
+.list p{grid-column:1;color:var(--ink-2);font-size:17px;max-width:44ch}
+.list .who{font-size:15px;font-weight:500;color:var(--copper)}
+.note{margin-top:24px;font-size:16px;color:var(--ink-2)}
+
+/* organic band */
+.organic{background:var(--forest);color:var(--white)}
+.organic h2{color:var(--white);max-width:20ch}
+.organic .sub{color:#D3E0D6;max-width:60ch}
+.thread{width:100%;height:28px;margin-top:40px}
+.thread path{fill:none;stroke:var(--honey);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.pair h3{font-family:var(--display);font-weight:400;font-size:26px;line-height:1.1}
+.pair p{color:#D3E0D6;margin-top:8px}
+
+/* reviews */
+.reviews .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.yelp{font-family:var(--display);font-size:clamp(80px,9vw,136px);line-height:.85;color:var(--copper)}
+.yelp + p{font-weight:500;font-size:20px;margin-top:12px;max-width:26ch}
+.quote{background:var(--white);border:1.5px dashed rgba(27,42,34,.35);border-radius:20px;padding:24px 28px;color:var(--ink-2)}
+.quote + .quote{margin-top:16px}
+.quote b{display:block;color:var(--ink);margin-bottom:4px}
+
+/* book */
+.book{background:var(--sage)}
+.book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.hours{list-style:none;margin-top:32px;border-top:1px solid var(--forest)}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-weight:500}
+.hours li span:last-child{font-variant-numeric:tabular-nums}
+.where{margin-top:28px;display:grid;gap:6px}
+.where a{font-weight:700}
+form{background:var(--white);border-radius:28px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px;box-shadow:0 12px 40px -18px rgba(31,59,45,.35)}
+form h3{grid-column:1/-1;font-family:var(--display);font-weight:400;font-size:30px;line-height:1.1;color:var(--forest)}
+label{display:grid;gap:6px;font-weight:500;font-size:16px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--mist);border:1.5px solid rgba(27,42,34,.4);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:92px;resize:vertical}
+form .btn{grid-column:1/-1}
+.form-note{grid-column:1/-1;font-size:15px;color:var(--ink-2)}
+
+footer{background:var(--forest);color:#C5D5CA;font-size:14px;padding:28px 0 104px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.callbar{display:none}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:auto;padding:40px 0 0;gap:24px}
+  .lock{height:220px;max-width:none}
+  .services .wrap,.pair,.reviews .wrap,.book .wrap{grid-template-columns:1fr;gap:40px}
+  .pair{gap:28px}
+  section{padding:72px 0}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}
+  .callbar .btn{flex:1;min-height:52px;font-size:16px;padding:0 12px;box-shadow:0 6px 20px rgba(27,42,34,.25)}
+  .callbar .btn-line{background:var(--white)}
+}
+@media (max-width:480px){
+  .hero h1{font-size:40px}
+  .lede{font-size:18px}
+  .actions .btn{width:100%}
+  .nav .btn span{display:none}
+  form{grid-template-columns:1fr;padding:28px 20px}
+  .list li{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Balboa Salon, back to top">Balboa Salon</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#organic">Organic color</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#book">Hours and booking</a></li>
+    </ul>
+    <a class="btn btn-forest" href="tel:+18582780799"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <h1 data-enter>Organic hair color, done <em>gently</em>, on Balboa Ave</h1>
+      <p class="lede" data-enter>A Clairemont salon for women and men. Come in for color and a cut, and stay for waxing, threading or skin care.</p>
+      <div class="actions" data-enter>
+        <a class="btn btn-forest" href="tel:+18582780799"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 858-278-0799</a>
+        <a class="btn btn-line" href="#book">Request a time online</a>
+      </div>
+      <p class="open" data-enter>Tuesday to Saturday, 10am–6pm. Sunday and Monday by appointment.</p>
+    </div>
+    <svg class="lock" viewBox="0 0 380 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A lock of hair in five natural shades, from espresso to silver">
+      <path d="M70 -30C10 110 150 210 80 350S60 520 110 600" stroke="#3B2418"/>
+      <path d="M125 -30C65 110 205 210 135 350S115 520 165 600" stroke="#6E3F22"/>
+      <path d="M180 -30C120 110 260 210 190 350S170 520 220 600" stroke="#A8481F"/>
+      <path d="M235 -30C175 110 315 210 245 350S225 520 275 600" stroke="#D9A441"/>
+      <path d="M290 -30C230 110 370 210 300 350S280 520 330 600" stroke="#C8CEC4"/>
+    </svg>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div>
+      <h2>One salon for hair, waxing and skin care</h2>
+      <p class="sub">Tell us what you'd like when you call and we'll book the right amount of time for it.</p>
+    </div>
+    <div>
+      <ul class="list">
+        <li><h3>Organic hair color</h3><span class="who">The specialty</span><p>The color clients write reviews about. Bring a photo, or ask what would suit you.</p></li>
+        <li><h3>Cutting and styling</h3><span class="who">Women and men</span><p>A cut shaped to your hair and how much time you spend on it in the morning.</p></li>
+        <li><h3>Waxing and threading</h3><p>Quick, tidy hair removal, easy to add to a color or cut visit.</p></li>
+        <li><h3>Skin care</h3><p>Ask what's available when you book.</p></li>
+        <li><h3>Hair care products</h3><p>Salon products to take home, picked for your hair.</p></li>
+      </ul>
+      <p class="note">Prices go here once the salon confirms them. For a quote, call <a href="tel:+18582780799">858-278-0799</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="organic" id="organic">
+  <div class="wrap">
+    <h2>The color clients talk about</h2>
+    <p class="sub">Balboa Salon colors with organic hair color. On Yelp, clients describe an excellent colorist and stylist, and one calls Sherry a genius with organic color.</p>
+    <svg class="thread" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 98 0"/></svg>
+    <div class="pair">
+      <div><h3>Ask for Sherry or Mahnaz</h3><p>Reviewers mention both by name. Say who you'd like when you call.</p></div>
+      <div><h3>Bring the family</h3><p>The salon is listed as good for kids, and it has parking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div>
+      <h2>What clients say</h2>
+      <div class="yelp" style="margin-top:32px">~121</div>
+      <p>reviews on Yelp, and they are very positive.</p>
+    </div>
+    <div>
+      <div class="quote"><b>Review placeholder</b>A real client review goes here, picked by the salon.</div>
+      <div class="quote"><b>Review placeholder</b>A real client review goes here, picked by the salon.</div>
+      <div class="quote"><b>Review placeholder</b>A real client review goes here, picked by the salon.</div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Book your visit</h2>
+      <!-- HOURS: from balboasalonsd.com. Edit these rows if they change. -->
+      <ul class="hours">
+        <li><span>Tuesday to Saturday</span><span>10am–6pm</span></li>
+        <li><span>Sunday and Monday</span><span>By appointment</span></li>
+      </ul>
+      <div class="where">
+        <span>5929 Balboa Ave, San Diego, CA 92111</span>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=5929+Balboa+Ave+San+Diego+CA+92111" target="_blank" rel="noopener">Get directions</a>
+        <a href="tel:+18582780799">858-278-0799</a>
+        <a href="mailto:info@balboasalonsd.com">info@balboasalonsd.com</a>
+      </div>
+    </div>
+    <!-- shortcut: no backend yet, so the form opens the visitor's email app with the request filled in. Swap for real online booking when the full site is built. -->
+    <form id="request">
+      <h3>Request a time</h3>
+      <label>Your name<input name="Name" autocomplete="name" required></label>
+      <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+      <label>Service
+        <select name="Service">
+          <option>Organic hair color</option><option>Cut and style</option><option>Color and cut</option><option>Waxing or threading</option><option>Skin care</option>
+        </select>
+      </label>
+      <label>Day and time you'd like<input name="When" placeholder="Friday morning"></label>
+      <label class="full">Anything we should know<textarea name="Notes"></textarea></label>
+      <button class="btn btn-forest" type="submit">Send my request</button>
+      <p class="form-note" id="form-note" role="status">This opens your email app with the request ready to send. The salon replies to confirm your time.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Balboa Salon · 5929 Balboa Ave, San Diego, CA 92111</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-forest" href="tel:+18582780799">Call to book</a>
+  <a class="btn btn-line" href="#book">Request a time</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+// Booking form: build a readable email to the salon
+document.getElementById('request').addEventListener('submit', function(e){
+  e.preventDefault();
+  const d = new FormData(this), lines = [];
+  d.forEach((v, k) => { if(String(v).trim()) lines.push(k + ': ' + v); });
+  location.href = 'mailto:info@balboasalonsd.com?subject=' + encodeURIComponent('Appointment request from ' + d.get('Name')) + '&body=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('form-note').textContent = 'Your email app should now be open with the request. Press send there to reach the salon.';
+});
+(function(){
+  if(!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    const lenis = new Lenis({autoRaf:false, anchors:true});
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t*1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  const draw = el => { const n = el.getTotalLength(); return {strokeDasharray:n, strokeDashoffset:n}; };
+  // Hero: copy settles while the five shades are brushed in, darkest first
+  const tl = gsap.timeline({defaults:{ease:'power3.out'}});
+  tl.from('.hero [data-enter]', {y:20, autoAlpha:0, duration:.7, stagger:.08, clearProps:'all'});
+  document.querySelectorAll('.lock path').forEach((p, i) => tl.from(p, {...draw(p), duration:1.3, ease:'power2.out'}, .1 + i*.09));
+  // Dealt moment: a single honey strand is drawn across the color section the first time it comes into view
+  const thread = document.querySelector('.thread path');
+  gsap.from(thread, {...draw(thread), duration:1.6, ease:'power2.out', scrollTrigger:{trigger:'.organic', start:'top 85%', once:true}});
+})();
+</script>
+</body>
+</html>
