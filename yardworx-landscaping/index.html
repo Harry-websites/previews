@@ -167,7 +167,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <h1 data-hero>Less lawn. <span>More backyard</span></h1>
       <p class="lede" data-hero>Landscape design and backyard remodels across San Diego County: pavers, turf, drought-tolerant planting and lighting, designed as one plan.</p>
       <div class="ctas" data-hero>
-        <a class="btn btn-sun" href="#contact">Get a free quote</a>
+        <a class="btn btn-sun" href="#contact">Get a quote</a>
         <a class="btn btn-outline" href="tel:+16193801411">(619) 380-1411</a>
       </div>
     </div>
@@ -217,7 +217,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section class="svc" id="services">
   <div class="wrap">
-    <p class="eyebrow">Services</p>
     <h2>Everything the remodel needs, from one crew</h2>
     <p class="intro">Design and build come from the same team, so the plan you sign off is the yard you get.</p>
     <div class="svc-list">
@@ -251,9 +250,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="work">
   <div class="wrap">
-    <p class="eyebrow">Projects</p>
     <h2>Recent backyards</h2>
-    <p class="intro">Project photos go here.</p>
+    <p class="intro">Placeholder frames until YardWorx adds its own project photos.</p>
     <div class="gallery">
       <div class="ph big" data-reveal><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="250" fill="#EADFC8"/><path d="M0 170h400v80H0z" fill="#D9C9A8"/><path d="M60 250l60-80h160l60 80z" fill="#C9B89A"/><circle cx="330" cy="60" r="22" fill="#F7C9A4"/></svg><span>Project photo: full backyard remodel</span></div>
       <div class="ph" data-reveal><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="#D7E7E1"/><path d="M0 140h200v60H0z" fill="#6E9F5B"/></svg><span>Project photo: turf</span></div>
@@ -267,7 +265,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="about" id="about">
   <div class="wrap">
     <div data-reveal>
-      <p class="eyebrow">About</p>
       <h2>Designed by the person who builds it</h2>
       <p class="intro">YardWorx is led by founder and lead designer Dillon Ellinwood. Every project starts with a design for the whole yard, so the patio, planting, water and light work together instead of being added one at a time.</p>
     </div>
@@ -281,7 +278,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section class="reviews" id="reviews">
   <div class="wrap">
-    <p class="eyebrow">Reviews</p>
     <h2>From San Diego homeowners</h2>
     <div class="grid">
       <figure class="rv" data-reveal><p>Customer review goes here, quoted with permission.</p><small>Customer name · Neighborhood</small></figure>
@@ -295,7 +291,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="area" id="area">
   <div class="wrap">
     <div data-reveal>
-      <p class="eyebrow">Area served</p>
       <h2>All of San Diego County</h2>
       <p class="intro">From the coast to the inland valleys. If you're in the county, we'll come out and take a look.</p>
     </div>
@@ -317,7 +312,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="contact" id="contact">
   <div class="wrap">
     <div data-reveal>
-      <p class="eyebrow">Get a free quote</p>
       <h2>Tell us what the yard should be</h2>
       <p class="intro">Call, email, or send the form. We'll come out, look at the space and talk through options.</p>
       <a class="big-link" href="tel:+16193801411">(619) 380-1411</a>
@@ -372,7 +366,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     tl.from("[data-hero]",{y:26,autoAlpha:0,duration:.7,stagger:.1})
       .fromTo(o,{v:88},{v:50,duration:1.3,ease:"power2.inOut",onUpdate:function(){set(o.v.toFixed(1));r.value=Math.round(o.v);}},"-=.2");
     gsap.set("[data-reveal]",{y:22,autoAlpha:0});
-    ScrollTrigger.batch("[data-reveal]",{start:"top 88%",once:true,
+    ScrollTrigger.batch("[data-reveal]",{start:"top bottom",once:true,
       onEnter:function(els){gsap.to(els,{y:0,autoAlpha:1,duration:.6,stagger:.07,ease:"power2.out"});}});
   });
 })();

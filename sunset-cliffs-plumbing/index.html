@@ -3,366 +3,376 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sunset Cliffs Plumbing · Point Loma &amp; Ocean Beach plumbers</title>
-<meta name="description" content="Family-owned plumbers in Point Loma, San Diego. Leak detection, repipes, water heaters, drains and emergency plumbing. Call (619) 416-7071.">
-<meta name="robots" content="noindex">
+<title>Sunset Cliffs Plumbing · Plumbers in Point Loma &amp; Ocean Beach</title>
+<meta name="description" content="Family-owned plumbers in Point Loma, San Diego 92107. Leak detection, repipes, water heaters, drains and emergency plumbing. Flat-rate pricing. Call (619) 416-7071.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E2A3B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
 <style>
-  :root{
-    --fog:#EEF0EC; --surface:#FFFFFF; --sand:#E7DED1;
-    --ink:#142629; --ink-2:#3B4E52; --muted:#5F7175;
-    --line:rgba(20,38,41,.10); --tide:#17393F; --tide-2:#21484F;
-    --sunset:#E8744A; --sunset-ink:#A94326;
-    --r-ctl:10px; --r-card:16px;
-    --ease:cubic-bezier(.2,.7,.2,1);
-    --display:"Bricolage Grotesque",system-ui,sans-serif;
-    --body:"Public Sans",system-ui,sans-serif;
-    --mono:"IBM Plex Mono",ui-monospace,monospace;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-padding-top:72px}
-  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--fog);-webkit-font-smoothing:antialiased}
-  img,svg{display:block;max-width:100%}
-  a{color:inherit}
-  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
-  .skip:focus{left:8px}
-  :focus-visible{outline:3px solid var(--sunset);outline-offset:3px;border-radius:4px}
-  .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+/* Direction: "harbor chart". Deep harbor navy, sea-glass, sandstone cliff, one signal-orange for every call.
+   Inspiration: Airbnb DESIGN.md (one brand voltage on a calm canvas, generous radius). */
+:root{
+  --harbor:#0E2A3B; --harbor-2:#173E52; --glass:#A9D3C8; --glass-soft:#E3F0EC;
+  --cliff:#D9C3A2; --paper:#F7F8F6; --white:#fff;
+  --ink:#10222D; --ink-2:#405562; --line:rgba(16,34,45,.12);
+  --signal:#C9461D; --signal-press:#A8381A;
+  --display:"Familjen Grotesk",system-ui,sans-serif; --body:"Source Sans 3",system-ui,sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:80px}
+body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:6px}
 
-  .concept{background:var(--ink);color:#D5DEDD;font-size:13px;text-align:center;padding:6px 16px;font-family:var(--mono)}
+.concept{background:#061821;color:#C9D6DB;font-size:13px;text-align:center;padding:7px 16px;letter-spacing:.01em}
 
-  header.nav{position:sticky;top:0;z-index:40;background:rgba(238,240,236,.92);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line)}
-  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:-.01em}
-  .brand svg{width:28px;height:28px}
-  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;color:var(--ink-2)}
-  .nav ul a{text-decoration:none;transition:color .2s var(--ease)}
-  .nav ul a:hover{color:var(--ink)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:var(--r-ctl);font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),transform .15s var(--ease),border-color .2s var(--ease)}
-  .btn:active{transform:scale(.98)}
-  .btn svg{width:18px;height:18px}
-  .btn-sun{background:var(--sunset);color:var(--ink)}
-  .btn-sun:hover{background:#EF8660}
-  .btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
-  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-  .nav .btn{min-height:40px;padding:0 14px;font-size:15px}
-  .nav .btn span.full{display:none}
-  @media (min-width:880px){.nav ul{display:flex}.nav .btn span.full{display:inline}}
+.nav{position:sticky;top:0;z-index:40;background:rgba(247,248,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:-.01em;min-height:44px}
+.brand svg{width:30px;height:30px}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{text-decoration:none;font-weight:500;color:var(--ink-2);background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .25s var(--ease-out),color .2s}
+.nav ul a:hover{color:var(--ink);background-size:100% 2px}
 
-  /* hero */
-  .hero{position:relative;color:#fff;overflow:hidden;background:#2B3F55;min-height:min(88svh,820px);display:flex;flex-direction:column}
-  .hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
-  .hero .copy{position:relative;z-index:2;padding:72px 0 220px}
-  .hero h1{font-family:var(--display);font-weight:600;font-size:clamp(40px,7vw,80px);line-height:1.02;letter-spacing:-.025em;max-width:12ch}
-  .hero p.lede{margin-top:20px;font-size:clamp(17px,2vw,19px);max-width:44ch;color:#F1E9E1}
-  .hero .actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
-  .hero .num{font-family:var(--mono);font-weight:500;letter-spacing:.01em}
-  @media (max-width:699px){.hero{min-height:0}.hero .copy{padding:48px 0 340px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-family:var(--display);font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .16s var(--ease-out),background-color .2s}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--signal);color:#fff}
+.btn-call:hover{background:var(--signal-press)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn svg{width:18px;height:18px}
+.nav .btn{min-height:44px;padding:0 18px;font-size:16px}
 
-  .proof{background:var(--tide);color:#DCE6E5}
-  .proof ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08)}
-  .proof li{background:var(--tide);padding:20px 16px}
-  .proof b{display:block;font-family:var(--display);font-weight:500;font-size:28px;color:#fff;line-height:1.1;font-variant-numeric:tabular-nums}
-  .proof span{font-size:14px;color:#A9BEBD}
-  @media (min-width:880px){.proof ul{grid-template-columns:repeat(4,1fr)}.proof li{padding:28px 24px}}
+/* Hero */
+.hero{position:relative;background:var(--harbor);color:#fff;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;min-height:min(calc(100svh - 104px),796px);padding:72px 0 64px}
+.kicker{font-weight:600;color:var(--glass);font-size:16px;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.kicker .stars{color:#F4C35A;letter-spacing:2px}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6.2vw,84px);line-height:.98;letter-spacing:-.025em;max-width:13ch}
+.hero p.lede{margin-top:22px;font-size:19px;color:#C8D9DF;max-width:46ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+.hero .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.numcard{background:var(--harbor-2);border-radius:24px;padding:28px;border:1px solid rgba(169,211,200,.18)}
+.numcard small{display:block;color:var(--glass);font-weight:600;font-size:15px}
+.numcard a.big{display:block;font-family:var(--display);font-weight:700;font-size:clamp(34px,3.6vw,48px);letter-spacing:-.02em;text-decoration:none;margin:6px 0 18px;line-height:1.05}
+.numcard ul{list-style:none;display:grid;gap:10px;color:#D7E4E8;font-size:16px}
+.numcard li{display:flex;gap:10px;align-items:flex-start}
+.numcard li svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--glass)}
+.horizon{position:absolute;inset:auto 0 0 0;z-index:1;height:46%;pointer-events:none}
+.horizon svg{width:100%;height:100%}
 
-  section{padding:96px 0}
-  .eyebrow{font-family:var(--mono);font-size:14px;color:var(--sunset-ink);margin-bottom:12px}
-  h2{font-family:var(--display);font-weight:600;font-size:clamp(32px,4.4vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:18ch}
-  .intro{color:var(--ink-2);max-width:56ch;margin-top:16px}
+/* sections */
+section{padding:112px 0}
+.eyebrow{font-weight:600;color:var(--signal-press);font-size:15px;margin-bottom:12px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4vw,52px);line-height:1.04;letter-spacing:-.02em;max-width:18ch}
+.sub{color:var(--ink-2);font-size:19px;max-width:56ch;margin-top:16px}
 
-  /* services */
-  .svc-grid{margin-top:48px;display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
-  .svc{background:var(--surface);padding:24px;display:grid;grid-template-columns:24px 1fr;gap:4px 16px;align-content:start}
-  .svc svg{width:22px;height:22px;color:var(--ink-2);grid-row:span 2;margin-top:3px}
-  .svc h3{font-family:var(--display);font-weight:500;font-size:21px;line-height:1.3}
-  .svc p{color:var(--muted);font-size:15px}
-  @media (min-width:720px){.svc-grid{grid-template-columns:1fr 1fr}}
-  @media (min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
-  .svc.emerg{background:var(--sand)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.svc{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .2s var(--ease-out),border-color .2s}
+.svc:hover{transform:translateY(-2px);border-color:rgba(16,34,45,.28)}
+.svc svg{width:40px;height:40px;color:var(--harbor-2);margin-bottom:18px}
+.svc h3{font-family:var(--display);font-size:21px;font-weight:600;letter-spacing:-.01em}
+.svc p{color:var(--ink-2);margin-top:6px;font-size:16px}
+.svc.wide{grid-column:span 2;background:var(--glass-soft);border-color:transparent}
+.svc.wide ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;list-style:none}
+.svc.wide li{background:#fff;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
 
-  /* membership */
-  .member{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .member .wrap{display:grid;gap:40px;align-items:center}
-  .card{position:relative;border-radius:var(--r-card);padding:28px;background:linear-gradient(160deg,#1E4148,#142F34);color:#E6EEEC;box-shadow:0 12px 32px -16px rgba(20,38,41,.45)}
-  .card .tag{font-family:var(--mono);font-size:13px;color:#A9BEBD}
-  .card h3{font-family:var(--display);font-weight:500;font-size:28px;margin:8px 0 20px;color:#fff}
-  .card ul{list-style:none;display:grid;gap:12px}
-  .card li{display:flex;gap:12px;align-items:flex-start}
-  .card li svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--sunset)}
-  .card .foot{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#A9BEBD}
-  @media (min-width:880px){.member .wrap{grid-template-columns:1.1fr 1fr;gap:64px}}
+/* plan */
+.plan{background:var(--harbor);color:#fff}
+.plan .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.plan h2{color:#fff}
+.plan .sub{color:#C8D9DF}
+.perks{display:grid;gap:14px}
+.perk{display:flex;gap:18px;align-items:center;background:var(--harbor-2);border-radius:18px;padding:22px 24px}
+.perk b{font-family:var(--display);font-size:34px;font-weight:700;color:var(--glass);min-width:92px;letter-spacing:-.02em}
+.perk span{font-size:17px;color:#E0EAED}
 
-  /* about */
-  .about .wrap{display:grid;gap:40px}
-  .about .facts{display:grid;gap:0;border-top:1px solid var(--line)}
-  .about .facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
-  .about .facts dt{color:var(--muted)}
-  .about .facts dd{font-family:var(--mono);text-align:right}
-  @media (min-width:880px){.about .wrap{grid-template-columns:1.2fr 1fr;gap:80px;align-items:start}}
+/* about */
+.about .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.cliffart{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--cliff)}
+.cliffart svg{width:100%;height:100%}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.fact{border-top:2px solid var(--ink);padding-top:14px}
+.fact b{display:block;font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:-.01em}
+.fact span{color:var(--ink-2);font-size:15px}
 
-  /* reviews */
-  .reviews{background:var(--sand)}
-  .score{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px}
-  .score div{display:flex;align-items:baseline;gap:10px}
-  .score b{font-family:var(--display);font-size:56px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
-  .score span{color:var(--ink-2);font-size:15px}
-  .mention{margin-top:24px;color:var(--ink-2);max-width:60ch}
-  .rv-grid{margin-top:40px;display:grid;gap:16px}
-  @media (min-width:880px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
-  .rv{border:1.5px dashed rgba(20,38,41,.28);border-radius:var(--r-card);padding:24px;background:rgba(255,255,255,.4)}
-  .rv .ph{font-family:var(--mono);font-size:12px;color:var(--sunset-ink);margin-bottom:12px}
-  .rv p{color:var(--muted);font-size:15px}
-  .rv .who{margin-top:16px;font-size:14px;color:var(--muted);font-family:var(--mono)}
+/* reviews */
+.reviews{background:var(--glass-soft)}
+.score{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.score div{background:#fff;border-radius:18px;padding:20px 24px;min-width:220px}
+.score b{font-family:var(--display);font-size:40px;font-weight:700;letter-spacing:-.02em;display:block;line-height:1}
+.score span{color:var(--ink-2);font-size:15px}
+.themes{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none}
+.themes li{border:1.5px solid rgba(16,34,45,.2);border-radius:999px;padding:8px 16px;font-weight:500;font-size:16px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.quote{border:2px dashed rgba(16,34,45,.25);border-radius:20px;padding:24px;color:var(--ink-2);font-size:16px;background:rgba(255,255,255,.5)}
+.quote b{display:block;color:var(--ink);font-family:var(--display);margin-bottom:6px}
 
-  /* area */
-  .area .wrap{display:grid;gap:40px;align-items:center}
-  .area .map{border-radius:var(--r-card);background:var(--tide);overflow:hidden;aspect-ratio:4/3}
-  .area ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
-  .area li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:var(--surface)}
-  @media (min-width:880px){.area .wrap{grid-template-columns:1fr 1.1fr;gap:64px}}
+/* area */
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.chart{background:var(--harbor);border-radius:28px;aspect-ratio:1/1;overflow:hidden}
+.chart svg{width:100%;height:100%}
+.hoods{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none}
+.hoods li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
 
-  /* contact */
-  .contact{background:var(--tide);color:#E6EEEC;padding-bottom:128px}
-  .contact h2{color:#fff}
-  .contact .eyebrow{color:#F0A283}
-  .contact .intro{color:#B9CBCA}
-  .c-grid{margin-top:40px;display:grid;gap:16px}
-  @media (min-width:880px){.c-grid{grid-template-columns:1.4fr 1fr 1fr}}
-  .c-item{border:1px solid rgba(255,255,255,.12);border-radius:var(--r-card);padding:24px;background:var(--tide-2)}
-  .c-item .lbl{font-size:14px;color:#A9BEBD}
-  .c-item a,.c-item .val{display:block;margin-top:6px;font-family:var(--mono);font-size:18px;color:#fff;text-decoration:none;word-break:break-word}
-  .c-item a:hover{text-decoration:underline}
-  .c-item.big a{font-size:clamp(26px,3vw,32px);font-family:var(--display);font-weight:500}
-  footer{background:var(--ink);color:#93A5A6;font-size:14px;padding:24px 0 96px}
-  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-  @media (min-width:880px){footer{padding-bottom:24px}}
+/* contact */
+.contact{background:var(--harbor);color:#fff;text-align:center}
+.contact h2{color:#fff;margin-inline:auto}
+.contact .sub{color:#C8D9DF;margin-inline:auto}
+.contact a.big{display:inline-block;font-family:var(--display);font-weight:700;font-size:clamp(44px,8vw,112px);letter-spacing:-.03em;text-decoration:none;margin:36px 0 8px;line-height:1;background:linear-gradient(var(--signal),var(--signal)) 0 100%/0 6px no-repeat;transition:background-size .35s var(--ease-out)}
+.contact a.big:hover{background-size:100% 6px}
+.contact .row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.contact .btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+.contact .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.contact .fine{margin-top:28px;color:#C8D9DF;font-size:15px}
+footer{background:#061821;color:#9DB4BC;font-size:14px;padding:28px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
-  .callbar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:50;display:flex;gap:8px}
-  .callbar .btn{flex:1;box-shadow:0 8px 24px -8px rgba(20,38,41,.5)}
-  .callbar .btn-dark{background:var(--ink);color:#fff;flex:0 0 auto}
-  @media (min-width:880px){.callbar{display:none}}
+.callbar{display:none}
 
-  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:auto;padding:40px 0 56px;gap:28px}
+  .services-grid,.quotes{grid-template-columns:1fr}
+  .svc.wide{grid-column:auto}
+  .plan .grid,.about .grid,.area .grid{grid-template-columns:1fr;gap:36px}
+  .cliffart{aspect-ratio:4/3}
+  section{padding:80px 0}
+  .horizon{height:28%}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}
+  .callbar .btn{flex:1}
+  .callbar .btn-ghost{background:#fff;flex:0 0 auto}
+}
+@media (max-width:480px){
+  .hero h1{font-size:40px}
+  .hero p.lede{font-size:17px}
+  .hero .actions .btn{width:100%}
+  .nav .btn span{display:none}
+  .facts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="concept" role="note">Concept preview by Harry, not the official site</div>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Sunset Cliffs Plumbing, home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="9" fill="#E8744A"/><rect x="0" y="17" width="32" height="15" fill="#EEF0EC"/><path d="M4 21h24M8 25h16" stroke="#142629" stroke-width="2" stroke-linecap="round"/></svg>
+    <a class="brand" href="#top" aria-label="Sunset Cliffs Plumbing, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0E2A3B"/><path d="M5 19h22" stroke="#E2572B" stroke-width="2.4" stroke-linecap="round"/><path d="M16 7c3 4 5 6.6 5 9a5 5 0 0 1-10 0c0-2.4 2-5 5-9z" fill="#A9D3C8"/></svg>
       Sunset Cliffs Plumbing
     </a>
-    <nav aria-label="Main"><ul>
+    <ul>
       <li><a href="#services">Services</a></li>
-      <li><a href="#membership">Membership</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#plan">Membership</a></li>
       <li><a href="#reviews">Reviews</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul></nav>
-    <a class="btn btn-sun" href="tel:+16194167071"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="full">(619) 416-7071</span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Call</span></a>
+      <li><a href="#area">Area</a></li>
+    </ul>
+    <a class="btn btn-call" href="tel:+16194167071"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(619) 416-7071</span></a>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" id="top" aria-labelledby="h1" style="padding:0">
-  <svg class="scene" viewBox="0 0 1440 820" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#253A54"/><stop offset=".45" stop-color="#6E5A70"/><stop offset=".72" stop-color="#D9845E"/><stop offset=".86" stop-color="#F1B57E"/>
-      </linearGradient>
-      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5C6C7E"/><stop offset="1" stop-color="#1D3440"/></linearGradient>
-      <radialGradient id="sunG"><stop offset="0" stop-color="#FFE3B8"/><stop offset=".6" stop-color="#FBB67A"/><stop offset="1" stop-color="#F29560"/></radialGradient>
-      <clipPath id="above"><rect x="0" y="0" width="1440" height="590"/></clipPath>
-    </defs>
-    <rect width="1440" height="820" fill="url(#sky)"/>
-    <g clip-path="url(#above)"><circle id="sun" cx="1040" cy="540" r="64" fill="url(#sunG)"/></g>
-    <rect y="590" width="1440" height="230" fill="url(#sea)"/>
-    <g stroke="#F6C08E" stroke-linecap="round" opacity=".55">
-      <path d="M990 604h100" stroke-width="3"/><path d="M1005 620h70" stroke-width="2.5"/><path d="M1018 638h44" stroke-width="2"/><path d="M1026 656h28" stroke-width="2"/>
-    </g>
-    <g stroke="#9BAFB9" stroke-width="1.5" opacity=".35" fill="none"><path d="M0 640c120-6 240 6 360 0s240-6 360 0"/><path d="M200 700c140-6 280 6 420 0"/></g>
-    <!-- sandstone cliffs, layered strata -->
-    <path d="M1180 820V560c30-14 52-30 70-22 26 10 30-14 58-18 36-6 54 20 82 12 20-6 34-4 50 6V820z" fill="#8C5A43"/>
-    <path d="M1150 820V612c34-6 50-24 86-20 30 4 40-12 74-12 40 0 60 22 92 16 18-4 30 0 38 4V820z" fill="#A86C4E"/>
-    <path d="M1150 650c40 0 70-10 110-6s70 6 110 2 50 2 70 6" stroke="#C9895F" stroke-width="5" fill="none" opacity=".7"/>
-    <path d="M1150 690c50-4 90 4 140 0s80-6 150 2" stroke="#7A4A36" stroke-width="4" fill="none" opacity=".6"/>
-    <path d="M1100 820V720c40-10 80-26 130-18 50 8 70-6 120-4 40 2 70 10 90 16V820z" fill="#6E4231"/>
-    <path d="M1100 760c60-6 120 4 180-2s110 0 160 6" stroke="#93593F" stroke-width="4" fill="none" opacity=".7"/>
-    <rect y="760" width="1100" height="60" fill="#162D35" opacity=".55"/>
-  </svg>
-  <div class="wrap copy">
-    <h1 id="h1">Point Loma’s plumbers, on one number</h1>
-    <p class="lede">Family-owned in Point Loma. Leaks, repipes, water heaters and drains for homes and businesses around Ocean Beach and the peninsula, with flat-rate pricing and free estimates.</p>
-    <div class="actions">
-      <a class="btn btn-sun" href="tel:+16194167071"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call <span class="num">(619) 416-7071</span></a>
-      <a class="btn btn-ghost" href="#contact">Get a free estimate</a>
-    </div>
-  </div>
-</section>
-
-<div class="proof">
-  <ul class="wrap" style="width:100%;max-width:none">
-    <li><b>4.9</b><span>Google, 95 reviews</span></li>
-    <li><b>4.9</b><span>Thumbtack, 87 reviews</span></li>
-    <li><b>30+ yrs</b><span>Owner John in the trade</span></li>
-    <li><b>C-36</b><span>CA license #1108429</span></li>
-  </ul>
-</div>
-
-<section id="services" aria-labelledby="svc-h">
-  <div class="wrap">
-    <p class="eyebrow">Services</p>
-    <h2 id="svc-h">From a slow drain to a whole-house repipe</h2>
-    <p class="intro">Residential and commercial work. Every job is quoted at a flat rate before we start, so the number you agree to is the number you pay.</p>
-    <div class="svc-grid">
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><h3>Leak detection and repair</h3><p>Hidden leaks found and fixed, including slab and ceiling leaks.</p></article>
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h8a3 3 0 0 1 3 3v10M14 3v4M21 8h-4"/><circle cx="14" cy="8" r="0"/></svg><h3>Repipes</h3><p>Old or failing supply lines replaced with new pipe, planned around your home.</p></article>
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15c0-1.5 2-2 2-4 0 2 2 2.5 2 4a2 2 0 0 1-4 0z"/></svg><h3>Water heaters</h3><p>Repair and installation, so the hot water comes back today.</p></article>
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5"/></svg><h3>Drains and disposals</h3><p>Clogged and slow drains cleared, garbage disposals repaired or replaced.</p></article>
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 10V6a3 3 0 0 1 6 0M4 10h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM9 18l-1 3M15 18l1 3"/></svg><h3>Fixtures and remodels</h3><p>Faucets, toilets and sinks installed, and plumbing for kitchen and bath remodels.</p></article>
-      <article class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 21V9l6-4v16M9 21V3h12v18M13 8h4M13 12h4M13 16h4M3 21h18"/></svg><h3>Commercial and tenant improvements</h3><p>Plumbing for shops, offices and build-outs, from service calls to new layouts.</p></article>
-      <article class="svc emerg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg><h3>Emergency plumbing</h3><p>Burst pipe or water where it shouldn’t be? Call (619) 416-7071 and shut off the main if you can.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="member" id="membership" aria-labelledby="mem-h">
+<section class="hero" id="top" style="padding:0">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Membership plan</p>
-      <h2 id="mem-h">Skip the line when something goes wrong</h2>
-      <p class="intro">Members get booked first, pay no diagnostic fee and save on the work itself. Ask about the plan next time we’re out, or call and we’ll walk you through it.</p>
+      <p class="kicker" data-enter><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 95 Google reviews</p>
+      <h1 data-enter>Point Loma's family plumbers, one call away</h1>
+      <p class="lede" data-enter>Leaks, water heaters, drains and repipes for homes and businesses in Ocean Beach and Point Loma. Flat-rate pricing and free estimates.</p>
+      <div class="actions" data-enter>
+        <a class="btn btn-call" href="tel:+16194167071"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (619) 416-7071</a>
+        <a class="btn btn-ghost" href="mailto:support@sunsetcliffsplumbing.com?subject=Free%20estimate%20request">Email for a free estimate</a>
+      </div>
     </div>
-    <div class="card">
-      <p class="tag">Sunset Cliffs Plumbing</p>
-      <h3>Member plan</h3>
+    <aside class="numcard" data-enter aria-label="Why call us">
+      <small>One number for everything</small>
+      <a class="big" href="tel:+16194167071">(619) 416-7071</a>
       <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Priority scheduling</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Diagnostic fee waived</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>10% off repairs</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Flat-rate prices, quoted before work starts</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Emergency plumbing and slab leaks</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>CA license C-36 #1108429</li>
       </ul>
-      <p class="foot">Call for current plan pricing</p>
+    </aside>
+  </div>
+  <div class="horizon" aria-hidden="true">
+    <svg viewBox="0 0 1440 400" preserveAspectRatio="none">
+      <path class="wave w1" d="M0 250 C240 230 480 270 720 250 S1200 230 1440 250 V400 H0Z" fill="#173E52"/>
+      <path class="wave w2" d="M0 300 C200 285 520 320 760 300 S1240 285 1440 305 V400 H0Z" fill="#12354A"/>
+      <path d="M1440 140 L1300 150 L1240 190 L1180 200 L1120 250 L1080 260 L1040 300 L1000 320 L1000 400 L1440 400Z" fill="#0A2230"/>
+    </svg>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>From a dripping tap to a full repipe</h2>
+    <p class="sub">Residential and commercial plumbing across the peninsula. Tell us what's wrong and you'll hear a flat price before anyone picks up a wrench.</p>
+    <div class="services-grid">
+      <article class="svc">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6c5 7 9 11.5 9 16a9 9 0 0 1-18 0c0-4.5 4-9 9-16z"/><path d="M15 23a5 5 0 0 0 5 5"/></svg>
+        <h3>Leak detection &amp; repair</h3>
+        <p>Slab leaks, ceiling leaks and hidden pipe leaks, found and fixed.</p>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="11" y="5" width="18" height="30" rx="4"/><path d="M16 30h8M20 11v8"/><circle cx="20" cy="22" r="3"/></svg>
+        <h3>Water heaters</h3>
+        <p>Repair and installation when the hot water runs out.</p>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 14h10v12H6zM16 20h18M28 14v12"/><path d="M34 16v8"/></svg>
+        <h3>Repipes</h3>
+        <p>Whole-home and partial repipes for older peninsula houses.</p>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="20" r="13"/><circle cx="20" cy="20" r="4"/><path d="M20 7v6M20 27v6M7 20h6M27 20h6"/></svg>
+        <h3>Drains &amp; disposals</h3>
+        <p>Drain repair and garbage disposal fixes and swaps.</p>
+      </article>
+      <article class="svc wide">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 34V14l12-8 12 8v20z"/><path d="M16 34V22h8v12"/></svg>
+        <h3>Remodels, fixtures &amp; commercial work</h3>
+        <p>Fixture installs, kitchen and bath remodels, and tenant improvements for local businesses.</p>
+        <ul aria-label="Also available"><li>Fixture installation</li><li>Remodels</li><li>Tenant improvements</li><li>Emergency calls</li></ul>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="about" id="about" aria-labelledby="about-h">
-  <div class="wrap">
+<section class="plan" id="plan">
+  <div class="wrap grid">
     <div>
-      <p class="eyebrow">About</p>
-      <h2 id="about-h">A Point Loma family business</h2>
-      <p class="intro">Sunset Cliffs Plumbing is run by John, who has spent more than 30 years in plumbing. Expect a clear explanation of what’s wrong and a flat-rate price before any work starts.</p>
-      <p class="intro">You’ll also find us in the Ocean Beach MainStreet directory.</p>
+      <h2>Members go to the front of the line</h2>
+      <p class="sub">Join the plan and your next call gets priority scheduling, no diagnostic fee and a discount on the work.</p>
+      <div class="actions" style="margin-top:28px"><a class="btn btn-call" href="tel:+16194167071">Ask about membership</a></div>
     </div>
-    <dl class="facts">
-      <div><dt>Owner</dt><dd>John</dd></div>
-      <div><dt>Experience</dt><dd>30+ years</dd></div>
-      <div><dt>License</dt><dd>CA C-36 #1108429</dd></div>
-      <div><dt>Pricing</dt><dd>Flat rate</dd></div>
-      <div><dt>Estimates</dt><dd>Free</dd></div>
-      <div><dt>Work</dt><dd>Residential, commercial</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="reviews" id="reviews" aria-labelledby="rv-h">
-  <div class="wrap">
-    <p class="eyebrow">Reviews</p>
-    <h2 id="rv-h">What neighbors say</h2>
-    <div class="score">
-      <div><b>4.9</b><span>on Google<br>95 reviews</span></div>
-      <div><b>4.9</b><span>on Thumbtack<br>87 reviews</span></div>
-    </div>
-    <p class="mention">Reviewers mention most often: on time, tidy, clear explanations and prices given up front.</p>
-    <div class="rv-grid">
-      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A customer review from Google will sit here, quoted with the reviewer’s permission.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
-      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A customer review from Thumbtack will sit here, quoted with the reviewer’s permission.</p><figcaption class="who">Reviewer name · Thumbtack</figcaption></figure>
-      <figure class="rv"><p class="ph">Placeholder, real review goes here</p><p>A third review, ideally about an emergency call or a repipe.</p><figcaption class="who">Reviewer name · Google</figcaption></figure>
+    <div class="perks">
+      <div class="perk"><b>First</b><span>Priority scheduling when something breaks</span></div>
+      <div class="perk"><b>$0</b><span>Diagnostic fee waived for members</span></div>
+      <div class="perk"><b>10%</b><span>Off plumbing work</span></div>
     </div>
   </div>
 </section>
 
-<section class="area" id="area" aria-labelledby="area-h">
-  <div class="wrap">
-    <div class="map" aria-hidden="true">
-      <svg viewBox="0 0 400 300" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-        <rect width="400" height="300" fill="#17393F"/>
-        <path d="M150 0c10 40-6 70 4 110s30 60 22 110-20 60-14 80H400V0z" fill="#21484F"/>
-        <path d="M150 0c10 40-6 70 4 110s30 60 22 110-20 60-14 80" stroke="#E8744A" stroke-width="2" fill="none" stroke-dasharray="4 6"/>
-        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#C8D6D5">
-          <circle cx="230" cy="80" r="5" fill="#E8744A"/><text x="242" y="84">Ocean Beach</text>
-          <circle cx="250" cy="180" r="5" fill="#E8744A"/><text x="262" y="184">Point Loma</text>
-          <text x="40" y="150" fill="#7E9A9C">Pacific</text>
-        </g>
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div class="cliffart" aria-hidden="true">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="500" fill="#F2D3B0"/>
+        <circle cx="300" cy="190" r="56" fill="#E2572B" opacity=".9"/>
+        <rect y="230" width="400" height="270" fill="#2A5A6B"/>
+        <path d="M0 262h400M0 300h400M0 340h400" stroke="#A9D3C8" stroke-width="2" opacity=".35"/>
+        <path d="M0 150 L70 160 L110 210 L150 225 L180 290 L215 310 L240 380 L270 400 L280 500 L0 500Z" fill="#B8956A"/>
+        <path d="M0 200 L60 205 L95 250 L130 262 L160 330 L190 350 L210 420 L230 500 L0 500Z" fill="#9C7A52"/>
+        <path d="M30 240 l40 6 M60 300 l50 8 M40 380 l70 6" stroke="#7E5F3D" stroke-width="3" stroke-linecap="round"/>
       </svg>
     </div>
     <div>
-      <p class="eyebrow">Area served</p>
-      <h2 id="area-h">Ocean Beach, Point Loma and nearby</h2>
-      <p class="intro">Based in 92107. If you’re elsewhere in San Diego, call and we’ll tell you straight away whether we can get to you.</p>
-      <ul><li>Ocean Beach</li><li>Point Loma</li><li>San Diego 92107</li></ul>
+      <h2>Family-owned, on the peninsula</h2>
+      <p class="sub">Sunset Cliffs Plumbing is a family business in Point Loma, listed with Ocean Beach MainStreet. Owner John has spent more than 30 years in plumbing, and customers often mention techs Noah and Anthony by name.</p>
+      <div class="facts">
+        <div class="fact"><b>30+ years</b><span>Owner's time in the trade</span></div>
+        <div class="fact"><b>C-36 #1108429</b><span>California plumbing license</span></div>
+        <div class="fact"><b>Flat-rate</b><span>Price agreed before work begins</span></div>
+        <div class="fact"><b>Free estimates</b><span>Call or email to book one</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact" aria-labelledby="ct-h">
+<section class="reviews" id="reviews">
   <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h2 id="ct-h">Call, describe the problem, get a price</h2>
-    <p class="intro">Estimates are free. Call for today’s hours and the next open slot.</p>
-    <div class="c-grid">
-      <div class="c-item big"><span class="lbl">Phone</span><a href="tel:+16194167071">(619) 416-7071</a></div>
-      <div class="c-item"><span class="lbl">Email</span><a href="mailto:support@sunsetcliffsplumbing.com">support@sunsetcliffsplumbing.com</a></div>
-      <div class="c-item"><span class="lbl">Based in</span><span class="val">Point Loma, San Diego 92107</span></div>
+    <h2>What neighbors say after the job</h2>
+    <div class="score">
+      <div><b>4.9★</b><span>95 Google reviews</span></div>
+      <div><b>4.9★</b><span>87 Thumbtack reviews</span></div>
     </div>
+    <ul class="themes" aria-label="What reviewers mention most">
+      <li>On time</li><li>Tidy work</li><li>Explains the problem clearly</li><li>Upfront pricing</li><li>Professional</li>
+    </ul>
+    <div class="quotes">
+      <div class="quote"><b>Review placeholder</b>A real customer review goes here once the owner picks favorites.</div>
+      <div class="quote"><b>Review placeholder</b>A real customer review goes here once the owner picks favorites.</div>
+      <div class="quote"><b>Review placeholder</b>A real customer review goes here once the owner picks favorites.</div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div>
+      <h2>Ocean Beach, Point Loma and nearby</h2>
+      <p class="sub">Based in 92107 and working across the peninsula and the rest of San Diego. Not sure if you're in range? Call and ask.</p>
+      <ul class="hoods"><li>Ocean Beach</li><li>Point Loma</li><li>Sunset Cliffs</li><li>Loma Portal</li><li>La Playa</li><li>San Diego</li></ul>
+    </div>
+    <div class="chart" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <rect width="400" height="400" fill="#0E2A3B"/>
+        <g stroke="#A9D3C8" stroke-opacity=".12">
+          <path d="M0 50h400M0 100h400M0 150h400M0 200h400M0 250h400M0 300h400M0 350h400M50 0v400M100 0v400M150 0v400M200 0v400M250 0v400M300 0v400M350 0v400"/>
+        </g>
+        <path d="M150 0 C160 60 140 110 175 160 C200 200 190 250 215 300 C230 340 225 370 240 400 L400 400 L400 0Z" fill="#173E52"/>
+        <path d="M150 0 C160 60 140 110 175 160 C200 200 190 250 215 300 C230 340 225 370 240 400" fill="none" stroke="#D9C3A2" stroke-width="3"/>
+        <circle class="ping" cx="205" cy="190" r="26" fill="none" stroke="#E2572B" stroke-width="2"/>
+        <circle cx="205" cy="190" r="8" fill="#E2572B"/>
+        <text x="222" y="185" fill="#fff" font-family="Familjen Grotesk, sans-serif" font-size="16" font-weight="600">92107</text>
+        <text x="60" y="240" fill="#A9D3C8" font-family="Source Sans 3, sans-serif" font-size="13" opacity=".8">Pacific</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Water where it shouldn't be? Call now</h2>
+    <p class="sub">You'll talk to a local plumber who can quote a flat price and give you a time.</p>
+    <a class="big" href="tel:+16194167071">(619) 416-7071</a>
+    <div class="row">
+      <a class="btn btn-call" href="tel:+16194167071">Call for a free estimate</a>
+      <a class="btn btn-ghost" href="mailto:support@sunsetcliffsplumbing.com?subject=Free%20estimate%20request">support@sunsetcliffsplumbing.com</a>
+    </div>
+    <p class="fine">Point Loma &amp; Ocean Beach, San Diego 92107 · Call to confirm today's hours</p>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Sunset Cliffs Plumbing · CA license C-36 #1108429</span>
-    <span>Concept preview by Harry, not the official site</span>
+    <span>© Sunset Cliffs Plumbing · CA license C-36 #1108429</span>
+    <span>Concept preview by Harry, not the official site.</span>
   </div>
 </footer>
 
 <div class="callbar">
-  <a class="btn btn-sun" href="tel:+16194167071"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (619) 416-7071</a>
-  <a class="btn btn-dark" href="#contact">Estimate</a>
+  <a class="btn btn-call" href="tel:+16194167071">Call (619) 416-7071</a>
+  <a class="btn btn-ghost" href="mailto:support@sunsetcliffsplumbing.com?subject=Free%20estimate%20request" aria-label="Email for a free estimate">Email</a>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-window.addEventListener('DOMContentLoaded', function () {
-  if (!window.gsap || !window.ScrollTrigger) return;
+(function(){
+  if(!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   gsap.registerPlugin(ScrollTrigger);
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (window.Lenis && !reduce) {
-    var lenis = new Lenis({ autoRaf: false, anchors: { offset: -72 } });
+  if(window.Lenis){
+    const lenis = new Lenis({autoRaf:false});
     lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+    gsap.ticker.add(t => lenis.raf(t*1000));
     gsap.ticker.lagSmoothing(0);
   }
-  var mm = gsap.matchMedia();
-  mm.add('(prefers-reduced-motion: no-preference)', function () {
-    gsap.from('.hero .copy > *', { y: 16, autoAlpha: 0, duration: .7, ease: 'power3.out', stagger: .08 });
-    // the sun sets as you scroll past the hero
-    gsap.to('#sun', { attr: { cy: 660 }, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    ScrollTrigger.batch('.svc, .rv, .card, .c-item', {
-      start: 'top 88%', once: true,
-      onEnter: function (els) { gsap.from(els, { y: 16, autoAlpha: 0, duration: .5, ease: 'power3.out', stagger: .05 }); }
-    });
-  });
-});
+  // Hero enters once
+  gsap.from('[data-enter]', {y:24, autoAlpha:0, duration:.8, ease:'power3.out', stagger:.09, clearProps:'all'});
+})();
 </script>
 </body>
 </html>
