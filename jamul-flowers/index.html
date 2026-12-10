@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jamul Flowers | Custom flowers, delivered daily across San Diego County (concept preview)</title>
+<meta name="description" content="Concept preview for Jamul Flowers, a family florist on Campo Road since 1991. Weddings, sympathy flowers, events and everyday arrangements, delivered daily.">
+<meta name="theme-color" content="#F3F6EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23B0235F'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23F0B429'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+<style>
+:root{
+  --bg:#F3F6EF;        /* leaf-white, the inside of a flower cooler */
+  --paper:#FFFFFF;
+  --ink:#17301F;       /* stem green, near black */
+  --leaf:#2F5D3A;
+  --muted:#4A5E50;
+  --line:rgba(23,48,31,.14);
+  --bougain:#B0235F;   /* bougainvillea, the one accent */
+  --bougain-dk:#8E1A4B;
+  --sun:#F0B429;
+  --blush:#F6D5DF;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --display:"Young Serif",Georgia,serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);padding-bottom:76px;overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,10.5vw,4.75rem)}
+h2{font-size:clamp(2rem,7vw,3.25rem)}
+h3{font-size:1.375rem;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+ul,ol{margin:0;padding:0;list-style:none}
+svg{display:block}
+:focus-visible{outline:3px solid var(--bougain);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.lede{font-size:1.125rem;color:var(--muted);max-width:34em}
+
+/* concept banner */
+.concept{background:var(--ink);color:#E8EFE6;font-size:.8125rem;text-align:center;padding:6px 12px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(243,246,239,.94);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:1.25rem;min-height:44px}
+.brand svg{width:30px;height:30px;color:var(--bougain)}
+@media (max-width:420px){.brand{font-size:1.0625rem;gap:8px;white-space:nowrap}.brand svg{width:26px;height:26px}.nav-call{padding:0 12px;font-size:.875rem}.nav .wrap{gap:10px}}
+@media (max-width:350px){.nav-call svg{display:none}}
+.nav-links{display:none;gap:28px;font-weight:500;font-size:.9375rem}
+.nav-links a{text-decoration:none;padding:12px 0;background:linear-gradient(var(--bougain),var(--bougain)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease)}
+.nav-call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem;white-space:nowrap;transition:background-color .16s ease,color .16s ease,transform .16s var(--ease)}
+.nav-call:active{transform:scale(.97)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font:600 1.0625rem/1 var(--body);text-decoration:none;border:1.5px solid transparent;transition:background-color .16s ease,color .16s ease,border-color .16s ease,transform .16s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--bougain);color:#fff}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-outline-light{border-color:rgba(255,255,255,.6);color:#fff}
+@media (hover:hover) and (pointer:fine){
+  .nav-links a:hover{background-size:100% 2px}
+  .nav-call:hover,.btn-ghost:hover{background:var(--ink);color:#fff}
+  .btn-primary:hover{background:var(--bougain-dk)}
+  .btn-light:hover{background:var(--blush)}
+  .btn-outline-light:hover{background:#fff;color:var(--ink)}
+  .text-link:hover{text-decoration-thickness:2px}
+}
+.actions{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.text-link{font-weight:600;text-underline-offset:4px;text-decoration-color:var(--bougain)}
+
+/* hero */
+.hero{padding:36px 0 0;overflow:hidden}
+.hero .wrap{display:grid;gap:8px}
+.since{font-weight:600;color:var(--leaf);margin-bottom:14px}
+.hero .lede{margin-top:18px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font-size:.9375rem;color:var(--muted)}
+.hero-facts li{display:flex;align-items:center;gap:8px}
+.hero-facts li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sun)}
+.bouquet{width:min(100%,440px);margin:12px auto -6px}
+.bouquet svg{width:100%;height:auto;overflow:visible}
+
+/* sections */
+section{padding:72px 0}
+.head{display:grid;gap:14px;margin-bottom:36px}
+
+/* occasions */
+.occasions{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.occ-grid{display:grid;gap:0}
+.occ{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.occ:first-child{border-top:0}
+.occ svg{width:52px;height:52px}
+.occ p{color:var(--muted);margin-top:4px}
+.occ .go{display:inline-block;margin-top:8px;font-weight:600;color:var(--bougain-dk)}
+
+/* weddings */
+.wed .wrap{display:grid;gap:36px}
+.wed-list{border-top:1.5px solid var(--ink)}
+.wed-list li{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-family:var(--display);font-size:1.375rem}
+.wed-list li span{font:500 .875rem/1 var(--body);color:var(--muted);margin-left:auto;text-align:right}
+.note{margin-top:20px;color:var(--muted)}
+
+/* sympathy */
+.symp{background:var(--ink);color:#EEF3EC}
+.symp .lede{color:#C9D6CB}
+.symp .wrap{display:grid;gap:32px;align-items:center}
+.symp .actions{margin-top:28px}
+.symp-art{width:min(70%,280px);margin:0 auto}
+.symp-art svg{width:100%;height:auto}
+
+/* arrangements */
+.arr-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.arr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:14px;align-content:start}
+.arr svg{width:64px;height:64px}
+.arr h3{font-size:1.1875rem}
+.arr small{display:block;font:400 .875rem/1.4 var(--body);color:var(--muted);margin-top:4px}
+
+/* story */
+.story{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;gap:36px}
+.timeline{position:relative;display:grid;gap:28px;padding-left:28px}
+.timeline::before,.timeline .grow{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline .grow{background:var(--leaf);transform-origin:top}
+.timeline li:not(.grow){position:relative}
+.timeline li:not(.grow)::before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--leaf)}
+.timeline .when{font-weight:600;color:var(--leaf)}
+.timeline p{color:var(--muted)}
+.trust{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}
+.trust strong{color:var(--ink);font-weight:600}
+
+/* reviews */
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.score b{font:400 4.5rem/1 var(--display)}
+.rev-grid{display:grid;gap:12px;margin-top:28px}
+.rev{border:1.5px dashed rgba(23,48,31,.35);border-radius:14px;padding:20px;color:var(--muted)}
+.rev strong{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+
+/* area */
+.area{background:#E3ECDF}
+.area .wrap{display:grid;gap:28px}
+.places{display:grid;gap:0;border-top:1.5px solid var(--ink)}
+.places li{padding:16px 0;border-bottom:1px solid var(--line);font-family:var(--display);font-size:clamp(1.5rem,6vw,2.25rem);line-height:1.1}
+
+/* contact */
+.contact{overflow-x:clip}
+.contact .wrap{display:grid;gap:36px}
+.info{display:grid;gap:0;border-top:1.5px solid var(--ink)}
+.info div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info dt{font-weight:600;color:var(--leaf)}
+.info dd{margin:0}
+.info a{font-weight:600;text-underline-offset:4px;text-decoration-color:var(--bougain);display:inline-block;padding:6px 0;margin:-6px 0}
+.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px 24px 26px;box-shadow:0 10px 24px -14px rgba(23,48,31,.35);transform:rotate(-1.2deg)}
+.card::before{content:"";position:absolute;top:14px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.card h3{font-family:"Caveat",cursive;font-weight:500;font-size:2rem;color:var(--bougain-dk);letter-spacing:0}
+.card ul{margin-top:10px}
+.card li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.card li:last-child{border-bottom:0}
+
+/* footer */
+footer{padding:40px 0;border-top:1px solid var(--line);font-size:.9375rem;color:var(--muted)}
+footer .wrap{display:grid;gap:16px}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--ink);text-underline-offset:4px}
+
+/* phone action bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.4fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(243,246,239,.97);border-top:1px solid var(--line)}
+.callbar .btn{min-height:52px;padding:0 12px;font-size:1rem}
+
+@media (min-width:560px){
+  .actions{flex-direction:row;flex-wrap:wrap}
+  .arr-list{grid-template-columns:repeat(3,1fr)}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  body{font-size:18px;padding-bottom:0}
+  .wrap{padding:0 40px}
+  .callbar{display:none}
+  .nav-links{display:flex}
+  section{padding:112px 0}
+  .hero{padding:64px 0 0}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:end;gap:40px}
+  .hero-text{padding-bottom:88px}
+  .bouquet{width:100%;max-width:500px;margin:0 0 -8px auto}
+  .head{margin-bottom:52px}
+  .occ-grid{grid-template-columns:repeat(4,1fr);gap:32px}
+  .occ{grid-template-columns:1fr;border-top:0;padding:0;align-content:start}
+  .wed .wrap,.story .wrap,.contact .wrap,.area .wrap{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .symp .wrap{grid-template-columns:1.3fr .7fr;gap:72px}
+  .symp-art{width:100%;max-width:320px}
+  .arr-list{grid-template-columns:repeat(6,1fr);gap:16px}
+  .wed .head,.story .head,.area .head,.contact .head{margin-bottom:0;position:sticky;top:120px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<!-- generated art only: no logo or photos from the business -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="daisy" viewBox="-50 -50 100 100">
+    <g fill="currentColor">
+      <ellipse cy="-27" rx="10" ry="21"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(36)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(72)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(108)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(144)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(180)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(216)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(252)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(288)"/><ellipse cy="-27" rx="10" ry="21" transform="rotate(324)"/>
+    </g>
+    <circle r="13" fill="var(--eye,#F0B429)"/>
+  </symbol>
+  <symbol id="rose" viewBox="-50 -50 100 100">
+    <circle r="44" fill="currentColor"/>
+    <g fill="none" stroke="var(--eye,#fff)" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+      <path d="M-30 6a31 31 0 0 1 58-14"/><path d="M22 20a24 24 0 0 1-42-6"/><path d="M-12-8a14 14 0 0 1 24 4"/><path d="M6 8a7 7 0 0 1-10-4"/>
+    </g>
+  </symbol>
+  <symbol id="tulip" viewBox="-50 -50 100 100">
+    <path fill="currentColor" d="M-30-34c10 4 16 12 18 20C-10-28-4-38 0-44c4 6 10 16 12 30 2-8 8-16 18-20 6 34-2 78-30 78s-36-44-30-78z"/>
+  </symbol>
+  <symbol id="leaf" viewBox="-50 -50 100 100">
+    <path fill="currentColor" d="M0-46C26-22 26 22 0 46-26 22-26-22 0-46z"/>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Jamul Flowers, back to top">
+      <svg aria-hidden="true"><use href="#daisy"/></svg>Jamul Flowers
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#weddings">Weddings</a>
+      <a href="#sympathy">Sympathy</a>
+      <a href="#arrangements">Arrangements</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Visit</a>
+    </nav>
+    <a class="nav-call" href="tel:+16196690662"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>619-669-0662</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="since">Family florist on Campo Road since 1991</p>
+      <h1 id="h-hero">Flowers made to order, delivered daily</h1>
+      <p class="lede">Jamul Flowers builds every arrangement custom, for weddings, funerals, events and ordinary Tuesdays. Tell the shop what you have in mind and they take it from there.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 619-669-0662</a>
+        <a class="btn btn-ghost" href="mailto:jamulflowers@gmail.com?subject=Flower%20order&amp;body=Occasion%3A%0ADate%20needed%3A%0ADelivery%20address%3A%0AColors%20or%20flowers%20I%20like%3A%0ABudget%3A%0AMy%20phone%20number%3A%0A"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email your order</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Jamul, East County and all of San Diego County</li>
+        <li>Orders taken by phone</li>
+      </ul>
+    </div>
+    <div class="bouquet">
+      <svg viewBox="0 0 400 430" role="img" aria-label="Illustration of a hand-tied bouquet">
+        <g fill="none" stroke="#2F5D3A" stroke-width="5" stroke-linecap="round">
+          <path d="M200 150 200 330"/><path d="M104 188Q150 260 196 330"/><path d="M298 180Q250 260 204 330"/><path d="M150 92Q180 220 198 330"/><path d="M262 78Q222 220 202 330"/><path d="M52 250Q130 290 194 332"/><path d="M350 256Q270 292 206 332"/>
+          <path d="M196 336 168 424"/><path d="M200 336 200 428"/><path d="M204 336 232 424"/><path d="M198 336 184 428"/><path d="M202 336 216 428"/>
+        </g>
+        <g style="color:#2F5D3A">
+          <use class="bloom" href="#leaf" x="24" y="212" width="64" height="64" transform="rotate(-58 56 244)"/>
+          <use class="bloom" href="#leaf" x="314" y="218" width="64" height="64" transform="rotate(60 346 250)"/>
+          <use class="bloom" href="#leaf" x="118" y="230" width="52" height="52" transform="rotate(-34 144 256)" style="color:#4C7F52"/>
+          <use class="bloom" href="#leaf" x="232" y="228" width="52" height="52" transform="rotate(32 258 254)" style="color:#4C7F52"/>
+        </g>
+        <use class="bloom" href="#tulip" x="232" y="34" width="66" height="66" style="color:#E8743B"/>
+        <use class="bloom" href="#daisy" x="104" y="46" width="92" height="92" style="color:#fff"/>
+        <use class="bloom" href="#rose" x="250" y="132" width="100" height="100" style="color:#F3B6C8;--eye:#B0235F"/>
+        <use class="bloom" href="#daisy" x="46" y="130" width="116" height="116" style="color:#F0B429;--eye:#8A4B08"/>
+        <use class="bloom" href="#daisy" x="122" y="72" width="156" height="156" style="color:#B0235F"/>
+        <path d="M176 326h48l6 18h-60z" fill="#B0235F"/>
+        <path d="M172 344c-22 8-34 24-38 44l22-12 4 22c10-18 18-34 22-54zM228 344c22 8 34 24 38 44l-22-12-4 22c-10-18-18-34-22-54z" fill="#8E1A4B"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="occasions" id="occasions" aria-labelledby="h-occ">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-occ">What the shop makes</h2>
+      <p class="lede">There is no catalog to pick from. Each order starts with a conversation about who it is for.</p>
+    </div>
+    <div class="occ-grid">
+      <a class="occ" href="#weddings">
+        <svg aria-hidden="true" style="color:#F3B6C8;--eye:#B0235F"><use href="#rose"/></svg>
+        <div><h3>Weddings</h3><p>Bouquets, ceremony decor, centerpieces, cake and reception flowers, boutonnieres.</p><span class="go">See wedding flowers</span></div>
+      </a>
+      <a class="occ" href="#sympathy">
+        <svg aria-hidden="true" style="color:#2F5D3A"><use href="#leaf"/></svg>
+        <div><h3>Funerals and memorials</h3><p>Sympathy flowers made for one person, and delivered for you.</p><span class="go">See sympathy flowers</span></div>
+      </a>
+      <a class="occ" href="#contact">
+        <svg aria-hidden="true" style="color:#E8743B"><use href="#tulip"/></svg>
+        <div><h3>Events</h3><p>Flowers for parties and gatherings. Call with the date and the room.</p><span class="go">Plan event flowers</span></div>
+      </a>
+      <a class="occ" href="#arrangements">
+        <svg aria-hidden="true" style="color:#F0B429;--eye:#8A4B08"><use href="#daisy"/></svg>
+        <div><h3>Everyday arrangements</h3><p>Birthdays, thank-yous, get-wells, or no reason at all.</p><span class="go">See named arrangements</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="wed" id="weddings" aria-labelledby="h-wed">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-wed">Wedding flowers, from the aisle to the cake</h2>
+      <p class="lede">One florist handles the whole day, so the bouquet, the tables and the boutonnieres all look like they belong together.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call about your wedding</a>
+        <a class="btn btn-ghost" href="mailto:jamulflowers@gmail.com?subject=Wedding%20flowers&amp;body=Wedding%20date%3A%0AVenue%3A%0AColors%3A%0AWhat%20we%20need%20(bouquets%2C%20centerpieces%2C%20etc.)%3A%0AMy%20phone%20number%3A%0A"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email your date</a>
+      </div>
+    </div>
+    <div>
+      <ul class="wed-list">
+        <li>Bouquets <span>bride and wedding party</span></li>
+        <li>Ceremony decor <span>the aisle and the altar</span></li>
+        <li>Centerpieces <span>every table</span></li>
+        <li>Cake and reception decor <span>the finishing flowers</span></li>
+        <li>Boutonnieres <span>pinned and ready</span></li>
+      </ul>
+      <p class="note">Every wedding is quoted custom. Call with your date, your colors and a rough guest count.</p>
+    </div>
+  </div>
+</section>
+
+<section class="symp" id="sympathy" aria-labelledby="h-symp">
+  <div class="wrap">
+    <div>
+      <div class="head">
+        <h2 id="h-symp">Flowers for funerals and memorials</h2>
+        <p class="lede">When you are arranging a service, flowers should be one short phone call. Tell the shop about the person, where the service is and when, and they make something for them and deliver it.</p>
+      </div>
+      <p class="lede">Delivery runs daily through Jamul, East County and all of San Diego County.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 619-669-0662</a>
+        <a class="btn btn-outline-light" href="mailto:jamulflowers@gmail.com?subject=Sympathy%20flowers&amp;body=Service%20date%20and%20time%3A%0ADeliver%20to%3A%0AName%20for%20the%20card%3A%0ABudget%3A%0AMy%20phone%20number%3A%0A"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email the details</a>
+      </div>
+    </div>
+    <div class="symp-art">
+      <svg viewBox="0 0 280 300" aria-hidden="true">
+        <path d="M140 110V290" stroke="#6F9A76" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <use href="#leaf" x="78" y="170" width="70" height="70" transform="rotate(-48 113 205)" style="color:#4C7F52"/>
+        <use href="#leaf" x="134" y="196" width="60" height="60" transform="rotate(46 164 226)" style="color:#3D6C46"/>
+        <use href="#daisy" x="50" y="10" width="180" height="180" style="color:#EEF3EC;--eye:#F0B429"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="arrangements" aria-labelledby="h-arr">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-arr">Arrangements with names</h2>
+      <p class="lede">Six arrangements the shop has named. Use one as a starting point, then ask for your own colors and size.</p>
+    </div>
+    <ul class="arr-list">
+      <li class="arr"><svg aria-hidden="true" style="color:#B0235F"><use href="#daisy"/></svg><h3>Jamul Meadows<small>Designer's Creation</small></h3></li>
+      <li class="arr"><svg aria-hidden="true" style="color:#F0B429;--eye:#8A4B08"><use href="#daisy"/></svg><h3>Sunny Surprise</h3></li>
+      <li class="arr"><svg aria-hidden="true" style="color:#E8743B"><use href="#tulip"/></svg><h3>Tropical Vacation</h3></li>
+      <li class="arr"><svg aria-hidden="true" style="color:#2F5D3A"><use href="#leaf"/></svg><h3>Lush and Low</h3></li>
+      <li class="arr"><svg aria-hidden="true" style="color:#F3B6C8;--eye:#B0235F"><use href="#rose"/></svg><h3>Romantic Love</h3></li>
+      <li class="arr"><svg aria-hidden="true" style="color:#7FA7C9;--eye:#fff"><use href="#rose"/></svg><h3>Garden Pitcher<small>or Tea Pot</small></h3></li>
+    </ul>
+    <p class="note">Illustrations stand in for photos of the real arrangements. <a class="text-link" href="tel:+16196690662">Call to order one</a></p>
+  </div>
+</section>
+
+<section class="story" id="story" aria-labelledby="h-story">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-story">A flower family, still at it</h2>
+      <p class="lede">Jamul Flowers is locally owned and operated by Donna and Kevin Foster. Their designs are inspired by nature, and the family has been at it a long time.</p>
+    </div>
+    <div>
+      <ol class="timeline">
+        <li class="grow" aria-hidden="true"></li>
+        <li><p class="when">The Great Depression</p><h3>Wax flowers</h3><p>The family started out selling wax flowers.</p></li>
+        <li><p class="when">Later</p><h3>Kirk teaches Donna</h3><p>Kirk Foster passed what he knew on to Donna.</p></li>
+        <li><p class="when">1991</p><h3>Jamul Flowers opens</h3><p>Donna and Kevin Foster have owned and run the shop ever since.</p></li>
+        <li><p class="when">Today</p><h3>Two daughters in the shop</h3><p>Both of their daughters are still involved.</p></li>
+      </ol>
+      <p class="trust"><strong>A+ rating with the Better Business Bureau.</strong> Donna Foster is listed as owner.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-rev">What customers say on Google</h2>
+      <p class="score"><b>4.9</b><span>out of 5, from 37 Google reviews (checked December 2026)</span></p>
+      <p class="lede">Wedding couples mention Donna by name, and say she is fair on price.</p>
+    </div>
+    <div class="rev-grid" aria-label="Review placeholders">
+      <div class="rev"><strong>Placeholder</strong>A real wedding review goes here, with the customer's permission.</div>
+      <div class="rev"><strong>Placeholder</strong>A real sympathy flowers review goes here, with the customer's permission.</div>
+      <div class="rev"><strong>Placeholder</strong>A real everyday order review goes here, with the customer's permission.</div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area" aria-labelledby="h-area">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-area">Delivered daily, countywide</h2>
+      <p class="lede">Delivery goes out every day. If the address is in San Diego County, the shop can get flowers to it.</p>
+      <div class="actions"><a class="btn btn-primary" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call to schedule a delivery</a></div>
+    </div>
+    <ul class="places">
+      <li>Jamul</li>
+      <li>East County</li>
+      <li>All of San Diego County</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-contact">Call, email or stop by</h2>
+      <p class="lede">Orders are taken by phone. If you would rather write first, the email button opens a message with the details already laid out.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 619-669-0662</a>
+        <a class="btn btn-ghost" href="mailto:jamulflowers@gmail.com?subject=Flower%20order&amp;body=Occasion%3A%0ADate%20needed%3A%0ADelivery%20address%3A%0AColors%20or%20flowers%20I%20like%3A%0ABudget%3A%0AMy%20phone%20number%3A%0A"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email your order</a>
+      </div>
+    </div>
+    <div>
+      <dl class="info">
+        <div><dt>Shop</dt><dd>12883 Campo Rd<br>Spring Valley, CA 91978<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=12883+Campo+Rd%2C+Spring+Valley%2C+CA+91978" target="_blank" rel="noopener">Get directions</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+16196690662">619-669-0662</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:jamulflowers@gmail.com">jamulflowers@gmail.com</a></dd></div>
+        <!-- hours: from a directory listing, unconfirmed -->
+        <div><dt>Hours</dt><dd>8am to 6pm daily<br><span style="color:var(--muted)">Listed hours. Call to confirm.</span></dd></div>
+      </dl>
+      <div class="card" style="margin-top:36px">
+        <h3>Handy to have when you call</h3>
+        <ul>
+          <li>The occasion, and who it is for</li>
+          <li>The date you need it</li>
+          <li>The delivery address</li>
+          <li>Colors or flowers they love</li>
+          <li>What you would like to spend</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Jamul Flowers · 12883 Campo Rd, Spring Valley, CA 91978 · <a href="tel:+16196690662">619-669-0662</a></span>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#weddings">Weddings</a><a href="#sympathy">Sympathy</a><a href="#arrangements">Arrangements</a><a href="#story">Our story</a><a href="#reviews">Reviews</a><a href="#area">Delivery area</a><a href="#contact">Contact</a>
+    </nav>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+16196690662"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call the shop</a>
+  <a class="btn btn-ghost" href="mailto:jamulflowers@gmail.com?subject=Flower%20order&amp;body=Occasion%3A%0ADate%20needed%3A%0ADelivery%20address%3A%0AColors%20or%20flowers%20I%20like%3A%0ABudget%3A%0AMy%20phone%20number%3A%0A"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+// Motion is extra: the page is complete without it, and it is skipped for reduced motion or a blocked CDN.
+(function(){
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // the bouquet opens once on load
+  gsap.from('.bloom',{scale:.6,opacity:0,transformOrigin:'50% 50%',duration:.7,ease:'back.out(1.6)',stagger:.06,delay:.1});
+  if(window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    // the family line grows as you read down the story
+    gsap.from('.timeline .grow',{scaleY:0,ease:'none',scrollTrigger:{trigger:'.timeline',start:'top 75%',end:'bottom 60%',scrub:.4}});
+  }
+  if(window.Lenis){
+    var lenis=new Lenis({autoRaf:false,anchors:true});
+    if(window.ScrollTrigger) lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+})();
+</script>
+</body>
+</html>
