@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fletcher Hills Animal Hospital · La Mesa veterinarian since 1965</title>
+<meta name="description" content="Neighborhood veterinarian at 8807 Grossmont Blvd, La Mesa. Annual exams, vaccinations, surgery, dentistry and digital X-rays. Call 619-463-6604.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14433A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2717%27 r=%2713%27 fill=%27%23F0B23A%27/%3E%3Ccircle cx=%2716%27 cy=%278%27 r=%273%27 fill=%27%2314433A%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+<style>
+/* Direction: "the collar tag". A 1965 neighborhood practice: spruce green like an old enamel clinic sign,
+   brass-yellow like an engraved pet ID tag, and an appointment card that puts hours and directions first.
+   Inspiration for spacing and polish: Starbucks DESIGN.md (calm retail surfaces, pill actions, floating call button)
+   and Basecamp DESIGN.md (plain-spoken document feel, a marker highlight). Colors and type are this page's own. */
+:root{
+  --spruce:#14433A; --spruce-2:#0E3029; --brass:#F0B23A; --brass-2:#F6C968;
+  --paper:#F1F6F2; --white:#FFFFFF; --ink:#12241F; --ink-2:#465A54; --line:rgba(18,36,31,.14);
+  --display:"Gabarito",system-ui,sans-serif; --body:"Hanken Grotesk",system-ui,sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:88px}
+body{font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+::selection{background:var(--brass);color:var(--ink)}
+svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--spruce);color:var(--white);padding:12px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--spruce);outline-offset:3px}
+.dark :focus-visible,footer :focus-visible{outline-color:var(--brass)}
+
+.concept{background:var(--spruce-2);color:#D5E4DD;font-size:13px;text-align:center;padding:8px 16px}
+
+.nav{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{font-family:var(--display);font-weight:800;font-size:21px;line-height:1.1;text-decoration:none;color:var(--spruce);min-height:44px;display:flex;align-items:center;gap:12px}
+.brand svg{width:32px;height:36px;flex:none}
+.nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:16px}
+.nav ul a{text-decoration:none;display:inline-block;padding:10px 0;background:linear-gradient(var(--brass),var(--brass)) 0 100%/0 3px no-repeat;transition:background-size .22s var(--ease-out)}
+.nav ul a:hover{background-size:100% 3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;font-family:var(--display);font-weight:700;font-size:19px;text-decoration:none;border-radius:28px;border:2px solid var(--spruce);cursor:pointer;transition:transform .16s var(--ease-out),background-color .18s ease,color .18s ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-brass{background:var(--brass);color:var(--ink)}
+.btn-plain{background:var(--white);color:var(--spruce)}
+.dark .btn{border-color:var(--brass)}
+@media (hover:hover) and (pointer:fine){
+  .btn-brass:hover{background:var(--brass-2)}
+  .btn-plain:hover{background:var(--spruce);color:var(--white)}
+}
+.nav .btn{min-height:44px;padding:0 20px;font-size:17px}
+
+/* hero */
+.hero{background:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:64px 0 72px}
+.hero .wrap>*{min-width:0}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.015em;color:var(--spruce);text-wrap:balance}
+.mark{background:linear-gradient(var(--brass),var(--brass)) 0 88%/100% .22em no-repeat;white-space:nowrap}
+.lede{font-size:20px;color:var(--ink-2);max-width:42ch;margin-top:20px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* appointment card: hours and directions up top */
+.card{position:relative;background:var(--white);border:2px solid var(--spruce);border-radius:20px;padding:28px;margin-top:56px}
+.tag{position:absolute;right:28px;top:-58px;width:92px}
+.card h2{font-family:var(--display);font-weight:700;font-size:24px;line-height:1.2;color:var(--spruce);max-width:none}
+.hours{list-style:none;margin-top:16px;border-top:2px solid var(--spruce)}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-weight:500}
+.hours li span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours .off{color:var(--ink-2);font-weight:400}
+.small{font-size:15px;color:var(--ink-2);margin-top:12px}
+.where{margin-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:17px}
+.where a{font-weight:700;color:var(--spruce);display:inline-block;padding:4px 0}
+
+section{padding:96px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,4vw,52px);line-height:1.06;letter-spacing:-.01em;color:var(--spruce);max-width:20ch;text-wrap:balance}
+.sub{font-size:19px;color:var(--ink-2);max-width:56ch;margin-top:16px}
+
+/* services: three plain lists, no icons to invent */
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+.groups h3{font-family:var(--display);font-weight:700;font-size:24px;color:var(--spruce);padding-bottom:12px;border-bottom:2px solid var(--spruce)}
+.groups ul{list-style:none}
+.groups li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+.pay{margin-top:40px;background:var(--paper);border-radius:16px;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.pay p{max-width:52ch}
+.pay a{font-weight:700;color:var(--spruce)}
+
+/* about */
+.about{background:var(--spruce);color:#E3EEE9}
+.about h2{color:var(--white)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;align-items:start}
+.about p{margin-top:16px;max-width:52ch}
+.about q{color:var(--brass-2);quotes:"\201C" "\201D"}
+.years{list-style:none;position:relative;padding-left:32px}
+.years::before{content:"";position:absolute;left:5px;top:16px;bottom:16px;width:2px;background:rgba(255,255,255,.28)}
+.rule{position:absolute;left:5px;top:16px;bottom:16px;width:2px;background:var(--brass);transform-origin:top}
+.years li{position:relative;padding:8px 0 28px}
+.years li:last-child{padding-bottom:0}
+.years li.rule::before{display:none}
+.years li::before{content:"";position:absolute;left:-32px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--brass);z-index:1}
+.years b{display:block;font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--white);font-variant-numeric:tabular-nums}
+.years span{display:block;margin-top:8px}
+.members{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.24);font-size:16px;grid-column:1/-1;max-width:none}
+
+/* reviews */
+.reviews .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.score{font-family:var(--display);font-weight:800;font-size:clamp(88px,11vw,152px);line-height:.9;color:var(--spruce);font-variant-numeric:tabular-nums}
+.score + p{font-weight:700;font-size:20px;margin-top:8px}
+.slots{display:grid;gap:16px;margin-top:28px}
+.slot{border:2px dashed rgba(18,36,31,.32);border-radius:16px;padding:20px 24px;color:var(--ink-2)}
+.slot b{display:block;color:var(--ink);margin-bottom:4px}
+
+/* area */
+.area{background:var(--paper)}
+.area .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.street{width:100%;border-radius:20px;background:var(--white);border:2px solid var(--spruce)}
+.addr{font-family:var(--display);font-weight:700;font-size:clamp(26px,3vw,36px);line-height:1.15;color:var(--spruce);margin-top:24px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+.contact .wrap>*{min-width:0}
+.lines{list-style:none;margin-top:28px;border-top:2px solid var(--spruce)}
+.lines li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.lines a{font-weight:700;color:var(--spruce);overflow-wrap:anywhere;text-align:right}
+form{background:var(--paper);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form h3{grid-column:1/-1;font-family:var(--display);font-weight:700;font-size:28px;line-height:1.15;color:var(--spruce)}
+label{display:grid;gap:6px;font-weight:500;font-size:16px}
+label.full{grid-column:1/-1}
+input,textarea{font:inherit;font-size:17px;color:var(--ink);background:var(--white);border:2px solid rgba(18,36,31,.4);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:88px;resize:vertical}
+form .btn{grid-column:1/-1}
+.form-note{grid-column:1/-1;font-size:15px;color:var(--ink-2)}
+
+footer{background:var(--spruce-2);color:#C4D6CE;font-size:14px;padding:28px 0 104px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.callbar{display:none}
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:16px;padding:36px 0 48px}
+  .groups,.about .wrap,.reviews .wrap,.area .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .members{margin-top:0}
+  .groups{gap:32px}
+  section{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}
+  .callbar .btn{flex:1;min-height:52px;font-size:17px;padding:0 10px;box-shadow:0 6px 20px rgba(18,36,31,.28)}
+}
+@media (min-width:901px){footer{padding-bottom:28px}}
+@media (max-width:480px){
+  .hero h1{font-size:40px}
+  .lede{font-size:18px}
+  .actions .btn{width:100%}
+  .brand{font-size:18px}
+  .nav .btn span{display:none}
+  .card{padding:20px}
+  .tag{right:20px;width:80px;top:-50px}
+  form{grid-template-columns:1fr;padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fletcher Hills Animal Hospital, back to top">
+      <svg viewBox="0 0 32 36" aria-hidden="true"><circle cx="16" cy="20" r="14" fill="#F0B23A" stroke="#14433A" stroke-width="2"/><circle cx="16" cy="11" r="3" fill="#fff" stroke="#14433A" stroke-width="2"/><path d="M16 8V2" stroke="#14433A" stroke-width="2" stroke-linecap="round"/></svg>
+      Fletcher Hills Animal Hospital
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Hours and contact</a></li>
+    </ul>
+    <a class="btn btn-brass" href="tel:+16194636604" aria-label="Call 619-463-6604"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <h1 data-enter>La Mesa's neighborhood vet <span class="mark">since 1965</span></h1>
+      <p class="lede" data-enter>Annual exams, vaccinations, surgery and dentistry for your pets, on Grossmont Boulevard. Old-fashioned hospitality with modern equipment.</p>
+      <div class="actions" data-enter>
+        <a class="btn btn-brass" href="tel:+16194636604"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 619-463-6604</a>
+        <a class="btn btn-plain" href="#request">Request an appointment</a>
+      </div>
+    </div>
+    <div class="card" data-enter>
+      <svg class="tag" viewBox="0 0 92 120" role="img" aria-label="A brass pet ID tag engraved 1965">
+        <path d="M46 0v26" stroke="#14433A" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="46" cy="34" r="9" fill="none" stroke="#14433A" stroke-width="4"/>
+        <g id="tag-disc"><circle cx="46" cy="78" r="38" fill="#F0B23A" stroke="#14433A" stroke-width="4"/>
+        <circle cx="46" cy="50" r="5" fill="#fff" stroke="#14433A" stroke-width="3"/>
+        <text x="46" y="88" text-anchor="middle" font-family="Gabarito,system-ui,sans-serif" font-weight="800" font-size="22" fill="#14433A">1965</text></g>
+      </svg>
+      <!-- HOURS: from the hospital's own site. Google shows 8 to 4, hence "call to confirm". -->
+      <h2>Hours</h2>
+      <ul class="hours">
+        <li><span>Mon, Tue, Thu, Fri</span><span>8am to 5pm</span></li>
+        <li><span>Wednesday</span><span>8am to 12pm</span></li>
+        <li class="off"><span>Saturday and Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="small">Hours can change. Call to confirm before you come in.</p>
+      <div class="where">
+        <span>8807 Grossmont Blvd, La Mesa, CA 91942</span>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=8807+Grossmont+Blvd+La+Mesa+CA+91942" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Care for the whole life of your pet</h2>
+    <p class="sub">From a first round of vaccinations to surgery and dental work. Not sure what your pet needs? Call and describe what you're seeing.</p>
+    <div class="groups">
+      <div>
+        <h3>Routine care</h3>
+        <ul>
+          <li>Annual exams</li>
+          <li>Vaccinations</li>
+          <li>Wellness consults</li>
+          <li>Parasite prevention</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Medicine and surgery</h3>
+        <ul>
+          <li>General medicine</li>
+          <li>Surgery</li>
+          <li>Spay and neuter</li>
+          <li>Advanced anesthetic care</li>
+          <li>Prescriptions</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Dental and imaging</h3>
+        <ul>
+          <li>Dentistry</li>
+          <li>Digital dental X-ray</li>
+          <li>Digital X-rays</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pay">
+      <p>The hospital accepts CareCredit. Ask about it when you book.</p>
+      <a href="tel:+16194636604">Call 619-463-6604</a>
+    </div>
+  </div>
+</section>
+
+<section class="about dark" id="about">
+  <div class="wrap">
+    <div>
+      <h2><span style="white-space:nowrap">Mom-and-pop</span> care with modern equipment</h2>
+      <p>Dr. Brown opened Fletcher Hills Animal Hospital in 1965. Dr. Scott Jacobs, DVM, has owned it since January 2010, and says he values its <q>mom and pop sensibility</q> and <q>old fashioned hospitality</q>.</p>
+      <p>The equipment has kept up: digital X-rays, digital dental X-ray and advanced anesthetic care are all in house.</p>
+      <p>At the hospital you'll also meet Charmain Sanchez, CVT, and Kimberlee Louder.</p>
+    </div>
+    <ol class="years">
+      <li class="rule" aria-hidden="true" style="padding:0"></li>
+      <li><b>1965</b><span>Dr. Brown founds the hospital.</span></li>
+      <li><b>1995</b><span>Scott Jacobs earns his DVM at Ohio State.</span></li>
+      <li><b>2010</b><span>Dr. Jacobs becomes the owner in January.</span></li>
+    </ol>
+    <p class="members">Memberships listed by the hospital: AVMA, CVMA, San Diego County VMA, AAHA, AAFP and the American Heartworm Society.</p>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div>
+      <div class="score">4.9</div>
+      <p>on Google, from 86 reviews</p>
+    </div>
+    <div>
+      <h2>What pet owners say on Google</h2>
+      <p class="sub">Reviewers describe a vet they trust, fair pricing, caring staff and patience with timid dogs.</p>
+      <!-- REVIEWS: placeholders. Replace with real reviews chosen by the hospital, with permission. -->
+      <div class="slots">
+        <div class="slot"><b>Review placeholder</b>A real customer review goes here, picked by the hospital.</div>
+        <div class="slot"><b>Review placeholder</b>A real customer review goes here, picked by the hospital.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div>
+      <h2>On Grossmont Boulevard in La Mesa</h2>
+      <p class="sub">The neighborhood vet for La Mesa and Fletcher Hills pet owners.</p>
+      <p class="addr">8807 Grossmont Blvd<br>La Mesa, CA 91942</p>
+      <div class="actions"><a class="btn btn-plain" href="https://www.google.com/maps/dir/?api=1&amp;destination=8807+Grossmont+Blvd+La+Mesa+CA+91942" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <svg class="street" viewBox="0 0 520 340" role="img" aria-label="Illustration of a pin on Grossmont Boulevard. Not a real map.">
+      <rect width="520" height="340" fill="#F1F6F2"/>
+      <path d="M-20 250 C140 230 300 190 540 120" stroke="#fff" stroke-width="46" fill="none"/>
+      <path d="M-20 250 C140 230 300 190 540 120" stroke="#14433A" stroke-width="2" stroke-dasharray="14 14" fill="none"/>
+      <path d="M150 -10 L210 350M390 -10 L340 350" stroke="#fff" stroke-width="22" fill="none"/>
+      <text x="48" y="286" font-family="Hanken Grotesk,system-ui,sans-serif" font-weight="700" font-size="16" fill="#465A54" transform="rotate(-8 48 286)">Grossmont Blvd</text>
+      <path d="M278 60c-26 0-46 20-46 45 0 34 46 82 46 82s46-48 46-82c0-25-20-45-46-45z" fill="#F0B23A" stroke="#14433A" stroke-width="4"/>
+      <circle cx="278" cy="105" r="15" fill="#fff" stroke="#14433A" stroke-width="4"/>
+    </svg>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Call, write or stop by</h2>
+      <ul class="lines">
+        <li><span>Phone</span><a href="tel:+16194636604">619-463-6604</a></li>
+        <li><span>Fax</span><span>619-463-1634</span></li>
+        <li><span>Email</span><a href="mailto:fletcherhillsah@gmail.com">fletcherhillsah@gmail.com</a></li>
+        <li><span>Mon, Tue, Thu, Fri</span><span>8am to 5pm</span></li>
+        <li><span>Wednesday</span><span>8am to 12pm</span></li>
+        <li><span>Weekends</span><span>Closed</span></li>
+      </ul>
+      <p class="small">Hours can change. Call to confirm.</p>
+    </div>
+    <!-- shortcut: no backend yet, so the form opens the visitor's email app with the request filled in. Swap for a real booking tool when the full site is built. -->
+    <form id="request">
+      <h3>Request an appointment</h3>
+      <label>Your name<input name="Name" autocomplete="name" required></label>
+      <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+      <label>Pet's name<input name="Pet"></label>
+      <label>Dog, cat or other<input name="Animal"></label>
+      <label class="full">Day you'd like<input name="When" placeholder="Any weekday morning"></label>
+      <label class="full">What should we know?<textarea name="Reason" placeholder="Annual exam, vaccinations due, limping since Sunday"></textarea></label>
+      <button class="btn btn-brass" type="submit">Send my request</button>
+      <p class="form-note" id="form-note" role="status">This opens your email app with the request ready to send. The hospital replies to confirm a time. For anything urgent, call.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Fletcher Hills Animal Hospital · 8807 Grossmont Blvd, La Mesa, CA 91942</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-brass" href="tel:+16194636604">Call the hospital</a>
+  <a class="btn btn-plain" href="#request">Request a visit</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+// Appointment form: build a readable email to the hospital
+document.getElementById('request').addEventListener('submit', function(e){
+  e.preventDefault();
+  const d = new FormData(this), lines = [];
+  d.forEach((v, k) => { if(String(v).trim()) lines.push(k + ': ' + v); });
+  location.href = 'mailto:fletcherhillsah@gmail.com?subject=' + encodeURIComponent('Appointment request from ' + d.get('Name')) + '&body=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('form-note').textContent = 'Your email app should now be open with the request. Press send there to reach the hospital.';
+});
+(function(){
+  if(!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    const lenis = new Lenis({autoRaf:false, anchors:true});
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t*1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  // Hero: copy settles, then the collar tag swings once to rest
+  gsap.timeline({defaults:{ease:'power3.out'}})
+    .from('.hero [data-enter]', {y:20, autoAlpha:0, duration:.55, stagger:.07, clearProps:'all'})
+    .from('#tag-disc', {rotation:16, svgOrigin:'46 34', duration:1.4, ease:'elastic.out(1,.35)'}, .25);
+  // Dealt moment: the brass line runs down the years 1965 to 2010
+  gsap.from('.rule', {scaleY:0, duration:1.1, ease:'power2.out',
+    scrollTrigger:{trigger:'.years', start:'top 80%', once:true}});
+})();
+</script>
+</body>
+</html>

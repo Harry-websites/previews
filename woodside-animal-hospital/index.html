@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Woodside Animal Hospital | Family vet in Lakeside, CA (concept preview)</title>
+<meta name="description" content="Concept preview for Woodside Animal Hospital, a family veterinarian at 12149 Woodside Ave in Lakeside, CA. Call (619) 561-5311.">
+<meta name="theme-color" content="#DDE6E1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23283526'/%3E%3Cpath d='M3 23l7-9 4 4 6-9 9 14z' fill='%23E3B24C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Zilla+Slab:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#DDE6E1;        /* morning haze over the valley */
+  --paper:#F4F5F0;      /* page ground */
+  --ink:#1F271C;        /* oak shade */
+  --ink-2:#4A5446;
+  --oak:#283526;        /* dark band */
+  --chaparral:#566B40;
+  --granite:#8C9A8F;
+  --hay:#E3B24C;        /* the one accent: call buttons */
+  --hay-dark:#7A5510;   /* accent as text on light */
+  --line:rgba(31,39,28,.14);
+  --ease:cubic-bezier(.23,1,.32,1);
+  --display:"Zilla Slab",Rockwell,"Roboto Slab",Georgia,serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);padding-bottom:76px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7.2vw,4.5rem);letter-spacing:-.015em}
+h2{font-size:clamp(1.8rem,4.4vw,2.75rem);letter-spacing:-.01em}
+h3{font-size:1.3rem;font-weight:500}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:50}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--hay-dark);outline-offset:3px;border-radius:4px}
+.on-dark :focus-visible{outline-color:var(--hay)}
+
+.concept{background:var(--oak);color:#E9EDE4;text-align:center;font-size:.8125rem;padding:6px 12px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--sky);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 1.15rem/1.1 var(--display);min-height:44px}
+.brand svg{width:34px;height:34px;flex:none}
+.top nav{display:none;gap:28px;font-size:.95rem}
+.top nav a{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .25s var(--ease)}
+.top .btn{display:none}
+
+/* buttons: one pair */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:8px;font:600 1.05rem/1 var(--body);text-decoration:none;border:2px solid transparent;transition:transform .16s var(--ease),background-color .2s ease,border-color .2s ease;touch-action:manipulation}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--hay);color:var(--ink)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.on-dark .btn-line{border-color:#E9EDE4;color:#E9EDE4}
+
+/* hero */
+.hero{background:var(--sky);overflow:hidden}
+.hero .wrap{display:grid;gap:32px;padding-top:40px}
+.lede{font-family:var(--display);font-weight:500;font-size:1.15rem;color:var(--chaparral);margin-bottom:12px}
+.hero p.sub{font-size:1.15rem;max-width:34ch;margin-top:16px;color:var(--ink-2)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.actions .btn{flex:1 1 200px}
+.today{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 16px;align-self:start}
+.today h2{font-size:1.3rem;font-weight:500}
+.hours{list-style:none;margin:12px 0 0;padding:0;font-variant-numeric:tabular-nums}
+.hours li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:8px 0;border-top:1px solid var(--line)}
+.hours li span{white-space:nowrap}
+.hours li.now{font-weight:600}
+.hours li.now span:first-child::after{content:" (today)";font-weight:400;color:var(--ink-2)}
+.note{font-size:.9rem;color:var(--ink-2);margin-top:8px}
+.scene{display:block;width:100%;height:clamp(170px,30vw,400px);margin-top:24px}
+
+/* post-and-rail fence: the signature divider */
+.fence{height:30px;background:
+  repeating-linear-gradient(90deg,var(--granite) 0 6px,transparent 6px 84px),
+  linear-gradient(var(--granite),var(--granite)) 0 8px/100% 3px no-repeat,
+  linear-gradient(var(--granite),var(--granite)) 0 19px/100% 3px no-repeat}
+
+section{padding:72px 0}
+.hero{padding:0}
+.intro{max-width:56ch;margin-top:16px;color:var(--ink-2)}
+
+/* services */
+.groups{display:grid;gap:40px;margin-top:40px}
+.group h3{padding-bottom:12px;border-bottom:3px solid var(--ink)}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{padding:13px 0;border-bottom:1px solid var(--line)}
+
+/* puppy + kitten band */
+.band{background:var(--oak);color:#E9EDE4}
+.band .wrap{display:grid;gap:32px;align-items:center}
+.band p{color:#C9D2C3;max-width:48ch;margin-top:16px}
+.band .actions{margin-top:28px}
+.prints{width:100%;max-width:360px;height:auto;justify-self:center}
+
+/* about */
+.about .wrap{display:grid;gap:40px}
+.docs{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.docs li{padding:20px 0;border-bottom:1px solid var(--line)}
+.docs strong{display:block;font:500 1.5rem/1.2 var(--display)}
+.docs span{color:var(--ink-2);font-size:.95rem}
+
+/* reviews */
+.reviews{background:var(--sky)}
+.score{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-top:24px}
+.score b{font:600 4rem/1 var(--display)}
+.themes{display:grid;gap:0;margin:32px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.themes li{padding:16px 0;border-bottom:1px solid var(--line);font-family:var(--display);font-size:1.3rem;font-weight:500}
+.slot{margin-top:32px;border:2px dashed var(--granite);border-radius:12px;padding:24px;color:var(--ink-2)}
+.slot strong{color:var(--ink)}
+
+/* find us */
+.find .wrap{display:grid;gap:40px}
+address{font-style:normal;font:500 clamp(1.6rem,4.6vw,2.4rem)/1.2 var(--display);margin-top:20px}
+.contact{background:var(--oak);color:#E9EDE4}
+.contact .wrap{display:grid;gap:40px}
+.contact p{color:#C9D2C3;margin-top:16px;max-width:44ch}
+.big{display:inline-block;font:600 clamp(2.2rem,8vw,4rem)/1.1 var(--display);color:var(--hay);text-decoration:none;margin-top:20px}
+.ways{list-style:none;margin:0;padding:0;border-top:1px solid rgba(233,237,228,.22)}
+.ways li{padding:16px 0;border-bottom:1px solid rgba(233,237,228,.22);display:grid;gap:2px}
+.ways span{color:#C9D2C3;font-size:.9rem}
+.ways a{font-weight:600;overflow-wrap:anywhere;padding:8px 0;display:inline-block}
+
+footer{padding:28px 0 32px;font-size:.9rem;color:var(--ink-2)}
+footer .wrap{display:grid;gap:6px}
+
+/* phone action bar */
+.callbar{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
+.callbar .btn{flex:1;padding:0 12px}
+
+@media (hover:hover) and (pointer:fine){
+  .top nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:#EDC064}
+  .btn-line:hover{background:rgba(31,39,28,.07)}
+  .on-dark .btn-line:hover{background:rgba(233,237,228,.12)}
+  .ways a:hover,.big:hover{text-decoration-thickness:3px}
+}
+@media (min-width:860px){
+  body{padding-bottom:0;font-size:18px}
+  .callbar{display:none}
+  .top nav{display:flex}
+  .top .btn{display:inline-flex;min-height:44px;padding:0 18px;font-size:1rem}
+  section{padding:112px 0}
+  .hero .wrap{grid-template-columns:1.2fr .8fr;gap:64px;padding-top:72px;align-items:end}
+  .actions .btn{flex:0 0 auto}
+  .today{padding:20px 24px}
+  .groups{grid-template-columns:repeat(3,1fr);gap:48px}
+  .band .wrap,.about .wrap,.find .wrap,.contact .wrap{grid-template-columns:1.1fr .9fr;gap:80px}
+  .themes{grid-template-columns:repeat(3,1fr);gap:0 48px}
+  .slot{max-width:640px}
+  footer .wrap{grid-template-columns:1fr auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Woodside Animal Hospital, back to top">
+      <!-- generated mark (ridge line in a rounded tile), not the hospital's logo -->
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#283526"/><path d="M3 25l8-10 4 4 6-9 10 15z" fill="#E3B24C"/><path d="M3 28h28" stroke="#E9EDE4" stroke-width="2"/></svg>
+      Woodside Animal Hospital
+    </a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#new-pets">Puppies and kittens</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#find-us">Find us</a>
+    </nav>
+    <a class="btn btn-call" href="tel:+16195615311">Call (619) 561-5311</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="lede">Serving Lakeside pets and their families</p>
+      <h1>Lakeside's family vet, on Woodside Ave</h1>
+      <p class="sub">Sick pet, new puppy, or shots due? Call the front desk to book a visit.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+16195615311">
+          Call (619) 561-5311
+        </a>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=12149+Woodside+Ave%2C+Lakeside%2C+CA+92040" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <aside class="today" aria-label="Opening hours">
+      <h2>Hours</h2>
+      <!-- hours from the hospital's own site; Google lists 8 to 5, so the note stays until confirmed -->
+      <ul class="hours">
+        <li data-days="1,2,3,4,5"><span>Monday to Friday</span><span>8am to 6pm</span></li>
+        <li data-days="6,0"><span>Saturday, Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="note">Call to confirm closing time.</p>
+    </aside>
+  </div>
+  <!-- generated scene: East County ridges, an oak and a rail fence. No photos used. -->
+  <svg class="scene" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="1090" cy="120" r="62" fill="#F1DFA6"/>
+    <path class="hill" data-depth="1" fill="#B4C2BA" d="M0 250 L140 205 L260 228 L420 150 L520 120 L600 128 L690 190 L840 160 L980 205 L1120 150 L1250 185 L1440 140 V400 H0Z"/>
+    <path class="hill" data-depth="2" fill="#8C9A8F" d="M0 300 L120 262 L250 285 L380 232 L470 180 L560 168 L610 176 L660 240 L800 262 L960 226 L1100 268 L1260 232 L1440 262 V400 H0Z"/>
+    <path class="hill" data-depth="3" fill="#566B40" d="M0 330 C180 280 330 300 520 318 C720 338 860 276 1060 290 C1220 300 1340 322 1440 302 V400 H0Z"/>
+    <g class="hill" data-depth="3">
+      <path fill="#283526" d="M286 318h10v-44h-10z"/>
+      <circle cx="270" cy="262" r="30" fill="#33442F"/><circle cx="306" cy="254" r="36" fill="#33442F"/><circle cx="330" cy="274" r="24" fill="#33442F"/>
+      <ellipse cx="1180" cy="298" rx="34" ry="16" fill="#A9B3A6"/><ellipse cx="1218" cy="304" rx="20" ry="11" fill="#97A294"/>
+    </g>
+    <path class="hill" data-depth="4" fill="#283526" d="M0 366 C260 340 520 356 760 362 C1000 368 1240 344 1440 356 V400 H0Z"/>
+    <g class="hill" data-depth="4" fill="#E9EDE4">
+      <rect x="0" y="336" width="1440" height="5"/><rect x="0" y="352" width="1440" height="5"/>
+      <rect x="60" y="326" width="9" height="46"/><rect x="250" y="326" width="9" height="46"/><rect x="440" y="326" width="9" height="46"/><rect x="630" y="326" width="9" height="46"/><rect x="820" y="326" width="9" height="46"/><rect x="1010" y="326" width="9" height="46"/><rect x="1200" y="326" width="9" height="46"/><rect x="1390" y="326" width="9" height="46"/>
+    </g>
+  </svg>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What the hospital treats</h2>
+    <p class="intro">From a first round of shots to an injury that can't wait. Lab work and X-rays are done on site.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>When something's wrong</h3>
+        <ul>
+          <li>Illness and injury treatment</li>
+          <li>Skin problems</li>
+          <li>Onsite lab and blood analysis</li>
+          <li>Radiology</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Staying well</h3>
+        <ul>
+          <li>Puppy and kitten wellness programs</li>
+          <li>Vaccinations</li>
+          <li>Parasite and flea control</li>
+          <li>Dentistry</li>
+          <li>Prescription diets</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Planned visits</h3>
+        <ul>
+          <li>Spay and neuter</li>
+          <li>Travel health certificates</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band on-dark" id="new-pets">
+  <div class="wrap">
+    <div>
+      <h2>New puppy or kitten at home?</h2>
+      <p>The hospital runs wellness programs for puppies and kittens, along with vaccinations, parasite and flea control, and spay and neuter. Call and ask what your new pet is due for.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+16195615311">Call about a first visit</a>
+      </div>
+    </div>
+    <!-- generated art: a trail of paw prints -->
+    <svg class="prints" viewBox="0 0 360 200" aria-hidden="true">
+      <defs><g id="paw"><ellipse cx="0" cy="8" rx="13" ry="11"/><circle cx="-16" cy="-6" r="6"/><circle cx="-6" cy="-15" r="6"/><circle cx="6" cy="-15" r="6"/><circle cx="16" cy="-6" r="6"/></g></defs>
+      <g fill="#566B40">
+        <use href="#paw" transform="translate(52 146) rotate(62) scale(1.5)"/>
+        <use href="#paw" transform="translate(130 62) rotate(74) scale(1.5)"/>
+        <use href="#paw" transform="translate(212 140) rotate(66) scale(1.5)"/>
+      </g>
+      <use href="#paw" fill="#E3B24C" transform="translate(296 58) rotate(70) scale(1.5)"/>
+    </svg>
+  </div>
+</section>
+
+<section class="about" id="doctors">
+  <div class="wrap">
+    <div>
+      <h2>A small hospital with familiar faces</h2>
+      <p class="intro">Woodside Animal Hospital serves Lakeside pets and their families. Several staff members have been here for many years, so you'll likely see the same faces each visit.</p>
+    </div>
+    <ul class="docs" aria-label="Doctors">
+      <li><strong>Dr. Lorrie Porte, DVM</strong><span>Veterinarian</span></li>
+      <li><strong>Dr. Vidyha Pandi</strong><span>Veterinarian</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>What pet owners say on Google</h2>
+    <div class="score">
+      <b>4.5</b>
+      <span>out of 5, from 363 Google reviews (checked December 2026)</span>
+    </div>
+    <ul class="themes" aria-label="What reviewers mention most">
+      <li>Friendly staff</li>
+      <li>Reasonable prices</li>
+      <li>No upselling</li>
+    </ul>
+    <div class="slot" role="note">
+      <strong>Placeholder for real reviews.</strong> Two or three Google reviews, chosen by the hospital and quoted word for word, go here. None are shown in this preview.
+    </div>
+  </div>
+</section>
+
+<div class="fence" aria-hidden="true"></div>
+
+<section class="find" id="find-us">
+  <div class="wrap">
+    <div>
+      <h2>Find the hospital in Lakeside</h2>
+      <address>12149 Woodside Ave<br>Lakeside, CA 92040</address>
+      <div class="actions">
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=12149+Woodside+Ave%2C+Lakeside%2C+CA+92040" target="_blank" rel="noopener">Open directions in Google Maps</a>
+      </div>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <ul class="hours">
+        <li data-days="1,2,3,4,5"><span>Monday to Friday</span><span>8am to 6pm</span></li>
+        <li data-days="6,0"><span>Saturday, Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="note">Call to confirm closing time.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact on-dark" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Book a visit by phone</h2>
+      <a class="big" href="tel:+16195615311">(619) 561-5311</a>
+      <p>The front desk answers Monday to Friday. Tell them what's going on and they'll set up a time.</p>
+    </div>
+    <ul class="ways">
+      <li><span>Email</span><a href="mailto:clinic@woodsideah.com">clinic@woodsideah.com</a></li>
+      <li><span>Address</span><a href="https://www.google.com/maps/dir/?api=1&destination=12149+Woodside+Ave%2C+Lakeside%2C+CA+92040" target="_blank" rel="noopener">12149 Woodside Ave, Lakeside, CA 92040</a></li>
+      <li><span>Hours</span>Monday to Friday, 8am to 6pm. Call to confirm.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Woodside Animal Hospital, 12149 Woodside Ave, Lakeside, CA 92040</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+16195615311">Call the hospital</a>
+  <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=12149+Woodside+Ave%2C+Lakeside%2C+CA+92040" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+// mark today's row (no "open now" claim: closing time is unconfirmed)
+var d = String(new Date().getDay());
+document.querySelectorAll('.hours li').forEach(function (li) {
+  if (li.dataset.days.split(',').indexOf(d) > -1) li.classList.add('now');
+});
+
+// motion is an extra: the page is complete if any CDN script fails to load
+var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (window.gsap && window.ScrollTrigger && !calm) {
+  gsap.registerPlugin(ScrollTrigger);
+  // one entrance: the ridges settle into place, back to front
+  gsap.from('.scene .hill', { y: 36, duration: 0.9, ease: 'power3.out', stagger: 0.07, clearProps: 'transform' });
+  // far ridges drift slower than near ones while the hero scrolls away
+  document.querySelectorAll('.scene .hill').forEach(function (el) {
+    gsap.to(el, { yPercent: (4 - el.dataset.depth) * 4, ease: 'none', immediateRender: false,
+      scrollTrigger: { trigger: '.scene', start: 'bottom bottom', end: 'bottom top', scrub: true } });
+  });
+  if (window.Lenis) {
+    var lenis = new Lenis({ autoRaf: false, anchors: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+}
+</script>
+</body>
+</html>
