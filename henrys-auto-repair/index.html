@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henry's Auto Repair · Smog test, repair and brakes in City Heights, San Diego</title>
+<meta name="description" content="Henry's Auto Repair at 4881 University Ave, City Heights. Licensed smog test and repair, engine diagnostics, brakes and cooling. Open Tuesday to Saturday. Call (619) 563-8788.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+  /* Direction: a shop work order. Carbon-copy blue ink on pale form paper, one red rubber stamp. */
+  :root{
+    --paper:#EEF3F8; --sheet:#FBFCFE; --ink:#14244A; --blue:#1B3F8B; --blue-2:#16346F; --muted:#4C5B7A;
+    --rule:rgba(27,63,139,.28); --stamp:#B8322A; --ease:cubic-bezier(.23,1,.32,1);
+    --sans:"Archivo",system-ui,sans-serif; --mono:"Spline Sans Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:76px}
+  body{font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;padding-bottom:72px}
+  @media(min-width:760px){body{padding-bottom:0}}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  :focus-visible{outline:3px solid var(--stamp);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .concept{background:var(--ink);color:#C9D3EA;font:400 13px/1.4 var(--mono);text-align:center;padding:6px 16px}
+
+  .nav{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:2px solid var(--blue)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-stretch:118%;font-size:19px;letter-spacing:-.01em;color:var(--blue)}
+  .brand svg{width:34px;height:34px;flex:none}
+  .nav ul{display:none;list-style:none;gap:26px;font-size:15px;font-weight:500}
+  .nav ul a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent;transition:border-color .18s var(--ease)}
+  @media(hover:hover){.nav ul a:hover{border-color:var(--blue)}}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .nav .btn{display:none}
+  @media(min-width:760px){.nav .btn{display:inline-flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;font:700 17px/1 var(--sans);text-decoration:none;border:2px solid var(--blue);border-radius:4px;transition:transform .14s var(--ease),background-color .18s var(--ease),color .18s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn-fill{background:var(--blue);color:#fff}
+  .btn-line{background:transparent;color:var(--blue)}
+  @media(hover:hover){.btn-fill:hover{background:var(--blue-2)}.btn-line:hover{background:var(--blue);color:#fff}}
+  .btn svg{width:18px;height:18px}
+
+  .label{font:500 12.5px/1.3 var(--mono);color:var(--blue);letter-spacing:.02em}
+
+  .hero{padding:44px 0 56px}
+  .hero .wrap{display:grid;gap:40px;align-items:center}
+  @media(min-width:960px){.hero{padding:72px 0 88px}.hero .wrap{grid-template-columns:1.05fr .95fr;gap:64px}}
+  h1{font-weight:800;font-stretch:112%;font-size:clamp(38px,6.4vw,68px);line-height:1.02;letter-spacing:-.025em;color:var(--blue);text-wrap:balance}
+  .hero p.lede{margin-top:20px;font-size:19px;max-width:34em;color:var(--ink)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .cta .btn{flex:1 1 220px}
+  @media(min-width:560px){.cta .btn{flex:0 0 auto}}
+  .hero .fine{margin-top:16px;font:400 14px/1.5 var(--mono);color:var(--muted)}
+
+  /* the work order */
+  .order{position:relative;background:var(--sheet);border:2px solid var(--blue);border-radius:4px;box-shadow:8px 8px 0 rgba(27,63,139,.14)}
+  .order header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;background:var(--blue);color:#fff}
+  .order header b{font-weight:800;font-stretch:120%;font-size:18px;letter-spacing:.02em}
+  .order header span{font:400 13px/1 var(--mono);opacity:.85}
+  .order dl{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+  .order dl div{padding:10px 18px 12px;border-bottom:1px solid var(--rule)}
+  .order dl div:nth-child(odd){border-right:1px solid var(--rule)}
+  .order dl div:nth-last-child(-n+2){border-bottom:0}
+  .order dt{font:500 12.5px/1.3 var(--mono);color:var(--muted)}
+  .order dd{font-weight:600;font-size:16px;margin-top:2px}
+  .order ul{list-style:none;padding:8px 18px 18px}
+  .order li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed var(--rule);font-weight:600}
+  .order li:last-child{border-bottom:0}
+  .box{width:22px;height:22px;border:2px solid var(--blue);border-radius:2px;flex:none}
+  .box path{fill:none;stroke:var(--stamp);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+  .stamp{display:inline-block;margin:0 18px 20px;transform:rotate(-4deg);border:3px solid var(--stamp);color:var(--stamp);border-radius:6px;padding:7px 12px;font-weight:800;font-stretch:120%;font-size:13px;line-height:1.15;text-align:center;letter-spacing:.04em;background:rgba(251,252,254,.82)}
+  @media(min-width:560px){.stamp{position:absolute;right:14px;bottom:18px;margin:0;transform:rotate(-8deg)}}
+  .stamp small{display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.02em}
+
+  section{padding:64px 0}
+  @media(min-width:960px){section{padding:96px 0}}
+  h2{font-weight:800;font-stretch:112%;font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.02em;color:var(--blue);margin-top:8px;text-wrap:balance}
+  .band{background:var(--sheet);border-block:2px solid var(--blue)}
+
+  .jobs{margin-top:32px;border-top:2px solid var(--blue)}
+  .job{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--rule)}
+  @media(min-width:760px){.job{grid-template-columns:minmax(240px,1fr) 2fr;gap:40px;align-items:baseline}}
+  .job h3{font-weight:700;font-stretch:108%;font-size:22px;letter-spacing:-.01em}
+  .job p{color:var(--muted);max-width:38em}
+
+  .about .wrap{display:grid;gap:32px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+  .about p{margin-top:16px;max-width:34em}
+  .facts{list-style:none;border:2px solid var(--blue);border-radius:4px;background:var(--paper)}
+  .facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--rule);font-weight:600}
+  .facts li:last-child{border-bottom:0}
+  .facts span{font:400 13.5px/1.6 var(--mono);color:var(--muted);text-align:right}
+
+  .reviews .slot{margin-top:28px;border:2px dashed var(--rule);border-radius:4px;padding:28px 22px;display:grid;gap:8px;max-width:760px}
+  .reviews .slot b{font-weight:700;font-size:19px}
+  .reviews .slot p{color:var(--muted)}
+
+  .visit .wrap{display:grid;gap:36px}
+  @media(min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr;gap:72px}}
+  .street{margin-top:24px;border:2px solid var(--blue);border-radius:4px;background:var(--paper);overflow:hidden}
+  .street text{font-family:var(--mono);font-size:13px;fill:var(--blue)}
+  address{font-style:normal;font-size:22px;font-weight:700;line-height:1.3;margin-top:14px}
+  table{width:100%;border-collapse:collapse;margin-top:18px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font-weight:500}
+  td{text-align:right;font-family:var(--mono);font-size:15px}
+  tr.shut td,tr.shut th{color:var(--muted)}
+  .note{margin-top:12px;font:400 13.5px/1.5 var(--mono);color:var(--muted)}
+
+  .contact{background:var(--blue);color:#fff;text-align:left}
+  .contact h2{color:#fff}
+  .contact .big{display:inline-block;margin-top:18px;font-weight:800;font-stretch:112%;font-size:clamp(36px,8vw,76px);line-height:1;letter-spacing:-.02em;text-decoration:none;border-bottom:4px solid rgba(255,255,255,.35);padding-bottom:6px;transition:border-color .18s var(--ease)}
+  @media(hover:hover){.contact .big:hover{border-color:#fff}}
+  .contact p{margin-top:18px;max-width:32em;color:#D6DFF3}
+  .contact .btn{margin-top:24px;border-color:#fff;color:#fff}
+  @media(hover:hover){.contact .btn:hover{background:#fff;color:var(--blue)}}
+  .contact :focus-visible{outline-color:#fff}
+
+  footer{padding:28px 0 36px;font:400 13.5px/1.6 var(--mono);color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.4fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:2px solid var(--blue)}
+  .callbar .btn{min-height:50px;padding:0 10px;font-size:16px}
+  @media(min-width:760px){.callbar{display:none}}
+  @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Henry's Auto Repair, top of page">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#1B3F8B"/><path d="M10 8v18M24 8v18M10 17h14" stroke="#fff" stroke-width="4" stroke-linecap="square"/></svg>
+      Henry's Auto Repair
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">The shop</a></li>
+      <li><a href="#visit">Hours &amp; directions</a></li>
+    </ul>
+    <a class="btn btn-fill" href="tel:+16195638788">Call (619) 563-8788</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="label">Auto repair and smog · City Heights, San Diego</p>
+      <h1>Straight answers about your car, on University Ave.</h1>
+      <p class="lede">Smog test and repair, brakes, engine diagnostics and cooling. One independent shop, open Tuesday to Saturday.</p>
+      <div class="cta">
+        <a class="btn btn-fill" href="tel:+16195638788">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call (619) 563-8788
+        </a>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=4881+University+Ave%2C+San+Diego%2C+CA+92105" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="fine">4881 University Ave · Tue–Fri 8am–5:30pm · Sat 8am–1pm</p>
+    </div>
+
+    <div class="order" aria-label="What the shop works on">
+      <header><b>WORK ORDER</b><span>4881 University Ave</span></header>
+      <dl>
+        <div><dt>Shop</dt><dd>Henry's Auto Repair</dd></div>
+        <div><dt>Phone</dt><dd>(619) 563-8788</dd></div>
+        <div><dt>Open</dt><dd>Tue to Sat</dd></div>
+        <div><dt>Closed</dt><dd>Sun, Mon</dd></div>
+      </dl>
+      <ul>
+        <li><svg class="box" viewBox="0 0 22 22" aria-hidden="true"><path class="tick" d="M4 11l5 5 9-12"/></svg>Smog test and repair</li>
+        <li><svg class="box" viewBox="0 0 22 22" aria-hidden="true"><path class="tick" d="M4 11l5 5 9-12"/></svg>Engine diagnostics</li>
+        <li><svg class="box" viewBox="0 0 22 22" aria-hidden="true"><path class="tick" d="M4 11l5 5 9-12"/></svg>Brake inspection and replacement</li>
+        <li><svg class="box" viewBox="0 0 22 22" aria-hidden="true"><path class="tick" d="M4 11l5 5 9-12"/></svg>Cooling systems</li>
+        <li><svg class="box" viewBox="0 0 22 22" aria-hidden="true"><path class="tick" d="M4 11l5 5 9-12"/></svg>General maintenance</li>
+      </ul>
+      <div class="stamp" aria-hidden="true">LICENSED SMOG<small>TEST &amp; REPAIR STATION</small></div>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="band">
+  <div class="wrap">
+    <p class="label">Services</p>
+    <h2>What we fix</h2>
+    <div class="jobs">
+      <div class="job"><h3>Smog test and repair</h3><p>The shop is a state-licensed Test &amp; Repair station. If your car fails, the repair and the test happen under one roof.</p></div>
+      <div class="job"><h3>Engine diagnostics</h3><p>A check-engine light or a noise you can't place. We find the cause first, then tell you what it needs.</p></div>
+      <div class="job"><h3>Brakes</h3><p>Inspections when something feels off, and replacement when the pads or rotors are done.</p></div>
+      <div class="job"><h3>Cooling systems</h3><p>Overheating and coolant leaks, sorted before they turn into engine damage.</p></div>
+      <div class="job"><h3>General maintenance</h3><p>The routine work that keeps a car out of the shop the rest of the year.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div>
+      <p class="label">The shop</p>
+      <h2>An independent mechanic on University Ave</h2>
+      <p>You talk to the people working on your car. They tell you what they found and what it costs to fix, and the decision stays with you.</p>
+      <p>The bays fill up most days. Call before you come by and we'll tell you when we can look at it.</p>
+    </div>
+    <ul class="facts">
+      <li>Licence <span>California smog station,<br>Test &amp; Repair</span></li>
+      <li>Also licensed as <span>Automotive Repair Dealer</span></li>
+      <li>Neighborhood <span>City Heights, 92105</span></li>
+      <li>Open <span>Tuesday to Saturday</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews" class="reviews band">
+  <div class="wrap">
+    <p class="label">Reviews</p>
+    <h2>What customers say</h2>
+    <div class="slot">
+      <b>Placeholder for customer reviews</b>
+      <p>Real reviews from the shop's customers go here, chosen by the shop. Nothing on this concept page is quoted from anyone.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div>
+      <p class="label">Where we are</p>
+      <h2>City Heights, on University Ave</h2>
+      <address>4881 University Ave<br>San Diego, CA 92105</address>
+      <svg class="street" viewBox="0 0 520 180" role="img" aria-label="Sketch of University Ave with the shop marked">
+        <rect width="520" height="180" fill="#EEF3F8"/>
+        <path d="M0 96h520" stroke="#1B3F8B" stroke-width="26" opacity=".14"/>
+        <path d="M0 96h520" stroke="#1B3F8B" stroke-width="2" stroke-dasharray="14 12"/>
+        <text x="16" y="136">UNIVERSITY AVE</text>
+        <g transform="translate(300 30)"><rect width="150" height="42" rx="3" fill="#1B3F8B"/><text x="12" y="26" style="fill:#fff">NO. 4881 · HENRY'S</text><path d="M75 42v16" stroke="#1B3F8B" stroke-width="3"/><circle cx="75" cy="66" r="7" fill="#B8322A"/></g>
+      </svg>
+      <p style="margin-top:20px"><a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=4881+University+Ave%2C+San+Diego%2C+CA+92105" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div>
+      <p class="label">Hours</p>
+      <h2>Tuesday to Saturday</h2>
+      <table>
+        <tr><th scope="row">Tuesday to Friday</th><td>8:00am – 5:30pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>8:00am – 1:00pm</td></tr>
+        <tr class="shut"><th scope="row">Sunday, Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Hours taken from the shop's public listing. Call to confirm before a long drive.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="label" style="color:#C9D3EA">Contact</p>
+    <h2>Call the shop</h2>
+    <a class="big" href="tel:+16195638788">(619) 563-8788</a>
+    <p>Tell us the car and what it's doing. We'll say when to bring it in.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=4881+University+Ave%2C+San+Diego%2C+CA+92105" target="_blank" rel="noopener">Directions to 4881 University Ave</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Henry's Auto Repair · 4881 University Ave, San Diego, CA 92105</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-fill" href="tel:+16195638788">Call the shop</a>
+  <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=4881+University+Ave%2C+San+Diego%2C+CA+92105" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var lenis=new Lenis({autoRaf:false,anchors:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    // One entrance: the work order gets filled in. Ticks are drawn, then the stamp lands.
+    var ticks=gsap.utils.toArray('.tick');
+    ticks.forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l,strokeDashoffset:l})});
+    gsap.timeline({defaults:{ease:'power3.out'}})
+      .from('.hero-copy > *',{y:14,autoAlpha:0,duration:.5,stagger:.06})
+      .to(ticks,{strokeDashoffset:0,duration:.28,stagger:.09,ease:'power2.out'},.25)
+      .from('.stamp',{scale:1.25,autoAlpha:0,duration:.22,ease:'power4.out'},'>-.02');
+  });
+})();
+</script>
+</body>
+</html>

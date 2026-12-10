@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huy's Auto Repair · Honda, Toyota and Subaru repair on El Cajon Blvd, San Diego</title>
+<meta name="description" content="Huy's Auto Repair at 4548 El Cajon Blvd, San Diego. An owner-run shop for Honda, Toyota and Subaru: diagnostics, oil changes and general repair. Open Tuesday to Saturday. Call (619) 640-3410.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+  /* Direction: the service sticker in the corner of the windshield. White service-manual page, workshop green, one stroke of highlighter. */
+  :root{
+    --page:#FBFBF8; --card:#FFFFFF; --ink:#15181B; --muted:#58605C; --green:#1C5B45; --green-2:#164837;
+    --hl:#F4D64E; --line:rgba(21,24,27,.13); --r:14px; --ease:cubic-bezier(.23,1,.32,1);
+    --sans:"Zen Kaku Gothic New",system-ui,sans-serif; --mono:"DM Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:76px}
+  body{font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--ink);background:var(--page);-webkit-font-smoothing:antialiased;padding-bottom:74px}
+  @media(min-width:760px){body{padding-bottom:0}}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  :focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:100;border-radius:8px}
+  .skip:focus{left:8px}
+  .wrap{width:min(1080px,100% - 44px);margin-inline:auto}
+  .concept{background:var(--green);color:#DCEBE4;font:400 13px/1.4 var(--mono);text-align:center;padding:6px 16px}
+
+  .nav{position:sticky;top:0;z-index:40;background:rgba(251,251,248,.96);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:-.01em}
+  .brand svg{width:34px;height:34px;flex:none}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
+  .nav ul a{text-decoration:none;padding:10px 0;transition:color .18s var(--ease)}
+  @media(hover:hover){.nav ul a:hover{color:var(--ink)}}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .nav .btn{display:none;min-height:44px;padding:0 18px;font-size:15px}
+  @media(min-width:760px){.nav .btn{display:inline-flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;font:700 17px/1 var(--sans);text-decoration:none;border-radius:999px;transition:transform .14s var(--ease),background-color .18s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn-go{background:var(--green);color:#fff}
+  .btn-soft{background:#E9EFEA;color:var(--green-2)}
+  @media(hover:hover){.btn-go:hover{background:var(--green-2)}.btn-soft:hover{background:#DCE6DF}}
+
+  .tag{font:500 13px/1.3 var(--mono);color:var(--green)}
+
+  .hero{padding:40px 0 64px}
+  .hero .wrap{display:grid;gap:44px;align-items:center}
+  @media(min-width:940px){.hero{padding:76px 0 104px}.hero .wrap{grid-template-columns:1.25fr .75fr;gap:56px}}
+  h1{font-weight:900;font-size:clamp(46px,9vw,104px);line-height:.98;letter-spacing:-.035em;margin-top:14px}
+  h1 span{display:block}
+  h1 small{display:block;margin-top:16px;font-size:clamp(22px,3vw,30px);font-weight:500;letter-spacing:-.01em;line-height:1.25;color:var(--muted)}
+  mark{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 .08em}
+  .lede{margin-top:22px;max-width:31em;font-size:18px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .cta .btn{flex:1 1 220px}
+  @media(min-width:560px){.cta .btn{flex:0 0 auto}}
+
+  /* the windshield sticker */
+  .glass{position:relative;justify-self:center;width:min(100%,340px);aspect-ratio:1/1.02;border-radius:28px 28px 28px 6px;background:linear-gradient(160deg,#E7EEF0,#D5E0E3);padding:26px;display:grid;place-items:center}
+  .sticker{width:100%;background:var(--card);border-radius:12px;padding:18px 18px 16px;transform:rotate(-3deg);box-shadow:0 1px 0 rgba(21,24,27,.08),0 14px 30px -18px rgba(21,24,27,.45);transform-origin:20% 90%}
+  .sticker h2{font:500 12px/1.3 var(--mono);color:var(--green);margin:0;letter-spacing:.03em}
+  .sticker .who{font-weight:900;font-size:22px;letter-spacing:-.02em;line-height:1.15;margin-top:6px}
+  .sticker dl{margin-top:12px;border-top:2px solid var(--ink)}
+  .sticker dl div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .sticker dt{font:400 12.5px/1.7 var(--mono);color:var(--muted)}
+  .sticker dd{font-weight:700;text-align:right}
+  .sticker .ring{margin-top:12px;font-weight:900;font-size:24px;letter-spacing:-.01em;text-decoration:none;display:block}
+
+  section{padding:64px 0}
+  @media(min-width:940px){section{padding:104px 0}}
+  h2{font-weight:900;font-size:clamp(30px,4.6vw,50px);line-height:1.06;letter-spacing:-.03em;margin-top:8px;text-wrap:balance}
+  .tint{background:#EEF3EF}
+
+  .cards{display:grid;gap:14px;margin-top:32px}
+  @media(min-width:820px){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--card);border-radius:var(--r);padding:26px 24px 28px;border:1px solid var(--line)}
+  .card svg{width:34px;height:34px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-weight:700;font-size:22px;letter-spacing:-.015em;margin-top:16px}
+  .card p{margin-top:6px;color:var(--muted)}
+  .ask{margin-top:22px;max-width:40em}
+
+  .about .wrap{display:grid;gap:28px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}}
+  .about p+p{margin-top:16px}
+  .about p{max-width:33em}
+
+  .slot{margin-top:28px;border:2px dashed rgba(28,91,69,.4);border-radius:var(--r);padding:28px 24px;max-width:720px}
+  .slot b{display:block;font-size:19px}
+  .slot p{margin-top:6px;color:var(--muted)}
+
+  .visit .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr;gap:72px}}
+  address{font-style:normal;font-weight:700;font-size:24px;line-height:1.3;margin-top:16px;letter-spacing:-.01em}
+  .street{margin-top:22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+  .street text{font-family:var(--mono);font-size:13px;fill:var(--muted)}
+  table{width:100%;border-collapse:collapse;margin-top:20px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}
+  td{text-align:right;font-family:var(--mono);font-size:15px}
+  tr.shut th,tr.shut td{color:var(--muted)}
+  .note{margin-top:12px;font:400 13.5px/1.55 var(--mono);color:var(--muted)}
+
+  .contact{background:var(--green);color:#fff}
+  .contact .tag{color:#BFE0D2}
+  .contact .big{display:inline-block;margin-top:14px;font-weight:900;font-size:clamp(40px,9vw,92px);line-height:1;letter-spacing:-.035em;text-decoration:none;transition:opacity .18s var(--ease)}
+  @media(hover:hover){.contact .big:hover{opacity:.85}}
+  .contact p{margin-top:16px;max-width:30em;color:#DCEBE4}
+  .contact .btn{margin-top:24px;background:#fff;color:var(--green-2)}
+  @media(hover:hover){.contact .btn:hover{background:#E9EFEA}}
+  .contact :focus-visible{outline-color:#fff}
+
+  footer{padding:26px 0 34px;font:400 13.5px/1.6 var(--mono);color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.5fr 1fr;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--page);border-top:1px solid var(--line)}
+  .callbar .btn{min-height:50px;padding:0 10px;font-size:16px}
+  @media(min-width:760px){.callbar{display:none}}
+  @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Huy's Auto Repair, top of page">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#1C5B45"/><path d="M11 9v16M23 9v16M11 17h12" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="27" cy="7" r="3" fill="#F4D64E"/></svg>
+      Huy's Auto Repair
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">The shop</a></li>
+      <li><a href="#visit">Hours &amp; directions</a></li>
+    </ul>
+    <a class="btn btn-go" href="tel:+16196403410">(619) 640-3410</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="tag">Auto repair · 4548 El Cajon Blvd, San Diego</p>
+      <h1><span>Honda.</span><span>Toyota.</span><span>Subaru.</span><small>Repaired by the owner, on El Cajon Blvd.</small></h1>
+      <p class="lede">A small shop for Asian makes: diagnostics, oil changes and general repair. Open Tuesday to Friday, and <mark>Saturday until 2pm</mark>.</p>
+      <div class="cta">
+        <a class="btn btn-go" href="tel:+16196403410">Call (619) 640-3410</a>
+        <a class="btn btn-soft" href="https://www.google.com/maps/dir/?api=1&destination=4548+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="glass" aria-hidden="true">
+      <div class="sticker">
+        <h2>NEXT SERVICE AT</h2>
+        <p class="who">Huy's Auto Repair</p>
+        <dl>
+          <div><dt>TUE–FRI</dt><dd>8am – 5pm</dd></div>
+          <div><dt>SAT</dt><dd>8am – 2pm</dd></div>
+          <div><dt>WHERE</dt><dd>4548 El Cajon Blvd</dd></div>
+        </dl>
+        <span class="ring">(619) 640-3410</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="tint">
+  <div class="wrap">
+    <p class="tag">Services</p>
+    <h2>What the shop does</h2>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M4 22l6-6 5 4 6-9 9 8"/><path d="M4 29h26"/></svg>
+        <h3>Diagnostics</h3>
+        <p>A warning light, a rough idle, a sound that wasn't there last week. We track it down before any parts get ordered.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4c5 7 8 11 8 16a8 8 0 0 1-16 0c0-5 3-9 8-16z"/></svg>
+        <h3>Oil changes</h3>
+        <p>Done on the makes we know best, with a look over the rest of the car while it's up.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M21 5a7 7 0 0 0-8 9L4 23l5 5 9-9a7 7 0 0 0 9-8l-5 4-4-4z"/></svg>
+        <h3>General repair</h3>
+        <p>The everyday fixes that keep a Civic, a Camry or an Outback on the road.</p>
+      </div>
+    </div>
+    <p class="ask">Not sure it's a job for us? Call and ask. If your car needs a different kind of shop, we'll tell you.</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div>
+      <p class="tag">The shop</p>
+      <h2>A small shop, run by its owner</h2>
+    </div>
+    <div>
+      <p>Huy's specializes in Asian makes, Honda, Toyota and Subaru in particular. You deal with the owner, and he tells you plainly what the car needs and what it will cost.</p>
+      <p>Most jobs turn around quickly. Call first so the shop knows you're coming and can make room.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="tint">
+  <div class="wrap">
+    <p class="tag">Reviews</p>
+    <h2>What customers say</h2>
+    <div class="slot">
+      <b>Placeholder for customer reviews</b>
+      <p>Real reviews chosen by the shop go here. Nothing on this concept page is quoted from anyone.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div>
+      <p class="tag">Where we are</p>
+      <h2>On El Cajon Blvd, by Talmadge and City Heights</h2>
+      <address>4548 El Cajon Blvd<br>San Diego, CA 92115</address>
+      <svg class="street" viewBox="0 0 520 160" role="img" aria-label="Sketch of El Cajon Blvd with the shop marked">
+        <path d="M0 92h520" stroke="#1C5B45" stroke-width="28" opacity=".12" stroke-linecap="round"/>
+        <path d="M0 92h520" stroke="#1C5B45" stroke-width="1.5" stroke-dasharray="12 10"/>
+        <text x="18" y="134">EL CAJON BLVD</text>
+        <circle cx="330" cy="92" r="10" fill="#1C5B45"/><circle cx="330" cy="92" r="4" fill="#F4D64E"/>
+        <path d="M330 80V52" stroke="#15181B" stroke-width="1.5"/>
+        <text x="262" y="40" style="fill:#15181B;font-weight:500">NO. 4548 · HUY'S</text>
+      </svg>
+      <p style="margin-top:20px"><a class="btn btn-soft" href="https://www.google.com/maps/dir/?api=1&destination=4548+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div>
+      <p class="tag">Hours</p>
+      <h2>Open Saturdays</h2>
+      <table>
+        <tr><th scope="row">Tuesday to Friday</th><td>8:00am – 5:00pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>8:00am – 2:00pm</td></tr>
+        <tr class="shut"><th scope="row">Sunday, Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note">Hours taken from the shop's public listing. Call to confirm.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="tag">Contact</p>
+    <h2>Call Huy's</h2>
+    <a class="big" href="tel:+16196403410">(619) 640-3410</a>
+    <p>Say what you drive and what it's doing. You'll get a straight answer on whether to bring it in.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=4548+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Directions to 4548 El Cajon Blvd</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Huy's Auto Repair · 4548 El Cajon Blvd, San Diego, CA 92115</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-go" href="tel:+16196403410">Call the shop</a>
+  <a class="btn btn-soft" href="https://www.google.com/maps/dir/?api=1&destination=4548+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var lenis=new Lenis({autoRaf:false,anchors:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    // The three makes land one by one, then the sticker is pressed onto the glass from its corner.
+    gsap.timeline({defaults:{ease:'power3.out'}})
+      .from('h1 span',{yPercent:40,autoAlpha:0,duration:.5,stagger:.09})
+      .from('h1 small, .hero .tag, .lede, .cta',{y:12,autoAlpha:0,duration:.45,stagger:.05},'-=.25')
+      .from('.sticker',{rotation:-11,scale:1.06,autoAlpha:0,duration:.5},.35);
+  });
+})();
+</script>
+</body>
+</html>

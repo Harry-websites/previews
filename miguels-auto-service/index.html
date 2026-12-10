@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miguel's Auto Service · Engine rebuilds and auto repair on 30th St, San Diego</title>
+<meta name="description" content="Miguel's Auto Service at 2143 30th St, San Diego. Engine rebuilds, long-block replacements, diagnostics, brakes, clutches and transmission work. Call (619) 563-1500.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+  /* Direction: the engine room. Cast-aluminium greys, engine-enamel orange, a cutaway block that turns over. */
+  :root{
+    --alloy:#E6E9EB; --plate:#F5F6F7; --iron:#1D2124; --iron-2:#3A4146; --muted:#565E64;
+    --line:rgba(29,33,36,.16); --enamel:#C43C14; --enamel-2:#A73110; --ease:cubic-bezier(.23,1,.32,1);
+    --display:"Big Shoulders Display","Arial Narrow",sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:72px}
+  body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--iron);background:var(--alloy);-webkit-font-smoothing:antialiased;padding-bottom:70px}
+  @media(min-width:760px){body{padding-bottom:0}}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  :focus-visible{outline:3px solid var(--enamel);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--iron);color:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px}
+  .wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+  .concept{background:var(--iron);color:#C8CED2;font:400 13px/1.4 var(--mono);text-align:center;padding:6px 16px}
+
+  .nav{position:sticky;top:0;z-index:40;background:var(--alloy);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 25px/1 var(--display);letter-spacing:.01em;text-transform:uppercase}
+  .brand svg{width:32px;height:32px;flex:none}
+  .nav ul{display:none;list-style:none;gap:28px;font-size:15px;font-weight:500;color:var(--iron-2)}
+  .nav ul a{text-decoration:none;padding:10px 0;transition:color .18s var(--ease)}
+  @media(hover:hover){.nav ul a:hover{color:var(--enamel)}}
+  @media(min-width:900px){.nav ul{display:flex}}
+  .nav .tel{display:none;font:500 16px/1 var(--mono);text-decoration:none;padding:12px 0}
+  @media(min-width:760px){.nav .tel{display:block}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;font:600 17px/1 var(--body);text-decoration:none;border-radius:2px;transition:transform .14s var(--ease),background-color .18s var(--ease),border-color .18s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn-hot{background:var(--enamel);color:#fff}
+  .btn-plain{border:1.5px solid var(--iron);color:var(--iron)}
+  @media(hover:hover){.btn-hot:hover{background:var(--enamel-2)}.btn-plain:hover{background:var(--iron);color:#fff}}
+
+  .hero{padding:36px 0 0}
+  @media(min-width:960px){.hero{padding:56px 0 0}}
+  h1{font:800 clamp(50px,9vw,104px)/.9 var(--display);text-transform:uppercase;letter-spacing:-.005em;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--enamel)}
+  .hero-grid{display:grid;gap:28px;margin-top:28px;align-items:start}
+  @media(min-width:960px){.hero-grid{grid-template-columns:5fr 7fr;gap:56px;margin-top:40px}}
+  .hero-copy{padding-bottom:40px}
+  @media(min-width:960px){.hero-copy{padding-bottom:72px}}
+  .lede{font-size:19px;max-width:30em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .cta .btn{flex:1 1 220px}
+  @media(min-width:560px){.cta .btn{flex:0 0 auto}}
+  .where{margin-top:18px;font:400 14px/1.6 var(--mono);color:var(--muted)}
+  .engine{background:var(--plate);border:1px solid var(--line);border-bottom:0;border-radius:2px 2px 0 0;padding:16px 16px 0}
+  .engine svg{width:100%;height:auto}
+  .engine .st{fill:none;stroke:var(--iron);stroke-width:2.5;stroke-linejoin:round}
+  .engine .thin{stroke-width:1.2;opacity:.55}
+  .engine .piston rect{fill:var(--enamel);stroke:var(--iron);stroke-width:2.5}
+  .engine .piston path{stroke:var(--iron);stroke-width:1.6;fill:none}
+  .engine .rod{stroke:var(--iron);stroke-width:9;stroke-linecap:round}
+  .engine .pin{fill:var(--iron)}
+  .engine .wrist{fill:var(--plate);stroke:var(--iron);stroke-width:2}
+
+  section{padding:64px 0}
+  @media(min-width:960px){section{padding:104px 0}}
+  .dark{background:var(--iron);color:#EEF0F1}
+  .kicker{font:500 13px/1.3 var(--mono);color:var(--enamel)}
+  .dark .kicker{color:#F0855F}
+  h2{font:800 clamp(38px,6vw,72px)/.95 var(--display);text-transform:uppercase;margin-top:8px;text-wrap:balance}
+
+  .groups{display:grid;gap:0;margin-top:36px;border-top:1px solid rgba(255,255,255,.22)}
+  @media(min-width:720px){.groups{grid-template-columns:1fr 1fr}}
+  @media(min-width:1100px){.groups{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+  .group{padding:26px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+  @media(min-width:720px){.group{padding:28px 28px 28px 0}.group+.group{padding-left:28px;border-left:1px solid rgba(255,255,255,.22)}.group:nth-child(3){padding-left:0;border-left:0}}
+  @media(min-width:1100px){.group:nth-child(3){padding-left:28px;border-left:1px solid rgba(255,255,255,.22)}.group{border-bottom:0}}
+  .group h3{font:700 30px/1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+  .group ul{list-style:none;margin-top:14px}
+  .group li{padding:9px 0;border-top:1px solid rgba(255,255,255,.1);font-weight:500}
+  .group p{margin-top:14px;color:#B9C0C5;font-size:16px}
+
+  .about .wrap{display:grid;gap:28px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:5fr 6fr;gap:72px}}
+  .about p+p{margin-top:16px}
+  .about p{max-width:34em}
+
+  .reviews{background:var(--plate);border-block:1px solid var(--line)}
+  .slot{margin-top:28px;border:1.5px dashed var(--iron-2);padding:26px 22px;max-width:760px;border-radius:2px}
+  .slot b{display:block;font-size:19px;font-weight:600}
+  .slot p{margin-top:6px;color:var(--muted)}
+
+  .visit .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr;gap:72px}}
+  address{font-style:normal;font:700 clamp(34px,5vw,52px)/1 var(--display);text-transform:uppercase;margin-top:18px}
+  .visit p{margin-top:14px;max-width:32em}
+  .street{margin-top:22px;border:1px solid var(--line);background:var(--plate);border-radius:2px}
+  .street text{font-family:var(--mono);font-size:13px;fill:var(--iron-2)}
+  table{width:100%;border-collapse:collapse;margin-top:22px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}
+  td{text-align:right;font-family:var(--mono);font-size:15px}
+  tr.shut th,tr.shut td{color:var(--muted)}
+  .note{font:400 13.5px/1.55 var(--mono);color:var(--muted)}
+
+  .contact{background:var(--enamel);color:#fff}
+  .contact .kicker{color:#FFE3D8}
+  .contact a.big{display:inline-block;font:800 clamp(58px,13vw,168px)/.9 var(--display);text-decoration:none;margin-top:10px;transition:opacity .18s var(--ease)}
+  @media(hover:hover){.contact a.big:hover{opacity:.85}}
+  .contact p{margin-top:16px;max-width:30em;font-size:18px}
+  .contact .btn{margin-top:24px;border:1.5px solid #fff;color:#fff}
+  @media(hover:hover){.contact .btn:hover{background:#fff;color:var(--enamel-2)}}
+  .contact :focus-visible{outline-color:#fff}
+
+  footer{padding:26px 0 34px;font:400 13.5px/1.6 var(--mono);color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.5fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--alloy);border-top:1px solid var(--line)}
+  .callbar .btn{min-height:50px;padding:0 10px;font-size:16px}
+  @media(min-width:760px){.callbar{display:none}}
+  @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Miguel's Auto Service, top of page">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#1D2124" stroke-width="3"/><path d="M9 22V10l7 8 7-8v12" fill="none" stroke="#C43C14" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      Miguel's Auto Service
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">The shop</a></li>
+      <li><a href="#visit">Hours &amp; directions</a></li>
+    </ul>
+    <a class="tel" href="tel:+16195631500">(619) 563-1500</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>Engine rebuilds <em>and everyday repair</em> on 30th Street</h1>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="lede">An independent mechanical shop between South Park and North Park. Rebuilt engines and long-block replacements, plus the diagnostics, brakes, clutch and transmission work a car needs along the way.</p>
+        <div class="cta">
+          <a class="btn btn-hot" href="tel:+16195631500">Call (619) 563-1500</a>
+          <a class="btn btn-plain" href="https://www.google.com/maps/dir/?api=1&destination=2143+30th+St%2C+San+Diego%2C+CA+92104" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <p class="where">2143 30th St, San Diego · Weekdays 8am to 5pm</p>
+      </div>
+      <div class="engine">
+        <svg viewBox="0 0 520 400" role="img" aria-label="Line drawing of a four-cylinder engine block with its pistons">
+          <path class="st" d="M40 30h440v250H40z"/>
+          <path class="st thin" d="M40 56h440M40 280v96h440v-96"/>
+          <g class="st"><path d="M55 56v214M135 56v214M165 56v214M245 56v214M275 56v214M355 56v214M385 56v214M465 56v214"/></g>
+          <g class="st thin"><circle cx="95" cy="330" r="34"/><circle cx="205" cy="330" r="34"/><circle cx="315" cy="330" r="34"/><circle cx="425" cy="330" r="34"/><path d="M40 330h440"/></g>
+          <g class="cyl" data-cx="95" data-ph="0"><line class="rod" x1="95" y1="176" x2="95" y2="296"/><g class="piston" transform="translate(95 176)"><rect x="-38" y="-40" width="76" height="56"/><path d="M-38 -30h76M-38 -22h76"/><circle class="wrist" r="7"/></g><circle class="pin" cx="95" cy="296" r="7"/></g>
+          <g class="cyl" data-cx="205" data-ph="3.14159"><line class="rod" x1="205" y1="244" x2="205" y2="364"/><g class="piston" transform="translate(205 244)"><rect x="-38" y="-40" width="76" height="56"/><path d="M-38 -30h76M-38 -22h76"/><circle class="wrist" r="7"/></g><circle class="pin" cx="205" cy="364" r="7"/></g>
+          <g class="cyl" data-cx="315" data-ph="3.14159"><line class="rod" x1="315" y1="244" x2="315" y2="364"/><g class="piston" transform="translate(315 244)"><rect x="-38" y="-40" width="76" height="56"/><path d="M-38 -30h76M-38 -22h76"/><circle class="wrist" r="7"/></g><circle class="pin" cx="315" cy="364" r="7"/></g>
+          <g class="cyl" data-cx="425" data-ph="0"><line class="rod" x1="425" y1="176" x2="425" y2="296"/><g class="piston" transform="translate(425 176)"><rect x="-38" y="-40" width="76" height="56"/><path d="M-38 -30h76M-38 -22h76"/><circle class="wrist" r="7"/></g><circle class="pin" cx="425" cy="296" r="7"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="dark">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2>From an oil change to a new long block</h2>
+    <div class="groups">
+      <div class="group">
+        <h3>Engines</h3>
+        <ul><li>Engine rebuilds</li><li>Long-block replacements</li></ul>
+        <p>When an engine is worn out, the shop rebuilds it or fits a replacement long block, so the car you already own keeps going.</p>
+      </div>
+      <div class="group">
+        <h3>Drivetrain</h3>
+        <ul><li>Clutch service</li><li>Automatic transmission work</li><li>CV joints and axles</li></ul>
+      </div>
+      <div class="group">
+        <h3>Diagnostics</h3>
+        <ul><li>Computer diagnostics</li><li>Electrical troubleshooting</li></ul>
+      </div>
+      <div class="group">
+        <h3>Brakes and upkeep</h3>
+        <ul><li>Brakes</li><li>Oil changes</li><li>Tire rotations</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div>
+      <p class="kicker">The shop</p>
+      <h2>A repair shop with an engine room</h2>
+    </div>
+    <div>
+      <p>Miguel's is a mechanical repair shop with an engine rebuilding and exchange side. It handles the small jobs, like an oil change or a set of brakes, and the big one: an engine that has reached the end.</p>
+      <p>Engine and transmission work takes longer than a service visit. Ask for a timeline when you call, and tell us what the car is doing so we can plan the bay.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <p class="kicker">Reviews</p>
+    <h2>What customers say</h2>
+    <div class="slot">
+      <b>Placeholder for customer reviews</b>
+      <p>Real reviews picked by the shop go here. Nothing on this concept page is quoted from anyone.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Where we are</p>
+      <address>2143 30th St<br>San Diego, CA 92104</address>
+      <p>On 30th Street, where South Park meets North Park.</p>
+      <svg class="street" viewBox="0 0 520 170" role="img" aria-label="Sketch of 30th Street with the shop marked">
+        <path d="M250 0v170" stroke="#1D2124" stroke-width="30" opacity=".1"/>
+        <path d="M250 0v170" stroke="#1D2124" stroke-width="1.5" stroke-dasharray="12 10"/>
+        <text x="272" y="156">30TH ST</text>
+        <text x="16" y="28">NORTH PARK ↑</text>
+        <text x="16" y="156">SOUTH PARK ↓</text>
+        <circle cx="250" cy="84" r="9" fill="#C43C14"/><path d="M262 84h40" stroke="#1D2124" stroke-width="1.5"/>
+        <text x="308" y="89" style="fill:#1D2124;font-weight:500">NO. 2143 · MIGUEL'S</text>
+      </svg>
+      <p style="margin-top:20px"><a class="btn btn-plain" href="https://www.google.com/maps/dir/?api=1&destination=2143+30th+St%2C+San+Diego%2C+CA+92104" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div>
+      <p class="kicker">Hours</p>
+      <h2>Weekdays, 8 to 5</h2>
+      <table>
+        <tr><th scope="row">Monday to Friday</th><td>8:00am – 5:00pm</td></tr>
+        <tr class="shut"><th scope="row">Saturday, Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="note" style="margin-top:12px">Hours come from public listings, and they disagree about Monday. Call before you come in on a Monday.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <a class="big" href="tel:+16195631500">(619) 563-1500</a>
+    <p>Call with the year, make and model and what the car is doing. The shop answers weekdays from 8am.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=2143+30th+St%2C+San+Diego%2C+CA+92104" target="_blank" rel="noopener">Directions to 2143 30th St</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Miguel's Auto Service · 2143 30th St, San Diego, CA 92104</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-hot" href="tel:+16195631500">Call the shop</a>
+  <a class="btn btn-plain" href="https://www.google.com/maps/dir/?api=1&destination=2143+30th+St%2C+San+Diego%2C+CA+92104" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var lenis=new Lenis({autoRaf:false,anchors:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    // The engine turns over once on load, then follows the scroll while the hero is on screen.
+    var R=34,L=120,CY=330;
+    var cyls=gsap.utils.toArray('.cyl').map(function(g){
+      return {cx:+g.dataset.cx,ph:+g.dataset.ph,rod:g.querySelector('.rod'),piston:g.querySelector('.piston'),pin:g.querySelector('.pin')};
+    });
+    var state={load:0,scroll:0};
+    function draw(){
+      var th=state.load+state.scroll;
+      cyls.forEach(function(c){
+        var a=th+c.ph,px=c.cx+R*Math.sin(a),py=CY-R*Math.cos(a),dx=px-c.cx,wy=py-Math.sqrt(L*L-dx*dx);
+        c.pin.setAttribute('cx',px);c.pin.setAttribute('cy',py);
+        c.rod.setAttribute('y1',wy);c.rod.setAttribute('x2',px);c.rod.setAttribute('y2',py);
+        c.piston.setAttribute('transform','translate('+c.cx+' '+wy+')');
+      });
+    }
+    gsap.from('.hero h1, .hero-copy > *',{y:16,autoAlpha:0,duration:.5,stagger:.06,ease:'power3.out'});
+    gsap.to(state,{load:Math.PI*4,duration:1.8,ease:'power2.out',onUpdate:draw});
+    ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onUpdate:function(s){state.scroll=s.progress*Math.PI*6;draw()}});
+  });
+})();
+</script>
+</body>
+</html>

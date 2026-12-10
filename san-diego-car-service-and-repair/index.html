@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Diego Car Service &amp; Repair · Auto repair on El Cajon Blvd, San Diego</title>
+<meta name="description" content="San Diego Car Service &amp; Repair at 4596 El Cajon Blvd. Diagnostics, repair and maintenance for most domestic and import vehicles. Open Tuesday to Saturday. Call (619) 516-1666.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&family=Overpass+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+  /* Direction: the boulevard itself. A highway guide sign for a hero, set in the typeface drawn from road signs. */
+  :root{
+    --concrete:#F0EFEA; --white:#FFFFFF; --asphalt:#22262A; --muted:#555C62; --sign:#0A5F45; --sign-2:#084A36;
+    --yellow:#F6C400; --line:rgba(34,38,42,.16); --ease:cubic-bezier(.23,1,.32,1);
+    --road:"Overpass",system-ui,sans-serif; --mono:"Overpass Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-padding-top:74px}
+  body{font-family:var(--road);font-size:17px;line-height:1.6;color:var(--asphalt);background:var(--concrete);-webkit-font-smoothing:antialiased;padding-bottom:74px}
+  @media(min-width:760px){body{padding-bottom:0}}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  :focus-visible{outline:3px solid var(--asphalt);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--asphalt);color:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px}
+  .wrap{width:min(1140px,100% - 36px);margin-inline:auto}
+  .concept{background:var(--asphalt);color:#CDD2D6;font:400 13px/1.4 var(--mono);text-align:center;padding:6px 16px}
+
+  .nav{position:sticky;top:0;z-index:40;background:var(--concrete);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px;line-height:1.1;letter-spacing:-.005em}
+  .brand svg{width:36px;height:36px;flex:none}
+  .nav ul{display:none;list-style:none;gap:26px;font-size:15px;font-weight:600;color:var(--muted)}
+  .nav ul a{text-decoration:none;padding:10px 0;transition:color .18s var(--ease)}
+  @media(hover:hover){.nav ul a:hover{color:var(--sign)}}
+  @media(min-width:940px){.nav ul{display:flex}}
+  .nav .btn{display:none;min-height:44px;padding:0 16px;font-size:15px}
+  @media(min-width:760px){.nav .btn{display:inline-flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:3px 24px 0;font:800 17px/1 var(--road);text-decoration:none;border-radius:10px;transition:transform .14s var(--ease),background-color .18s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn-y{background:var(--yellow);color:var(--asphalt);border:2px solid var(--asphalt)}
+  .btn-o{background:transparent;color:var(--asphalt);border:2px solid var(--asphalt)}
+  @media(hover:hover){.btn-y:hover{background:#FFD426}.btn-o:hover{background:var(--asphalt);color:#fff}}
+
+  .tab{font:600 13px/1.3 var(--mono);color:var(--sign)}
+
+  .hero{padding:28px 0 56px}
+  @media(min-width:900px){.hero{padding:48px 0 0}}
+  .gantry{position:relative}
+  .exit{display:inline-block;margin-left:auto;background:var(--yellow);color:var(--asphalt);border:3px solid var(--asphalt);border-bottom:0;border-radius:10px 10px 0 0;padding:8px 16px 4px;font-weight:800;font-size:15px;letter-spacing:.03em}
+  .exit-row{display:flex}
+  .sign{background:var(--sign);color:#fff;border-radius:18px 0 18px 18px;padding:8px;box-shadow:0 0 0 3px var(--asphalt)}
+  .sign-in{border:3px solid #fff;border-radius:12px;padding:26px 22px 28px;display:grid;gap:22px}
+  @media(min-width:900px){.sign-in{padding:48px 52px 52px;grid-template-columns:1fr auto;align-items:end;gap:40px}}
+  h1{font-weight:800;font-size:clamp(34px,6.6vw,82px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+  .sign p{font-size:clamp(18px,2.1vw,23px);font-weight:600;margin-top:16px;max-width:27em;line-height:1.4}
+  .arrow{width:clamp(64px,10vw,128px);height:auto}
+  .posts{display:none;height:72px;justify-content:space-around;padding-inline:14%}
+  .posts i{width:18px;background:linear-gradient(90deg,#8A9197,#B9BFC4 45%,#8A9197)}
+  @media(min-width:900px){.posts{display:flex}}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+  @media(min-width:900px){.cta{position:absolute;left:0;right:0;bottom:8px;justify-content:center;margin:0}}
+  .cta .btn{flex:1 1 220px}
+  @media(min-width:560px){.cta .btn{flex:0 0 auto}}
+
+  section{padding:64px 0}
+  @media(min-width:940px){section{padding:100px 0}}
+  h2{font-weight:800;font-size:clamp(30px,4.6vw,52px);line-height:1.05;letter-spacing:-.015em;margin-top:8px;text-wrap:balance}
+
+  .panels{display:grid;gap:16px;margin-top:34px}
+  @media(min-width:860px){.panels{grid-template-columns:repeat(3,1fr)}}
+  .panel{background:var(--sign);color:#fff;border-radius:14px;padding:6px}
+  .panel>div{border:2px solid #fff;border-radius:9px;padding:22px 20px 24px;height:100%}
+  .panel h3{font-weight:800;font-size:26px;line-height:1.1}
+  .panel p{margin-top:10px;color:#E3F0EA}
+  .also{margin-top:26px;display:flex;gap:16px;align-items:flex-start;max-width:44em}
+  .also svg{width:52px;height:52px;flex:none}
+
+  .white{background:var(--white);border-block:1px solid var(--line)}
+  .about .wrap{display:grid;gap:28px}
+  @media(min-width:900px){.about .wrap{grid-template-columns:1fr 1.1fr;gap:80px}}
+  .about p+p{margin-top:16px}
+  .about p{max-width:33em}
+
+  .slot{margin-top:28px;border:2px dashed var(--muted);border-radius:12px;padding:26px 22px;max-width:740px}
+  .slot b{display:block;font-size:19px;font-weight:800}
+  .slot p{margin-top:6px;color:var(--muted)}
+
+  .visit .wrap{display:grid;gap:40px}
+  @media(min-width:900px){.visit .wrap{grid-template-columns:1fr 1fr;gap:72px}}
+  .plate{display:inline-block;margin-top:18px;background:var(--sign);color:#fff;border-radius:10px;padding:5px;box-shadow:0 0 0 2px var(--asphalt)}
+  .plate address{font-style:normal;border:2px solid #fff;border-radius:6px;padding:12px 18px 9px;font-weight:800;font-size:clamp(22px,3.4vw,30px);line-height:1.15}
+  .plate small{display:block;font-size:.6em;font-weight:600;margin-top:4px}
+  .visit p{margin-top:16px;max-width:32em}
+  table{width:100%;border-collapse:collapse;margin-top:20px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600}
+  td{text-align:right;font:400 15px/1.5 var(--mono)}
+  tr.shut th,tr.shut td{color:var(--muted)}
+  .note{font:400 13.5px/1.55 var(--mono);color:var(--muted)}
+
+  .contact{background:var(--asphalt);color:#fff;position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--yellow) 0 56px,transparent 56px 96px)}
+  .contact .tab{color:var(--yellow)}
+  .contact .big{display:inline-block;margin-top:12px;font-weight:900;font-size:clamp(42px,10vw,112px);line-height:1;letter-spacing:-.02em;text-decoration:none;transition:color .18s var(--ease)}
+  @media(hover:hover){.contact .big:hover{color:var(--yellow)}}
+  .contact p{margin-top:14px;max-width:30em;color:#CDD2D6}
+  .contact .btn{margin-top:24px}
+  .contact :focus-visible{outline-color:var(--yellow)}
+
+  footer{padding:26px 0 34px;font:400 13.5px/1.6 var(--mono);color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.5fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--concrete);border-top:1px solid var(--line)}
+  .callbar .btn{min-height:50px;padding:3px 10px 0;font-size:16px}
+  @media(min-width:760px){.callbar{display:none}}
+  @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="San Diego Car Service and Repair, top of page">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="5" width="26" height="26" rx="4" transform="rotate(45 18 18)" fill="#F6C400" stroke="#22262A" stroke-width="2.5"/><path d="M12 21v-3l2-4h8l2 4v3M11 21h14" fill="none" stroke="#22262A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>San Diego Car<br>Service &amp; Repair</span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">The shop</a></li>
+      <li><a href="#visit">Hours &amp; directions</a></li>
+    </ul>
+    <a class="btn btn-y" href="tel:+16195161666">(619) 516-1666</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="gantry">
+      <div class="exit-row"><span class="exit">OPEN TUE–SAT</span></div>
+      <div class="sign">
+        <div class="sign-in">
+          <div>
+            <h1>Car service and repair on El Cajon Blvd</h1>
+            <p>Diagnostics, repair and maintenance for most domestic and import vehicles, at number 4596.</p>
+          </div>
+          <svg class="arrow" viewBox="0 0 120 120" aria-hidden="true"><path d="M30 96L88 38M44 30h48v48" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-y" href="tel:+16195161666">Call (619) 516-1666</a>
+        <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&destination=4596+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="posts" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="tab">Services</p>
+    <h2>Three reasons people pull in</h2>
+    <div class="panels">
+      <div class="panel"><div><h3>Diagnostics</h3><p>A light on the dash or a new noise. We find out what's behind it and tell you before anything gets replaced.</p></div></div>
+      <div class="panel"><div><h3>Repair</h3><p>General mechanical repair on most domestic and import cars and trucks.</p></div></div>
+      <div class="panel"><div><h3>Maintenance</h3><p>The scheduled work that keeps a car reliable between repairs.</p></div></div>
+    </div>
+    <div class="also">
+      <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="8" width="36" height="36" rx="5" transform="rotate(45 26 26)" fill="#F6C400" stroke="#22262A" stroke-width="3"/><path d="M26 16v14" stroke="#22262A" stroke-width="4" stroke-linecap="round"/><circle cx="26" cy="36" r="2.6" fill="#22262A"/></svg>
+      <p>Bigger jobs come through too, such as head gaskets and heater cores. Call with the symptoms and we'll say whether it's one for us.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about white">
+  <div class="wrap">
+    <div>
+      <p class="tab">The shop</p>
+      <h2>An independent shop on the boulevard</h2>
+    </div>
+    <div>
+      <p>San Diego Car Service &amp; Repair is a neighborhood repair shop at 4596 El Cajon Blvd. It works on most makes, domestic and import, and it isn't part of a chain.</p>
+      <p>Bring the car in or call first. You'll hear what it needs and get an estimate before any work starts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="tab">Reviews</p>
+    <h2>What customers say</h2>
+    <div class="slot">
+      <b>Placeholder for customer reviews</b>
+      <p>Real reviews chosen by the shop go here. Nothing on this concept page is quoted from anyone.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit white">
+  <div class="wrap">
+    <div>
+      <p class="tab">Where we are</p>
+      <h2>By Talmadge and City Heights</h2>
+      <div class="plate"><address>4596 El Cajon Blvd<small>San Diego, CA 92115</small></address></div>
+      <p>Right on El Cajon Blvd. Look for number 4596.</p>
+      <p><a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&destination=4596+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div>
+      <p class="tab">Hours</p>
+      <h2>Tuesday to Saturday</h2>
+      <table>
+        <tr><th scope="row">Tuesday to Friday</th><td>Opens 8:00am</td></tr>
+        <tr><th scope="row">Saturday</th><td>Opens 8:00am</td></tr>
+        <tr class="shut"><th scope="row">Sunday, Monday</th><td>Closed</td></tr>
+      </table>
+      <p class="note" style="margin-top:12px">Closing times on the public listing haven't been confirmed. Call for today's hours.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="tab">Contact</p>
+    <h2>Call the shop</h2>
+    <a class="big" href="tel:+16195161666">(619) 516-1666</a>
+    <p>Say what you drive and what it's doing. We'll tell you when to bring it in.</p>
+    <a class="btn btn-y" href="https://www.google.com/maps/dir/?api=1&destination=4596+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Directions to 4596 El Cajon Blvd</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>San Diego Car Service &amp; Repair · 4596 El Cajon Blvd, San Diego, CA 92115</span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-y" href="tel:+16195161666">Call the shop</a>
+  <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&destination=4596+El+Cajon+Blvd%2C+San+Diego%2C+CA+92115" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var lenis=new Lenis({autoRaf:false,anchors:true});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    // The sign comes into view the way one does from the road: it grows toward you, then the arrow points the way.
+    gsap.timeline({defaults:{ease:'power3.out'}})
+      .from('.sign, .exit',{scale:.94,autoAlpha:0,duration:.55,transformOrigin:'50% 100%'})
+      .from('.arrow',{x:-18,y:18,autoAlpha:0,duration:.4},'-=.2')
+      .from('.cta .btn',{y:10,autoAlpha:0,duration:.35,stagger:.06},'-=.2');
+  });
+})();
+</script>
+</body>
+</html>
