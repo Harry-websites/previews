@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chula Vista Academy of Music &amp; Dance · Lessons on Third Ave since 1980</title>
+<meta name="description" content="Music and dance lessons at 278 A Third Ave, Chula Vista. Piano, guitar, voice, drums, violin and more, plus ballet, hip hop, jazz and tap. Call 619-691-0499.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFC531">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2715%27 fill=%27%23D93A25%27/%3E%3Cellipse cx=%2713%27 cy=%2721%27 rx=%275%27 ry=%274%27 fill=%27%23FFC531%27/%3E%3Cpath d=%27M17 21V7l6 3%27 stroke=%27%23FFC531%27 stroke-width=%273%27 fill=%27none%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Direction: "the recital poster". A screen-printed lobby poster for recital night: marigold stock,
+   indigo ink, tomato and teal as the two spot colours, chunky woodtype headlines, a piano-key rule
+   between acts. The programme itself is the interface: every instrument and dance style is a ticket
+   you tap to email about a first lesson. */
+:root{
+  --marigold:#FFC531; --ink:#1A1740; --tomato:#D93A25; --teal:#086B68; --paper:#FFF8E7; --white:#fff;
+  --display:"Bowlby One","Arial Black",system-ui,sans-serif; --body:"Karla",system-ui,sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;padding-bottom:76px}
+svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--white);padding:12px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--marigold)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(34px,5.6vw,60px)}
+h3{font-size:24px;line-height:1.15}
+.kicker{font-weight:700;font-size:16px;margin-bottom:12px}
+section{padding:64px 0}
+
+.concept{background:var(--ink);color:#DAD8F0;font-size:13px;text-align:center;padding:8px 16px}
+
+.nav{position:sticky;top:0;z-index:40;background:var(--marigold);border-bottom:3px solid var(--ink)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.15}
+.brand svg{width:36px;height:36px;flex:none}
+.brand span{white-space:nowrap}
+.nav .num{display:none}
+.nav ul{display:none;gap:26px;list-style:none;font-weight:700;font-size:16px}
+.nav ul a{text-decoration:none;display:inline-block;padding:10px 0;border-bottom:3px solid transparent}
+.nav ul a:hover{border-bottom-color:var(--tomato)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;font-family:var(--body);font-weight:700;font-size:19px;text-decoration:none;border-radius:12px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .14s var(--ease),box-shadow .14s var(--ease)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-hot{background:var(--tomato);color:var(--white)}
+.btn-plain{background:var(--white);color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 16px;font-size:16px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}}
+
+/* hero */
+.hero{background:var(--marigold);padding:40px 0 56px;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero h1{font-size:clamp(46px,12.5vw,60px);letter-spacing:-.01em}
+.hero h1 span{display:block}
+.hero h1 .bow{color:#B32714}
+.lede{font-size:20px;max-width:40ch;margin-top:20px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.since{margin-top:22px;font-weight:700;font-size:16px}
+.poster{background:var(--paper);border:3px solid var(--ink);border-radius:16px;box-shadow:10px 10px 0 var(--ink);transform:rotate(-2.5deg);max-width:440px;margin-inline:auto;width:100%}
+.bar{transform-origin:50% 100%;transform-box:fill-box;animation:bounce 1.1s ease-in-out infinite alternate}
+.bar:nth-of-type(2){animation-delay:-.3s}.bar:nth-of-type(3){animation-delay:-.6s}.bar:nth-of-type(4){animation-delay:-.15s}.bar:nth-of-type(5){animation-delay:-.75s}
+@keyframes bounce{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+
+.keys{height:34px;border-block:3px solid var(--ink);background:var(--white)}
+
+/* programme */
+.bill-head{display:grid;gap:14px;margin-bottom:28px}
+.bill-head p{max-width:52ch}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tiles a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:68px;padding:14px 16px;background:var(--white);border:3px solid var(--ink);border-radius:12px;text-decoration:none;font-family:var(--display);font-size:19px;line-height:1.1;transition:transform .14s var(--ease),background-color .14s ease}
+.tiles a svg{width:18px;height:18px;flex:none}
+.tiles a:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.tiles a:hover{background:var(--marigold);transform:rotate(-1.5deg)}}
+.extras{display:grid;gap:14px;margin-top:28px}
+.extra{background:var(--ink);color:var(--paper);border-radius:14px;padding:22px}
+.extra h3{color:var(--marigold);margin-bottom:8px}
+
+.dance{background:var(--ink);color:var(--paper)}
+.dance h2{color:var(--marigold)}
+.dance .tiles a{background:var(--marigold);color:var(--ink);border-color:var(--marigold)}
+@media (hover:hover) and (pointer:fine){.dance .tiles a:hover{background:var(--white);border-color:var(--white)}}
+
+.about{background:var(--teal);color:var(--white)}
+.about .wrap{display:grid;gap:28px}
+.year{font-family:var(--display);font-size:clamp(88px,26vw,200px);line-height:.85;color:var(--marigold)}
+.about blockquote{font-size:24px;line-height:1.3;font-weight:700;margin:18px 0 8px;max-width:26ch}
+.about cite{font-style:normal;font-size:16px}
+.about p{max-width:52ch}
+.about p+p{margin-top:14px}
+
+.rating{display:inline-block;margin-top:14px;font-weight:700}
+.quotes{display:grid;gap:14px;margin-top:28px}
+.ph{border:3px dashed var(--ink);border-radius:14px;padding:22px;background:var(--white)}
+.ph b{display:inline-block;background:var(--marigold);border-radius:6px;padding:2px 8px;font-size:14px;margin-bottom:10px}
+
+.area{background:var(--marigold)}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.towns li{border:3px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:700;background:var(--paper)}
+.towns li.home{background:var(--ink);color:var(--marigold)}
+
+.visit{background:var(--ink);color:var(--paper)}
+.visit h2{color:var(--marigold)}
+.visit .wrap{display:grid;gap:36px}
+.visit address{font-style:normal;font-size:20px;margin:18px 0 6px}
+.visit .btn{border-color:var(--marigold);box-shadow:4px 4px 0 var(--marigold)}
+.visit .btn:active{box-shadow:0 0 0 var(--marigold)}
+.hours{width:100%;border-collapse:collapse;font-size:18px}
+.hours caption{text-align:left;font-family:var(--display);font-size:24px;color:var(--marigold);margin-bottom:10px}
+.hours th,.hours td{text-align:left;padding:12px 12px;border-bottom:1px solid rgba(255,248,231,.25);font-weight:400}
+.hours td{text-align:right}
+.hours tr.today th,.hours tr.today td{background:var(--marigold);color:var(--ink);font-weight:700}
+
+footer{background:var(--ink);color:#DAD8F0;font-size:15px;padding:0 0 28px}
+footer .wrap{border-top:1px solid rgba(255,248,231,.25);padding-top:22px;display:grid;gap:6px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px;background:var(--paper);border-top:3px solid var(--ink)}
+.callbar .btn{min-height:50px;padding:0 10px;font-size:17px;box-shadow:none}
+
+@media (max-width:819px){.tiles li:last-child:nth-child(odd){grid-column:1/-1}}
+@media (min-width:820px){
+  body{padding-bottom:0}
+  section{padding:96px 0}
+  .callbar{display:none}
+  .nav ul{display:flex}
+  .brand{font-size:17px}
+  .nav .num{display:inline}
+  .hero{padding:72px 0 88px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:56px}
+  .hero h1{font-size:clamp(60px,7.4vw,104px)}
+  .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .dance .tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .tiles a{font-size:22px;min-height:84px;padding:18px 20px}
+  .extras,.quotes{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .about .wrap{grid-template-columns:auto 1fr;gap:64px;align-items:center}
+  .visit .wrap{grid-template-columns:1fr 1fr;gap:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bar{animation:none}
+  .btn,.tiles a{transition:none}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#music">Skip to lessons</a>
+<div class="concept" role="note">Concept preview by Harry, not the official site.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Chula Vista Academy of Music and Dance, back to top">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16.5" fill="#D93A25" stroke="#1A1740" stroke-width="3"/><ellipse cx="15" cy="24" rx="5" ry="4" fill="#FFF8E7"/><path d="M19 24V9l7 3.5" stroke="#FFF8E7" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <span>Chula Vista Academy<br>of Music &amp; Dance</span>
+    </a>
+    <ul>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#dance">Dance</a></li>
+      <li><a href="#about">Since 1980</a></li>
+      <li><a href="#visit">Hours &amp; directions</a></li>
+    </ul>
+    <a class="btn btn-hot" href="tel:+16196910499" aria-label="Call 619-691-0499">Call<span class="num">&nbsp;619-691-0499</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span>Play.</span><span>Dance.</span><span class="bow">Take a bow.</span></h1>
+      <p class="lede">Music and dance lessons at 278 A Third Ave. Pick from nine instruments and five dance styles, then call or email us about a first lesson.</p>
+      <div class="actions">
+        <a class="btn btn-hot" href="tel:+16196910499">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          Call 619-691-0499
+        </a>
+        <a class="btn btn-plain" href="mailto:info@chulavistaacademyofmusic.com?subject=First%20lesson">Email about a first lesson</a>
+      </div>
+      <p class="since">Teaching Chula Vista since 1980.</p>
+    </div>
+    <svg class="poster" viewBox="0 0 440 480" role="img" aria-label="Poster illustration: a musical note, piano keys and bouncing sound bars">
+      <circle cx="300" cy="150" r="118" fill="#D93A25"/>
+      <path d="M40 300a110 110 0 0 1 220 0z" fill="#086B68"/>
+      <g fill="#1A1740"><ellipse cx="245" cy="215" rx="44" ry="33" transform="rotate(-18 245 215)"/><rect x="276" y="52" width="14" height="160"/><path d="M276 52c48 10 78 34 80 86-18-28-44-40-80-42z"/></g>
+      <g fill="#FFC531"><rect class="bar" x="70" y="232" width="22" height="68" rx="4"/><rect class="bar" x="102" y="212" width="22" height="88" rx="4"/><rect class="bar" x="134" y="244" width="22" height="56" rx="4"/><rect class="bar" x="166" y="222" width="22" height="78" rx="4"/><rect class="bar" x="198" y="250" width="22" height="50" rx="4"/></g>
+      <path d="M62 78l9 20 22 3-16 15 4 22-19-11-19 11 4-22-16-15 22-3z" fill="#FFC531" stroke="#1A1740" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M372 316l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#086B68"/>
+      <g stroke="#1A1740" stroke-width="3"><rect x="40" y="350" width="360" height="90" fill="#fff"/><path d="M85 350v90M130 350v90M175 350v90M220 350v90M265 350v90M310 350v90M355 350v90"/></g>
+      <g fill="#1A1740"><rect x="72" y="350" width="26" height="54"/><rect x="117" y="350" width="26" height="54"/><rect x="207" y="350" width="26" height="54"/><rect x="252" y="350" width="26" height="54"/><rect x="297" y="350" width="26" height="54"/></g>
+    </svg>
+  </div>
+</section>
+
+<svg class="keys" width="100%" height="34" aria-hidden="true"><defs><pattern id="k" width="196" height="34" patternUnits="userSpaceOnUse"><path d="M28 0v34M56 0v34M84 0v34M112 0v34M140 0v34M168 0v34M196 0v34" stroke="#1A1740" stroke-width="2"/><path d="M19 0h18v18H19zM47 0h18v18H47zM103 0h18v18h-18zM131 0h18v18h-18zM159 0h18v18h-18z" fill="#1A1740"/></pattern></defs><rect width="100%" height="34" fill="url(#k)"/></svg>
+
+<section id="music">
+  <div class="wrap">
+    <div class="bill-head">
+      <p class="kicker">Music lessons</p>
+      <h2>Nine instruments. Pick yours.</h2>
+      <p>Lessons are private or in a group. Tap an instrument and your email opens with the subject already filled in, so you only have to tell us who the lesson is for.</p>
+    </div>
+    <ul class="tiles">
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20piano%20lesson">Piano<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20guitar%20lesson">Guitar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20voice%20lesson">Voice<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20drum%20lesson">Drums<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20violin%20lesson">Violin<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20saxophone%20lesson">Sax<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20flute%20lesson">Flute<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20clarinet%20lesson">Clarinet<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20trumpet%20lesson">Trumpet<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+    <div class="extras">
+      <div class="extra"><h3>Private or group</h3><p>Learn one-to-one with a teacher, or in a group with other students.</p></div>
+      <div class="extra"><h3>Rock Band program</h3><p>Students who want to play with other people can join a band.</p></div>
+      <div class="extra"><h3>Recitals</h3><p>Students get a stage and an audience to play for.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="dance" class="dance on-dark">
+  <div class="wrap">
+    <div class="bill-head">
+      <p class="kicker">Dance classes</p>
+      <h2>Five styles, starting at preschool.</h2>
+      <p>Tap a style to email us about a first class.</p>
+    </div>
+    <ul class="tiles">
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20ballet%20class">Ballet<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20hip%20hop%20class">Hip hop<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20jazz%20class">Jazz<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20tap%20class">Tap<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="mailto:info@chulavistaacademyofmusic.com?subject=First%20preschool%20dance%20class">Preschool<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="about on-dark">
+  <div class="wrap">
+    <p class="year" aria-hidden="true">1980</p>
+    <div>
+      <p class="kicker">About the school</p>
+      <h2>On Third Ave since 1980.</h2>
+      <blockquote>&ldquo;Since 1980 more than 6,000 students have taken music lessons.&rdquo;</blockquote>
+      <p><cite>From the school's own website</cite></p>
+      <p style="margin-top:18px">The school calls itself the largest music school in Chula Vista. Music and dance share one address, so a family can book a piano lesson and a ballet class in the same building.</p>
+      <p>Parents who review the school on Google mention patient teachers, good prices, easy parking and a family feel.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="kicker">Reviews</p>
+    <h2>What families say.</h2>
+    <p class="rating">4.6 out of 5 on Google, from 54 reviews (checked December 2026).</p>
+    <div class="quotes">
+      <div class="ph"><b>Placeholder</b><p>A real Google review goes here, quoted with the reviewer's permission. Nothing on this concept page is an invented review.</p></div>
+      <div class="ph"><b>Placeholder</b><p>A second real review goes here, ideally one from a music parent and one from a dance parent.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="area" class="area">
+  <div class="wrap">
+    <p class="kicker">Where students come from</p>
+    <h2>Chula Vista and the towns around it.</h2>
+    <ul class="towns">
+      <li class="home">Chula Vista</li><li>Eastlake</li><li>Bonita</li><li>National City</li><li>Imperial Beach</li><li>Coronado</li><li>Spring Valley</li><li>La Mesa</li>
+    </ul>
+  </div>
+</section>
+
+<section id="visit" class="visit on-dark">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Visit, call or email</p>
+      <h2>Ask about a first lesson.</h2>
+      <address>278 A Third Ave<br>Chula Vista, CA 91910</address>
+      <p><a href="mailto:info@chulavistaacademyofmusic.com">info@chulavistaacademyofmusic.com</a></p>
+      <div class="actions">
+        <a class="btn btn-hot" href="tel:+16196910499">Call 619-691-0499</a>
+        <a class="btn btn-plain" href="mailto:info@chulavistaacademyofmusic.com?subject=First%20lesson">Email the school</a>
+        <a class="btn btn-plain" href="https://www.google.com/maps/dir/?api=1&amp;destination=278+A+Third+Ave%2C+Chula+Vista%2C+CA+91910" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <table class="hours">
+      <caption>Hours</caption>
+      <tbody>
+        <tr data-d="1"><th scope="row">Monday</th><td>3pm to 9pm</td></tr>
+        <tr data-d="2"><th scope="row">Tuesday</th><td>3pm to 9pm</td></tr>
+        <tr data-d="3"><th scope="row">Wednesday</th><td>3pm to 9pm</td></tr>
+        <tr data-d="4"><th scope="row">Thursday</th><td>3pm to 9pm</td></tr>
+        <tr data-d="5"><th scope="row">Friday</th><td>1pm to 6pm</td></tr>
+        <tr data-d="6"><th scope="row">Saturday</th><td>8am to 4pm</td></tr>
+        <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Chula Vista Academy of Music &amp; Dance · 278 A Third Ave, Chula Vista, CA 91910 · <a href="tel:+16196910499">619-691-0499</a></span>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-hot" href="tel:+16196910499">Call the school</a>
+  <a class="btn btn-plain" href="mailto:info@chulavistaacademyofmusic.com?subject=First%20lesson">Email us</a>
+</div>
+
+<script>
+// highlight today's row in the hours table (visitor's local day)
+var r=document.querySelector('.hours tr[data-d="'+new Date().getDay()+'"]');if(r)r.classList.add('today');
+</script>
+</body>
+</html>
