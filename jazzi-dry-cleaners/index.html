@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jazzi Dry Cleaners | Organic dry cleaning and alterations on Miramar Rd</title>
+<meta name="description" content="Organic dry cleaning, same day service, alterations and military uniforms at 9502 Miramar Rd, San Diego. Open weekdays 7am to 7pm. Call (858) 695-2829.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --green:#1B5A39; --green-deep:#14442B; --mint:#EEF4EE; --ink:#13241B; --brass:#E3B83C; --white:#fff; --muted:#42574B;
+  --line:rgba(19,36,27,.16);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mint);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif;padding-bottom:72px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--brass);color:var(--ink);padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.concept{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.disp{font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;line-height:.92}
+
+/* green hero: one sharp crease, like a pressed trouser leg */
+.hero{background:linear-gradient(104deg,var(--green) 0 62%,var(--green-deep) 62% 100%);color:var(--white)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a{text-decoration:none;padding:12px 0;background:linear-gradient(var(--brass),var(--brass)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .22s var(--ease-out)}
+.top .tel{font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:2px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid currentColor;transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.btn-ghost{background:transparent}
+
+.hero-in{padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(44px,7vw,88px)}
+h1{font-size:clamp(50px,12vw,128px);max-width:11ch;text-wrap:balance}
+h1 b{color:var(--brass);font-weight:800}
+.lede{font-size:clamp(18px,2.2vw,21px);max-width:40ch;margin-top:22px;color:#E3EDE5}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.strip{display:grid;gap:14px 40px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.28);font-variant-numeric:tabular-nums}
+.strip div{display:flex;flex-direction:column}
+.strip small{font-size:14px;color:#CFE0D4}
+.strip b{font-size:18px}
+.strip .status{color:var(--brass)}
+
+section{padding:clamp(56px,9vw,112px) 0}
+.white{background:var(--white)}
+h2{font-size:clamp(38px,7vw,76px);max-width:14ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+
+.grid{display:grid;margin-top:36px;border-top:3px solid var(--ink);border-left:1px solid var(--line)}
+.grid li{padding:22px 20px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background-color .2s ease}
+.grid h3{font:800 26px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.grid p{color:var(--muted);margin-top:8px;font-size:16px}
+.coupon{margin-top:28px;padding:18px 20px;border:2px dashed var(--green);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.coupon a{font-weight:700;padding:12px 0}
+
+.method{position:relative;overflow:clip}
+.crease{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.facts{display:grid;gap:0;margin-top:36px;position:relative}
+.facts li{display:grid;gap:6px;padding:22px 0;border-top:1px solid var(--line)}
+.facts h3{font:800 30px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;color:var(--green)}
+.facts p{color:var(--muted);max-width:46ch}
+
+.reviews{border:2px dashed var(--ink);padding:28px;margin-top:32px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:32px}
+.hours{margin-top:24px;max-width:420px;font-variant-numeric:tabular-nums}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.hours .today{font-weight:700;color:var(--green)}
+.card{background:var(--green);color:#fff;padding:30px}
+.card dt{font-size:14px;color:#CFE0D4;margin-top:18px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500;overflow-wrap:anywhere}
+.card a{color:var(--brass)}
+.card .btn{margin-top:24px;width:100%;background:var(--brass);border-color:var(--brass);color:var(--ink)}
+
+footer{background:var(--ink);color:#fff;padding:34px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer span{color:#C5D2CA}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:2px solid var(--ink)}
+.bar .btn{flex:1;min-height:50px;padding:0 12px;font-size:16px;color:var(--ink)}
+.bar .btn-call{border-color:var(--brass)}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:var(--white);border-color:var(--white)}
+  .btn-ghost:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
+  .grid li:hover{background:var(--mint)}
+  .bar .btn-ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+}
+@media (min-width:620px){.grid{grid-template-columns:1fr 1fr}.strip{grid-template-columns:repeat(3,auto);justify-content:start}}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .facts{grid-template-columns:1fr 1fr;column-gap:64px}
+  .find{grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<div class="hero" id="top">
+  <header class="wrap top">
+    <a class="brand" href="#top" aria-label="Jazzi Dry Cleaners, top of page">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2C8 6 4 12 4 18a11 11 0 0 0 22 0C26 12 22 6 15 2z" fill="#E3B83C"/><path d="M15 27V12m0 6 5-4m-5 8-5-4" stroke="#14442B" stroke-width="2.200" fill="none" stroke-linecap="round"/></svg>
+      Jazzi Dry Cleaners
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#services">Services</a><a href="#method">How we clean</a><a href="#reviews">Reviews</a><a href="#find">Find us</a>
+    </nav>
+    <a class="tel" href="tel:+18586952829">(858) 695-2829</a>
+  </header>
+  <div class="wrap hero-in">
+    <h1 class="disp" data-in>Organic dry cleaning, <b>pressed on site.</b></h1>
+    <p class="lede" data-in>Same day service, alterations and military uniforms at 9502 Miramar Road, near MCAS Miramar.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+18586952829">Call (858) 695-2829</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=9502+Miramar+Rd%2C+San+Diego%2C+CA+92126">Get directions</a>
+    </div>
+    <div class="strip" data-in>
+      <div><small>Monday to Friday</small><b>7am to 7pm</b></div>
+      <div><small>Saturday</small><b>9am to 4pm</b></div>
+      <div><small>Right now</small><b class="status" data-status>Closed Sunday</b></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<section id="services" class="white">
+  <div class="wrap">
+    <h2 class="disp">Eight things we take care of</h2>
+    <p class="sub">Bring it to the counter and we'll tell you what it needs and when it will be ready.</p>
+    <ul class="grid">
+      <li><h3>Same day service</h3><p>For the shirt or uniform you need tonight. Call to check today's cutoff.</p></li>
+      <li><h3>Organic dry cleaning</h3><p>A non-toxic, odorless solvent that is gentle on fabric and on you.</p></li>
+      <li><h3>Alterations</h3><p>Hems, waists, sleeves and repairs so your clothes fit properly.</p></li>
+      <li><h3>Military uniforms</h3><p>Cleaned and pressed by our military uniform specialists.</p></li>
+      <li><h3>Wedding dresses</h3><p>Careful cleaning for the dress after the day itself.</p></li>
+      <li><h3>Comforters and household</h3><p>Bedding and household items too big for the washer at home.</p></li>
+      <li><h3>Leather and suede</h3><p>Jackets and skins that need a specialist's care.</p></li>
+      <li><h3>Designer purses</h3><p>Cleaning for handbags you would never put through a wash.</p></li>
+    </ul>
+    <div class="coupon">
+      <span>Coupons change through the year. Ask which ones are running when you call.</span>
+      <a href="tel:+18586952829">Call (858) 695-2829</a>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="method">
+  <svg class="crease" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="100" y1="0" x2="62" y2="100" stroke="#1B5A39" stroke-opacity=".28" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap">
+    <h2 class="disp">How your clothes are cleaned</h2>
+    <ul class="facts">
+      <li><h3>Non-toxic solvent</h3><p>We clean with an organic solvent that is non-toxic and odorless, so nothing comes home smelling of chemicals.</p></li>
+      <li><h3>Done in our own facility</h3><p>Your clothes are cleaned and pressed by us. We don't send work out to another plant.</p></li>
+      <li><h3>Family owned and operated</h3><p>The people at the counter are the people responsible for your order.</p></li>
+      <li><h3>Over 25 years of experience</h3><p>Long enough to have seen most stains and fabrics.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews" class="white">
+  <div class="wrap">
+    <h2 class="disp">What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for customer reviews</b>
+      <p>Your real Yelp and Google reviews go here, each with the customer's name and a link to the original. Nothing is shown until you choose them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div>
+      <h2 class="disp">On Miramar Road</h2>
+      <p class="sub">We're at 9502 Miramar Rd, an easy stop for Miramar, Mira Mesa and anyone coming on or off base.</p>
+      <ul class="hours" aria-label="Opening hours">
+        <li data-day="1"><span>Monday</span><span>7am to 7pm</span></li>
+        <li data-day="2"><span>Tuesday</span><span>7am to 7pm</span></li>
+        <li data-day="3"><span>Wednesday</span><span>7am to 7pm</span></li>
+        <li data-day="4"><span>Thursday</span><span>7am to 7pm</span></li>
+        <li data-day="5"><span>Friday</span><span>7am to 7pm</span></li>
+        <li data-day="6"><span>Saturday</span><span>9am to 4pm</span></li>
+        <li data-day="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Phone</dt><dd><a href="tel:+18586952829">(858) 695-2829</a></dd>
+      <dt>Email</dt><dd><a href="mailto:SDDryCleaners@yahoo.com">SDDryCleaners@yahoo.com</a></dd>
+      <dt>Address</dt><dd>9502 Miramar Rd<br>San Diego, CA 92126</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=9502+Miramar+Rd%2C+San+Diego%2C+CA+92126">Open in Google Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Jazzi Dry Cleaners · 9502 Miramar Rd, San Diego</div>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+18586952829">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=9502+Miramar+Rd%2C+San+Diego%2C+CA+92126">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // hours in minutes from midnight, shop time (America/Los_Angeles)
+  var wk=[420,1140], H={1:wk,2:wk,3:wk,4:wk,5:wk,6:[540,960]};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return p.filter(function(x){return x.type===t})[0].value};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')), m=(+g('hour')%24)*60+ +g('minute');
+    var row=document.querySelector('[data-day="'+d+'"]'); if(row) row.classList.add('today');
+    document.querySelector('[data-status]').textContent=(H[d]&&m>=H[d][0]&&m<H[d][1])?'Open now':'Closed now';
+  }catch(e){}
+
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    if(window.Lenis){
+      var lenis=new Lenis({autoRaf:false,anchors:true});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(t){lenis.raf(t*1000)});
+      gsap.ticker.lagSmoothing(0);
+    }
+    gsap.from('[data-in]',{y:24,autoAlpha:0,duration:.7,ease:'power3.out',stagger:.07});
+    // the crease is pressed in as the section scrolls past
+    gsap.fromTo('.crease',{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'none',scrollTrigger:{trigger:'.method',start:'top 80%',end:'bottom 60%',scrub:true}});
+  });
+})();
+</script>
+</body>
+</html>

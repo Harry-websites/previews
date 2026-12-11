@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Clairemont Village Cleaners | Dry cleaning, alterations and wash and fold in Clairemont</title>
+<meta name="description" content="Dry cleaning, on-site alterations, wash and fold by the pound, comforters, wedding gowns, leather, shoes and handbags at 3089 Clairemont Dr. Call (619) 276-4813.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --teal:#0E7C7B; --teal-deep:#0A5F5E; --aqua:#D7F0EE; --white:#FDFEFD; --ink:#1E272C; --orange:#F2702A; --butter:#FFE08A; --muted:#4A585F;
+  --line:rgba(30,39,44,.16);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 "Onest",system-ui,sans-serif;padding-bottom:72px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.concept{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.disp{font-family:"Unbounded",sans-serif;font-weight:700;letter-spacing:-.02em}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 15px/1.15 "Unbounded",sans-serif;max-width:190px}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a{text-decoration:none;padding:12px 0;background:linear-gradient(var(--orange),var(--orange)) 0 calc(100% - 8px)/0 3px no-repeat;transition:background-size .22s var(--ease-out)}
+.top .tel{font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .16s var(--ease-out),box-shadow .16s var(--ease-out),background-color .2s ease}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+.btn-call{background:var(--orange);color:var(--ink)}
+.btn-ghost{background:var(--white);color:var(--ink)}
+
+/* hero: a rail of clean clothes on a teal sign panel */
+.hero{background:var(--teal);color:#fff;border-radius:0 0 44px 44px;overflow:clip}
+.hero-in{padding-top:clamp(28px,5vw,60px);padding-bottom:clamp(36px,5vw,56px)}
+h1{font-size:clamp(34px,7.200vw,76px);line-height:1.04;max-width:14ch;text-wrap:balance}
+h1 span{color:var(--butter)}
+.lede{font-size:clamp(18px,2.2vw,21px);max-width:42ch;margin-top:20px;color:#E4F5F3}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.now{margin-top:24px;font-size:16px;color:#E4F5F3}
+.now b{color:var(--butter)}
+.rail{display:block;width:max(100%,900px);height:auto;margin-top:8px}
+
+section{padding:clamp(56px,9vw,112px) 0}
+.aqua{background:var(--aqua)}
+h2{font-size:clamp(26px,4.400vw,46px);line-height:1.1;max-width:18ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+
+.index{margin-top:36px;border-top:3px solid var(--ink)}
+.index li{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.index svg{grid-row:span 2;margin-top:2px}
+.index h3{font:700 20px/1.25 "Onest",sans-serif}
+.index p{color:var(--muted);grid-column:2}
+.green{margin-top:28px;display:inline-flex;gap:10px;align-items:center;background:var(--butter);border:2px solid var(--ink);border-radius:14px;padding:12px 18px;font-weight:500}
+
+.about{display:grid;gap:32px}
+.facts{display:grid;gap:14px}
+.facts li{background:var(--white);border:2px solid var(--ink);border-radius:18px;padding:18px 20px;display:flex;justify-content:space-between;gap:16px}
+.facts span{color:var(--muted);text-align:right}
+
+.reviews{border:2px dashed var(--ink);border-radius:18px;padding:28px;margin-top:32px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:32px}
+.hours{margin-top:24px;max-width:420px;font-variant-numeric:tabular-nums}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.hours .today{font-weight:700;color:var(--teal-deep)}
+.card{background:var(--teal);color:#fff;border-radius:26px;padding:30px}
+.card dt{font-size:14px;color:#CDEBE8;margin-top:18px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500}
+.card a:not(.btn){color:var(--butter)}
+.card .btn{margin-top:24px;width:100%;background:var(--butter);color:var(--ink)}
+
+footer{background:var(--ink);color:#fff;padding:34px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer span{color:#C4CED2}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:10px 14px calc(14px + env(safe-area-inset-bottom));background:var(--white);border-top:2px solid var(--ink)}
+.bar .btn{flex:1;min-height:48px;padding:0 12px;font-size:16px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 3px}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+  .btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .brand{max-width:none;font-size:17px}
+  .index{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  .about{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .find{grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="Clairemont Village Cleaners, top of page">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 1l4 6 7-2 0 7 7 3-5 5 3 7-7 1-2 7-7-4-7 4-2-7-7-1 3-7-5-5 7-3 0-7 7 2z" fill="#F2702A"/><path d="M19 15v-1.500a2 2 0 1 0-2-2M19 15l-8 6.500h16z" fill="none" stroke="#1E272C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Clairemont Village Cleaners
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#find">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+16192764813">(619) 276-4813</a>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <h1 class="disp" data-in>One counter for <span>the whole closet.</span></h1>
+    <p class="lede" data-in>Dry cleaning, alterations, wash and fold, even shoes and handbags, in the Clairemont Village center on Clairemont Drive.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+16192764813">Call (619) 276-4813</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=3089+Clairemont+Dr+Ste+A2%2C+San+Diego%2C+CA+92117">Get directions</a>
+    </div>
+    <p class="now" data-in><b data-status>Open Monday to Saturday</b> · Weekdays 8am to 7pm, Saturday 10am to 5pm</p>
+  </div>
+  <svg class="rail" viewBox="0 0 1200 170" aria-hidden="true">
+    <line x1="0" y1="14" x2="1200" y2="14" stroke="#FFE08A" stroke-width="5"/>
+    <g class="hung" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(90 0)"><path d="M0 14v12"/><path d="M-46 62 0 26l46 36" /><path d="M-46 62h92v86h-92z" fill="#FDFEFD" stroke="#1E272C"/><path d="M-12 62 0 78l12-16" stroke="#1E272C"/></g>
+      <g transform="translate(250 0)"><path d="M0 14v12"/><path d="M-40 60 0 26l40 34"/><path d="M-40 60h80l14 98h-108z" fill="#F2702A" stroke="#1E272C"/></g>
+      <g transform="translate(410 0)"><path d="M0 14v12"/><path d="M-48 62 0 26l48 36"/><path d="M-48 62h96v64l-20 0v-40h-56v40h-20z" fill="#FFE08A" stroke="#1E272C"/></g>
+      <g transform="translate(570 0)"><path d="M0 14v12"/><path d="M-44 60 0 26l44 34"/><path d="M-44 60h88v90h-34l-10-60-10 60h-34z" fill="#1E272C" stroke="#1E272C"/></g>
+      <g transform="translate(730 0)"><path d="M0 14v12"/><path d="M-46 62 0 26l46 36"/><path d="M-46 62h92v86h-92z" fill="#D7F0EE" stroke="#1E272C"/><path d="M0 62v86" stroke="#1E272C"/></g>
+      <g transform="translate(890 0)"><path d="M0 14v12"/><path d="M-40 60 0 26l40 34"/><path d="M-40 60h80l20 98h-120z" fill="#FDFEFD" stroke="#1E272C"/></g>
+      <g transform="translate(1050 0)"><path d="M0 14v12"/><path d="M-48 62 0 26l48 36"/><path d="M-48 62h96v64l-20 0v-40h-56v40h-20z" fill="#F2702A" stroke="#1E272C"/></g>
+    </g>
+  </svg>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="disp">Everything we take in</h2>
+    <p class="sub">If it's in your closet, your linen cupboard or by the front door, there's a good chance we clean it. Call for prices and turnaround.</p>
+    <ul class="index">
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#D7F0EE"/><path d="M18 14v-1.500a2 2 0 1 0-2-2M18 14l-9 7.500h18z" fill="none" stroke="#1E272C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Dry cleaning</h3><p>Suits, dresses, coats and uniforms, cleaned and pressed.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#FFE08A"/><path d="M10 26 24 10m-2 0 4 4M10 26l3 0" fill="none" stroke="#1E272C" stroke-width="2" stroke-linecap="round"/></svg><h3>Alterations, done on site</h3><p>Hems, waists and sleeves adjusted here in the shop.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#D7F0EE"/><path d="M10 14h16v4H10zm0 4h16v4H10zm0 4h16v4H10z" fill="none" stroke="#1E272C" stroke-width="2" stroke-linejoin="round"/></svg><h3>Wash, dry and fold</h3><p>Drop off a bag of laundry and pay by the pound.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#FFE08A"/><path d="M9 24v-8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8M9 20h18M7 24h22" fill="none" stroke="#1E272C" stroke-width="2" stroke-linecap="round"/></svg><h3>Comforters and bed sheets</h3><p>Bulky bedding that won't fit the machine at home.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#D7F0EE"/><path d="M14 9l4 5 4-5m-4 5-8 14h16z" fill="none" stroke="#1E272C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Wedding gowns</h3><p>Careful cleaning for the dress after the day.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#FFE08A"/><path d="M13 10l5 3 5-3 4 5-3 3v9H12v-9l-3-3z" fill="none" stroke="#1E272C" stroke-width="2" stroke-linejoin="round"/></svg><h3>Leather and suede</h3><p>Jackets and skins that need specialist care.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#D7F0EE"/><path d="M9 23v-9h6l2 4 8 2a3 3 0 0 1 2 3zm0 0h18" fill="none" stroke="#1E272C" stroke-width="2" stroke-linejoin="round"/></svg><h3>Shoe shining</h3><p>Leave your dress shoes with your dry cleaning.</p></li>
+      <li><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#FFE08A"/><path d="M10 16h16l-1.500 11h-13zM14 16v-2a4 4 0 0 1 8 0v2" fill="none" stroke="#1E272C" stroke-width="2" stroke-linejoin="round"/></svg><h3>Handbag cleaning</h3><p>For the bag you'd never risk cleaning yourself.</p></li>
+    </ul>
+    <p class="green">Environmentally friendly cleaning on every order.</p>
+  </div>
+</section>
+
+<section id="about" class="aqua">
+  <div class="wrap about">
+    <div>
+      <h2 class="disp">Your cleaner in Clairemont Village</h2>
+      <p class="sub">Clairemont Village Cleaners sits in the shopping center on Clairemont Drive, so a drop-off fits into the same trip as the groceries. Alterations are done on site, which means the person who pins your hem is the person who sews it.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Parking</b><span>Available at the center</span></li>
+      <li><b>Payment</b><span>Cards accepted</span></li>
+      <li><b>Alterations</b><span>Done on site</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="disp">What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for customer reviews</b>
+      <p>Your real Yelp and Google reviews go here, each with the customer's name and a link to the original. Nothing is shown until you choose them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find" class="aqua">
+  <div class="wrap find">
+    <div>
+      <h2 class="disp">3089 Clairemont Drive, Suite A2</h2>
+      <p class="sub">In the Clairemont Village center, close for Clairemont, Bay Park and Bay Ho.</p>
+      <ul class="hours" aria-label="Opening hours">
+        <li data-day="1"><span>Monday</span><span>8am to 7pm</span></li>
+        <li data-day="2"><span>Tuesday</span><span>8am to 7pm</span></li>
+        <li data-day="3"><span>Wednesday</span><span>8am to 7pm</span></li>
+        <li data-day="4"><span>Thursday</span><span>8am to 7pm</span></li>
+        <li data-day="5"><span>Friday</span><span>8am to 7pm</span></li>
+        <li data-day="6"><span>Saturday</span><span>10am to 5pm</span></li>
+        <li data-day="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Phone</dt><dd><a href="tel:+16192764813">(619) 276-4813</a></dd>
+      <dt>Address</dt><dd>3089 Clairemont Dr, Ste A2<br>San Diego, CA 92117</dd>
+      <dt>Hours</dt><dd>Mon to Fri 8am to 7pm<br>Sat 10am to 5pm<br>Closed Sunday</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=3089+Clairemont+Dr+Ste+A2%2C+San+Diego%2C+CA+92117">Open in Google Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Clairemont Village Cleaners · 3089 Clairemont Dr, Ste A2, San Diego</div>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+16192764813">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=3089+Clairemont+Dr+Ste+A2%2C+San+Diego%2C+CA+92117">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // hours in minutes from midnight, shop time (America/Los_Angeles)
+  var wk=[480,1140], H={1:wk,2:wk,3:wk,4:wk,5:wk,6:[600,1020]};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return p.filter(function(x){return x.type===t})[0].value};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')), m=(+g('hour')%24)*60+ +g('minute');
+    var row=document.querySelector('[data-day="'+d+'"]'); if(row) row.classList.add('today');
+    document.querySelector('[data-status]').textContent=(H[d]&&m>=H[d][0]&&m<H[d][1])?'Open now':'Closed now';
+  }catch(e){}
+
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    if(window.Lenis){
+      var lenis=new Lenis({autoRaf:false,anchors:true});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(t){lenis.raf(t*1000)});
+      gsap.ticker.lagSmoothing(0);
+    }
+    gsap.from('[data-in]',{y:22,autoAlpha:0,duration:.7,ease:'power3.out',stagger:.07});
+    // the rail of clothes rolls along as the page scrolls
+    gsap.fromTo('.hung',{x:60},{x:-60,ease:'none',scrollTrigger:{trigger:'.rail',start:'top bottom',end:'bottom top',scrub:true}});
+  });
+})();
+</script>
+</body>
+</html>

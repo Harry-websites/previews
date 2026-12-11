@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fairlane Cleaners | Dry cleaning on Clairemont Mesa Blvd since 1983</title>
+<meta name="description" content="Dry and wet cleaning, wedding gowns, household bedding, folding and steam cleaning at 5595 Clairemont Mesa Blvd, San Diego. Call (858) 279-0777.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Familjen+Grotesk:wght@400;500;700&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --paper:#FCFCFA; --ink:#1A2342; --pink:#F7CBD3; --pink-deep:#EFAFBB; --stamp:#B4281F; --sky:#DDE8F6; --muted:#4A5370;
+  --line:rgba(26,35,66,.16);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Familjen Grotesk",system-ui,sans-serif;padding-bottom:72px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--stamp);outline-offset:3px}
+.concept{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.mono{font-family:"Martian Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.02em}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1 "Bricolage Grotesque",sans-serif}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a{text-decoration:none;padding:12px 0;background:linear-gradient(var(--stamp),var(--stamp)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .22s var(--ease-out)}
+.top .tel{font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:6px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--ink);color:#fff}
+.btn-ghost{background:transparent;color:var(--ink)}
+
+.hero{display:grid;gap:40px;padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(48px,8vw,96px)}
+h1{font:700 clamp(40px,8.6vw,84px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em;text-wrap:balance}
+h1 span{background:linear-gradient(var(--pink),var(--pink)) 0 88%/100% .34em no-repeat}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:38ch;margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+/* claim ticket: the signature */
+.ticket{position:relative;background:var(--pink);padding:34px 26px 26px;max-width:380px;width:100%;justify-self:center;transform:rotate(1.4deg);
+  -webkit-mask:radial-gradient(circle 9px at 9px 0,#0000 98%,#000) -9px 0/18px 100%;mask:radial-gradient(circle 9px at 9px 0,#0000 98%,#000) -9px 0/18px 100%}
+.ticket .no{font:700 clamp(64px,14vw,96px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+.ticket .rule{border-top:2px dashed var(--ink);margin:18px 0 14px}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:6px 0}
+.ticket .today{font-weight:600;background:var(--paper);margin:0 -8px;padding:6px 8px}
+.ticket .status{display:inline-block;margin-top:14px;padding:6px 10px;border:2px solid var(--ink);font-weight:600}
+
+section{padding:clamp(56px,9vw,112px) 0}
+.sky{background:var(--sky)}
+h2{font:700 clamp(30px,5vw,50px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;max-width:18ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+
+.items{margin-top:36px;border-top:2px solid var(--ink)}
+.items li{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.items h3{font:700 22px/1.2 "Bricolage Grotesque",sans-serif}
+.items p{color:var(--muted)}
+
+.about{display:grid;gap:36px;align-items:center}
+.about p+p{margin-top:14px}
+.stampbox{display:grid;place-items:center;padding:12px}
+.stamp{width:min(260px,62vw);aspect-ratio:1;border:5px double var(--stamp);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--stamp);transform:rotate(-9deg);font-family:"Bricolage Grotesque",sans-serif}
+.stamp b{display:block;font-size:clamp(56px,13vw,84px);line-height:.9;letter-spacing:-.03em}
+.stamp i{font-style:normal;font-weight:700;font-size:15px;letter-spacing:.14em}
+
+.reviews{border:2px dashed var(--ink);padding:28px;margin-top:32px;max-width:720px;background:var(--paper)}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:32px}
+.card{background:var(--ink);color:#fff;padding:30px}
+.card dt{font-size:14px;opacity:.72;margin-top:18px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500;overflow-wrap:anywhere}
+.card a{color:var(--pink)}
+.card .btn{margin-top:24px;width:100%;background:var(--pink);border-color:var(--pink);color:var(--ink)}
+
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer span{color:var(--muted)}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:2px solid var(--ink)}
+.bar .btn{flex:1;min-height:50px;padding:0 12px;font-size:16px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:var(--stamp);border-color:var(--stamp)}
+  .btn-ghost:hover{background:var(--pink)}
+  .card .btn:hover{background:#fff;border-color:#fff}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .hero{grid-template-columns:1.35fr .9fr;align-items:center;gap:64px}
+  .items{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  .about{grid-template-columns:.8fr 1.2fr;gap:64px}
+  .find{grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#top" aria-label="Fairlane Cleaners, top of page">
+    <svg width="34" height="28" viewBox="0 0 34 28" fill="none" stroke="#1A2342" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 9V7a3 3 0 1 0-3-3"/><path d="M17 9 3 20a2 2 0 0 0 1.200 3.600h25.600A2 2 0 0 0 31 20z"/></svg>
+    Fairlane Cleaners
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#find">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+18582790777">(858) 279-0777</a>
+</header>
+
+<main id="main">
+<div id="top" class="wrap hero">
+  <div>
+    <h1 data-in>Clairemont's dry cleaner <span>since 1983.</span></h1>
+    <p class="lede" data-in>Dry and wet cleaning, wedding gowns, bedding and folding at 5595 Clairemont Mesa Blvd. Drop off on your way past.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+18582790777">Call (858) 279-0777</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=5595+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Get directions</a>
+    </div>
+  </div>
+  <aside class="ticket mono" aria-label="Opening hours">
+    <div>FAIRLANE CLEANERS · DROP-OFF HOURS</div>
+    <div class="no" aria-hidden="true">1983</div>
+    <div class="rule"></div>
+    <ul>
+      <li data-day="1"><span>MON</span><span>9am to 6pm</span></li>
+      <li data-day="2"><span>TUE</span><span>9am to 6pm</span></li>
+      <li data-day="3"><span>WED</span><span>9am to 6pm</span></li>
+      <li data-day="4"><span>THU</span><span>9am to 6pm</span></li>
+      <li data-day="5"><span>FRI</span><span>9am to 6pm</span></li>
+      <li data-day="6"><span>SAT</span><span>10am to 2pm</span></li>
+      <li data-day="0"><span>SUN</span><span>Closed</span></li>
+    </ul>
+    <span class="status" data-status>Mon to Sat</span>
+  </aside>
+</div>
+
+<section id="services" class="sky">
+  <div class="wrap">
+    <h2>What you can bring in</h2>
+    <p class="sub">Everyday shirts to the dress you'll keep for life. Call for prices and turnaround on anything unusual.</p>
+    <ul class="items">
+      <li><h3>Dry cleaning</h3><p>Suits, dresses, coats and anything with a "dry clean only" tag.</p></li>
+      <li><h3>Wet cleaning</h3><p>Water-based care for garments that do better without solvent.</p></li>
+      <li><h3>Wedding gowns</h3><p>Cleaned with care after the big day, ready to store or pass on.</p></li>
+      <li><h3>Household bedding</h3><p>Comforters, duvets and blankets too bulky for a home washer.</p></li>
+      <li><h3>Folding</h3><p>Laundry returned folded and ready for the drawer.</p></li>
+      <li><h3>Steam cleaning</h3><p>Freshens and smooths fabric that needs a gentle touch.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="stampbox"><div class="stamp" aria-hidden="true"><div><i>SINCE</i><b>1983</b><i>CLAIREMONT</i></div></div></div>
+    <div>
+      <h2>Same boulevard, four decades on</h2>
+      <p class="sub">Fairlane Cleaners has taken in Clairemont's laundry since 1983. It is an independent neighborhood shop: you hand your clothes to a person at the counter, and you pick them up from the same counter.</p>
+      <p class="sub">Got a stain you're worried about, or a gown that needs special handling? Call before you come in and ask.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="sky">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for customer reviews</b>
+      <p>Your real Yelp and Google reviews go here, each with the customer's name and a link to the original. Nothing is shown until you choose them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div>
+      <h2>On Clairemont Mesa Boulevard</h2>
+      <p class="sub">You'll find the shop at 5595 Clairemont Mesa Blvd.</p>
+      <p class="sub">Open Monday to Friday 9am to 6pm and Saturday 10am to 2pm. Closed Sunday.</p>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Phone</dt><dd><a href="tel:+18582790777">(858) 279-0777</a></dd>
+      <dt>Email</dt><dd><a href="mailto:fairlane.cleaners@gmail.com">fairlane.cleaners@gmail.com</a></dd>
+      <dt>Address</dt><dd>5595 Clairemont Mesa Blvd<br>San Diego, CA 92117</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=5595+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Open in Google Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Fairlane Cleaners · 5595 Clairemont Mesa Blvd, San Diego</div>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+18582790777">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=5595+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // hours in minutes from midnight, shop time (America/Los_Angeles)
+  var wk=[540,1080], H={1:wk,2:wk,3:wk,4:wk,5:wk,6:[600,840]};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return p.filter(function(x){return x.type===t})[0].value};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')), m=(+g('hour')%24)*60+ +g('minute');
+    var row=document.querySelector('[data-day="'+d+'"]'); if(row) row.classList.add('today');
+    document.querySelector('[data-status]').textContent=(H[d]&&m>=H[d][0]&&m<H[d][1])?'OPEN NOW':'CLOSED NOW';
+  }catch(e){}
+
+  if(!window.gsap||!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
+    if(window.Lenis){
+      var lenis=new Lenis({autoRaf:false,anchors:true});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(t){lenis.raf(t*1000)});
+      gsap.ticker.lagSmoothing(0);
+    }
+    gsap.from('[data-in]',{y:20,autoAlpha:0,duration:.7,ease:'power3.out',stagger:.07});
+    // the ticket prints out of the slot
+    gsap.from('.ticket',{clipPath:'inset(0 0 100% 0)',y:-24,duration:.9,ease:'power3.out',delay:.15});
+    // the stamp lands once
+    gsap.from('.stamp',{scale:1.25,autoAlpha:0,duration:.35,ease:'power2.out',scrollTrigger:{trigger:'.stamp',start:'top 75%',once:true}});
+  });
+})();
+</script>
+</body>
+</html>
