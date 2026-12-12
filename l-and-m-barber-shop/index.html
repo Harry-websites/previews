@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>L&amp;M Barber Shop | Walk-in barbers on Clairemont Mesa Blvd</title>
+<meta name="description" content="Walk-in barbershop at 4772 Clairemont Mesa Blvd, San Diego. Haircuts, fades, shaves and beard trims, Tuesday through Sunday. Call (858) 278-6870.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --butter:#F7E3A1; --paper:#FFF7DC; --ink:#2A1A12; --tomato:#B8321A; --teal:#0F5E5A; --muted:#5C4636;
+  --line:rgba(42,26,18,.2); --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1120px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--butter);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.concept{background:var(--ink);color:var(--paper);font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:"Lilita One",sans-serif;font-weight:400}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:22px;line-height:1}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a,.top .tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease-out)}
+.top .tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .14s var(--ease-out),box-shadow .14s var(--ease-out)}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+.btn-call{background:var(--tomato);color:#fff}
+.btn-ghost{background:var(--paper);color:var(--ink)}
+
+.hero{padding-top:clamp(16px,4vw,48px);padding-bottom:clamp(40px,6vw,72px)}
+h1{font-size:clamp(40px,9.6vw,92px);line-height:.98;max-width:13ch;text-wrap:balance}
+h1 em{font-style:normal;color:var(--tomato)}
+.lede{font-size:clamp(18px,2.1vw,21px);max-width:40ch;margin-top:18px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.now{margin-top:18px;font-weight:700;font-size:15px}
+.now span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--muted);margin-right:8px}
+.now.open span{background:var(--teal)}
+
+/* the week: seven tiles, one closed */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:clamp(32px,5vw,56px)}
+.week li{background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:10px 4px 12px;text-align:center;line-height:1.15}
+.week b{display:block;font:400 clamp(17px,3.6vw,34px)/1 "Lilita One",sans-serif}
+.week small{display:block;font-size:clamp(10px,1.5vw,15px);margin-top:6px;color:var(--muted);font-variant-numeric:tabular-nums}
+.week .shut{background:transparent;border-style:dashed;color:var(--muted)}
+.week .sun{background:var(--teal);color:#fff}
+.week .sun small{color:#fff}
+.week .today{box-shadow:0 5px 0 var(--tomato)}
+
+.comb{height:26px;overflow:hidden;border-block:3px solid var(--ink);background:var(--ink)}
+.comb i{display:block;height:100%;width:120%;background:repeating-linear-gradient(90deg,var(--butter) 0 6px,transparent 6px 14px)}
+
+section{padding:clamp(56px,8vw,104px) 0}
+.paper{background:var(--paper)}
+h2{font-size:clamp(30px,5vw,52px);line-height:1.04;max-width:18ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:12px}
+
+.svc{display:grid;gap:14px;margin-top:32px}
+.svc li{background:var(--butter);border:2px solid var(--ink);border-radius:16px;padding:20px 22px}
+.svc h3{font:400 24px/1.1 "Lilita One",sans-serif}
+.svc p{color:var(--muted);margin-top:6px}
+
+.about{display:grid;gap:28px}
+.about p+p{margin-top:14px}
+.facts{display:grid;gap:10px;align-content:start}
+.facts li{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:2px solid var(--line);font-weight:500}
+.facts b{font:400 22px/1 "Lilita One",sans-serif;color:var(--tomato);min-width:5.2em}
+
+.reviews{border:2px dashed var(--ink);border-radius:16px;padding:26px;margin-top:28px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:28px}
+.card{background:var(--ink);color:var(--paper);border-radius:18px;padding:28px}
+.card dt{font-size:14px;opacity:.75;margin-top:16px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500}
+.card a{color:var(--butter)}
+.card .btn{margin-top:24px;width:100%;background:var(--butter);color:var(--ink);border-color:var(--butter);box-shadow:none}
+.card .btn:active{transform:scale(.97)}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.near li{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:500}
+
+footer{background:var(--ink);color:var(--paper);padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{padding:12px 0;display:inline-block}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--butter);border-top:2px solid var(--ink)}
+.bar .btn{min-height:52px;padding:0 10px;box-shadow:none}
+.bar .btn:active{transform:scale(.97)}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+  .btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+  .card .btn:hover,.bar .btn:hover{transform:none;box-shadow:none}
+}
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .week{gap:12px}
+  .week li{padding:18px 8px 20px;border-radius:16px}
+  .svc{grid-template-columns:repeat(6,1fr)}
+  .svc li{grid-column:span 2}
+  .svc li:nth-child(n+4){grid-column:span 3}
+  .about,.find{grid-template-columns:1.1fr .9fr;gap:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="L and M Barber Shop, top of page">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="17" fill="#B8321A" stroke="#2A1A12" stroke-width="2"/><text x="19" y="25" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="15" fill="#fff">L&amp;M</text></svg>
+    Barber Shop
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a><a href="#about">The shop</a><a href="#find">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+18582786870">(858) 278-6870</a>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <h1 class="d" data-in>A good haircut in Clairemont, <em>Sundays included.</em></h1>
+  <p class="lede" data-in>Walk in Tuesday through Sunday, 10 to 5:30. Fades, shaves and beard trims at 4772 Clairemont Mesa Blvd, with parking out front.</p>
+  <div class="cta" data-in>
+    <a class="btn btn-call" href="tel:+18582786870">Call (858) 278-6870</a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=4772+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Get directions</a>
+  </div>
+  <p class="now" id="now" data-in><span></span><em style="font-style:normal">Open Tue to Sun, 10am to 5:30pm</em></p>
+
+  <ul class="week" aria-label="Opening hours by day">
+    <li class="shut" data-d="1"><b>Mon</b><small>Closed</small></li>
+    <li data-d="2"><b>Tue</b><small>10–5:30</small></li>
+    <li data-d="3"><b>Wed</b><small>10–5:30</small></li>
+    <li data-d="4"><b>Thu</b><small>10–5:30</small></li>
+    <li data-d="5"><b>Fri</b><small>10–5:30</small></li>
+    <li data-d="6"><b>Sat</b><small>10–5:30</small></li>
+    <li class="sun" data-d="0"><b>Sun</b><small>10–5:30</small></li>
+  </ul>
+</div>
+
+<div class="comb" aria-hidden="true"><i></i></div>
+
+<section id="services" class="paper">
+  <div class="wrap">
+    <h2 class="d">What the chairs do</h2>
+    <p class="sub">No appointment needed. Tell your barber what you want and they will take it from there.</p>
+    <ul class="svc">
+      <li><h3>Haircuts</h3><p>Scissor or clipper, short or left long on top. Cleaned up around the ears and neck before you stand.</p></li>
+      <li><h3>Fades</h3><p>Low, mid or high, blended so there is no line where the lengths meet.</p></li>
+      <li><h3>Beard trims</h3><p>Shaped to your face and edged along the cheek and neck.</p></li>
+      <li><h3>Shaves</h3><p>A close, clean shave when you would rather not do it yourself.</p></li>
+      <li><h3>Hot lather shaves</h3><p>Warm lather and a straight razor, the way a barbershop shave is meant to be done.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="d">A neighborhood shop that keeps it simple</h2>
+      <p class="sub">L&amp;M is a walk-in barbershop on Clairemont Mesa Blvd. You come in, you wait your turn, you get a careful cut at a fair price.</p>
+      <p class="sub">The shop is open six days a week, Sunday included, so the weekend cut does not have to be a Saturday rush. Bring cash for the chair.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Walk-ins</b> No booking, just come by</li>
+      <li><b>Sundays</b> Open 10am to 5:30pm</li>
+      <li><b>Cash</b> Pay at the chair</li>
+      <li><b>Parking</b> Right outside the shop</li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews" class="paper">
+  <div class="wrap">
+    <h2 class="d">What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for reviews</b>
+      <p>Two or three real customer reviews go here, chosen by the shop and quoted with permission. Nothing in this box is a real review yet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div>
+      <h2 class="d">Find the shop</h2>
+      <p class="sub">On Clairemont Mesa Blvd in the 92117, an easy stop from anywhere in Clairemont and the neighborhoods around it.</p>
+      <ul class="near" aria-label="Nearby neighborhoods">
+        <li>Clairemont</li><li>Bay Ho</li><li>Kearny Mesa</li><li>Linda Vista</li><li>University City</li>
+      </ul>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Address</dt><dd>4772 Clairemont Mesa Blvd<br>San Diego, CA 92117</dd>
+      <dt>Phone</dt><dd><a href="tel:+18582786870">(858) 278-6870</a></dd>
+      <dt>Hours</dt><dd>Tuesday to Sunday, 10am to 5:30pm<br>Closed Monday</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=4772+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Open in Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>L&amp;M Barber Shop, 4772 Clairemont Mesa Blvd, San Diego</span>
+    <a href="tel:+18582786870">(858) 278-6870</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+18582786870">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=4772+Clairemont+Mesa+Blvd%2C+San+Diego%2C+CA+92117">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // hours in minutes, index 0 = Sunday, San Diego time
+  var H=[[600,1050],null,[600,1050],[600,1050],[600,1050],[600,1050],[600,1050]];
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes(),h=H[d];
+  var li=document.querySelector('.week [data-d="'+d+'"]'); if(li) li.classList.add('today');
+  var now=document.getElementById('now');
+  if(h&&m>=h[0]&&m<h[1]){now.classList.add('open');now.lastChild.textContent='Open now until 5:30pm';}
+  else now.lastChild.textContent=(h&&m<h[0])?'Opens today at 10am':'Closed now. Open Tue to Sun, 10am to 5:30pm';
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.timeline({defaults:{ease:'power3.out'}})
+    .from('[data-in]',{y:16,autoAlpha:0,duration:.55,stagger:.06})
+    .from('.week li',{y:22,autoAlpha:0,duration:.45,stagger:.045},'-=.3');
+  // comb teeth slide as the page moves past
+  gsap.to('.comb i',{xPercent:-14,ease:'none',scrollTrigger:{trigger:'.comb',start:'top bottom',end:'bottom top',scrub:true}});
+})();
+</script>
+</body>
+</html>

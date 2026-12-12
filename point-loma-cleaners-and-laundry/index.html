@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Point Loma Cleaners &amp; Laundry | Same-day dry cleaning on Sunset Cliffs Blvd</title>
+<meta name="description" content="Dry cleaning and laundry at 1801 Sunset Cliffs Blvd since 1988. In by 9am, out by 3pm on weekdays. Call (619) 226-0069.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=DM+Mono:wght@400;500&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --sky:#EAF3F7; --white:#FFFFFF; --navy:#11283C; --ticket:#FFD9D2; --coral:#B3361F; --glass:#BFE3DC; --muted:#44586A;
+  --line:rgba(17,40,60,.16); --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1140px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--sky);color:var(--navy);font:400 17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--navy);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.concept{background:var(--navy);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:Gabarito,sans-serif;font-weight:800}
+.m{font-family:"DM Mono",ui-monospace,monospace}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;line-height:1.05}
+.nav{display:none;gap:28px}
+.nav a,.top .tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease-out)}
+.top .tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--navy);transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--navy);color:#fff}
+.btn-ghost{background:transparent;color:var(--navy)}
+
+.hero{display:grid;gap:36px;padding-top:clamp(16px,4vw,48px);padding-bottom:clamp(48px,7vw,96px)}
+h1{font-size:clamp(46px,10.5vw,104px);line-height:.95;letter-spacing:-.02em}
+h1 span{display:block}
+h1 .out{color:var(--coral)}
+.lede{font-size:clamp(18px,2.1vw,21px);max-width:38ch;margin-top:18px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.now{margin-top:16px;font-weight:700;font-size:15px}
+
+/* claim ticket */
+.ticket{background:var(--ticket);border-radius:14px;padding:26px 24px 22px;position:relative;align-self:center;transform:rotate(-2deg);box-shadow:0 18px 40px -22px rgba(17,40,60,.5)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:96px;width:22px;height:22px;border-radius:50%;background:var(--sky)}
+.ticket::before{left:-11px}.ticket::after{right:-11px}
+.ticket .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px}
+.ticket .no{font:800 44px/1 Gabarito,sans-serif;color:var(--coral)}
+.ticket hr{border:0;border-top:2px dashed rgba(17,40,60,.4);margin:24px 0 20px}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}
+.ticket dt{color:var(--muted)}
+.ticket dd{font-weight:500;text-align:right}
+.track{margin-top:22px;height:10px;border-radius:999px;background:rgba(17,40,60,.14);overflow:hidden}
+.track i{display:block;height:100%;width:100%;background:var(--coral);transform-origin:left}
+.ends{display:flex;justify-content:space-between;font-size:13px;margin-top:8px}
+.fine{margin-top:16px;font-size:13px;color:var(--muted)}
+
+section{padding:clamp(56px,8vw,104px) 0}
+.white{background:var(--white)}
+.navy{background:var(--navy);color:#fff}
+h2{font-size:clamp(32px,5.2vw,56px);line-height:1;letter-spacing:-.01em;max-width:17ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:52ch;margin-top:14px}
+.navy .sub{color:#C5D3DF}
+
+.svc{display:grid;gap:0 40px;margin-top:32px;border-top:2px solid var(--navy)}
+.svc li{padding:18px 0;border-bottom:1px solid var(--line)}
+.svc h3{font:600 22px/1.15 Gabarito,sans-serif}
+.svc p{color:var(--muted);margin-top:4px}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.extras li{background:var(--glass);border-radius:999px;padding:8px 16px;font-weight:700}
+
+.about{display:grid;gap:32px}
+.about p+p{margin-top:14px}
+.year{font:800 clamp(96px,22vw,220px)/.8 Gabarito,sans-serif;color:var(--glass);letter-spacing:-.04em}
+.year small{display:block;font:400 16px/1.4 "Atkinson Hyperlegible",sans-serif;color:#C5D3DF;letter-spacing:0;margin-top:18px;max-width:30ch}
+
+.reviews{border:2px dashed var(--navy);border-radius:14px;padding:26px;margin-top:28px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:32px}
+.hours{margin-top:22px;border-top:2px solid var(--navy);max-width:440px;font-variant-numeric:tabular-nums}
+.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours .shut{color:var(--muted)}
+.hours .today{font-weight:700}
+.near{margin-top:20px;color:var(--muted);max-width:44ch}
+.card{background:var(--navy);color:#fff;border-radius:14px;padding:28px}
+.card dt{font-size:14px;color:#C5D3DF;margin-top:16px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:700}
+.card dd small{display:block;font-size:15px;font-weight:400;color:#C5D3DF}
+.card a{color:var(--ticket)}
+.card .btn{margin-top:24px;width:100%;background:var(--ticket);border-color:var(--ticket);color:var(--navy)}
+
+footer{border-top:2px solid var(--navy);padding:30px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{padding:12px 0;display:inline-block}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--sky);border-top:2px solid var(--navy)}
+.bar .btn{min-height:52px;padding:0 10px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:#0A1B2A}
+  .btn-ghost:hover{background:var(--navy);color:#fff}
+  .card .btn:hover{background:#FFE9E4}
+}
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .svc{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .hero{grid-template-columns:1.2fr .8fr;gap:64px}
+  .about,.find{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="Point Loma Cleaners and Laundry, top of page">
+    <svg width="40" height="32" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="#11283C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V9.5a3.5 3.5 0 1 0-3.5-3.5"/><path d="M20 12 3 24.5c-1.4 1-.7 3.5 1.2 3.5h31.6c1.900 0 2.600-2.500 1.200-3.500L20 12Z"/></svg>
+    Point Loma<br>Cleaners &amp; Laundry
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a><a href="#about">Since 1988</a><a href="#find">Hours and directions</a>
+  </nav>
+  <a class="tel" href="tel:+16192260069">(619) 226-0069</a>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1 class="d"><span data-in>In by 9.</span><span class="out" data-in>Out by 3.</span></h1>
+    <p class="lede" data-in>Same-day dry cleaning on weekdays at 1801 Sunset Cliffs Blvd. Cleaning Ocean Beach and Point Loma's clothes since 1988.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+16192260069">Call (619) 226-0069</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=1801+Sunset+Cliffs+Blvd%2C+San+Diego%2C+CA+92107">Get directions</a>
+    </div>
+    <p class="now" id="now" data-in>Mon to Fri 7am to 5:30pm, Sat 9am to 4pm</p>
+  </div>
+
+  <div class="ticket m" aria-label="Example claim ticket showing same-day turnaround">
+    <div class="hd"><span>Claim ticket</span><span class="no" aria-hidden="true">0903</span></div>
+    <hr>
+    <dl>
+      <dt>Dropped off</dt><dd>9:00 am</dd>
+      <dt>Ready</dt><dd>3:00 pm, same day</dd>
+      <dt>Days</dt><dd>Mon to Fri</dd>
+    </dl>
+    <div class="track" aria-hidden="true"><i></i></div>
+    <div class="ends" aria-hidden="true"><span>9 am</span><span>3 pm</span></div>
+    <p class="fine">Same-day service may cost extra. Ask at the counter.</p>
+  </div>
+</div>
+
+<section id="services" class="white">
+  <div class="wrap">
+    <h2 class="d">Everything that goes over the counter</h2>
+    <p class="sub">From the shirt you need tomorrow to the dress you want to keep for decades.</p>
+    <ul class="svc">
+      <li><h3>Dry cleaning</h3><p>Suits, dresses, coats and anything with a care label that says not to wash it at home.</p></li>
+      <li><h3>Pre-spotting</h3><p>The owner treats stains himself before a garment goes in to be cleaned.</p></li>
+      <li><h3>Pressing</h3><p>Crisp creases and smooth collars, ready to wear off the hanger.</p></li>
+      <li><h3>Shirt laundering</h3><p>Washed and pressed, ready for the work week.</p></li>
+      <li><h3>Wedding dresses and keepsakes</h3><p>Careful cleaning for the pieces you plan to hold on to.</p></li>
+      <li><h3>Down comforters</h3><p>Bulky bedding that will not fit in a home machine.</p></li>
+      <li><h3>Drapery</h3><p>Curtains and drapes cleaned and pressed so they hang straight.</p></li>
+      <li><h3>Fluff and fold</h3><p>Drop off the laundry bag, pick it up clean and folded.</p></li>
+    </ul>
+    <ul class="extras" aria-label="Also at the counter">
+      <li>Gift certificates</li><li>Hanger recycling: bring yours back</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="navy">
+  <div class="wrap about">
+    <div>
+      <h2 class="d">The same counter on Sunset Cliffs since 1988</h2>
+      <p class="sub">Point Loma Cleaners &amp; Laundry is an independent shop with one storefront, at the corner of Sunset Cliffs and Narragansett. The owner does the pre-spotting himself and brings more than 31 years of experience to it.</p>
+      <p class="sub">Questions are answered the old way, by a person. The shop has a landline, so call instead of texting.</p>
+    </div>
+    <p class="year" aria-label="Since 1988">1988<small>The year the shop opened. Still one location, still independently run.</small></p>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="d">What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for reviews</b>
+      <p>Two or three real customer reviews go here, chosen by the shop and quoted with permission. Nothing in this box is a real review yet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find" class="white">
+  <div class="wrap find">
+    <div>
+      <h2 class="d">Hours and directions</h2>
+      <ul class="hours">
+        <li data-d="1"><span>Monday</span><span>7am to 5:30pm</span></li>
+        <li data-d="2"><span>Tuesday</span><span>7am to 5:30pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>7am to 5:30pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>7am to 5:30pm</span></li>
+        <li data-d="5"><span>Friday</span><span>7am to 5:30pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>9am to 4pm</span></li>
+        <li class="shut" data-d="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="near">A quick stop for Ocean Beach, Point Loma, Sunset Cliffs and Loma Portal.</p>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Address</dt><dd>1801 Sunset Cliffs Blvd<br>San Diego, CA 92107<small>At Narragansett Ave</small></dd>
+      <dt>Phone</dt><dd><a href="tel:+16192260069">(619) 226-0069</a><small>Landline only, no texts</small></dd>
+      <dt>Same-day service</dt><dd>In by 9am, out by 3pm<small>Monday to Friday</small></dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=1801+Sunset+Cliffs+Blvd%2C+San+Diego%2C+CA+92107">Open in Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Point Loma Cleaners &amp; Laundry, 1801 Sunset Cliffs Blvd, San Diego</span>
+    <a href="tel:+16192260069">(619) 226-0069</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+16192260069">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=1801+Sunset+Cliffs+Blvd%2C+San+Diego%2C+CA+92107">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // minutes from midnight, index 0 = Sunday, San Diego time
+  var H=[null,[420,1050],[420,1050],[420,1050],[420,1050],[420,1050],[540,960]];
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes(),h=H[d];
+  var li=document.querySelector('.hours [data-d="'+d+'"]'); if(li) li.classList.add('today');
+  if(h&&m>=h[0]&&m<h[1]) document.getElementById('now').textContent='Open now until '+(d===6?'4pm':'5:30pm');
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  // ticket lands, then the 9-to-3 bar fills once
+  gsap.timeline({defaults:{ease:'power3.out'}})
+    .from('[data-in]',{y:16,autoAlpha:0,duration:.55,stagger:.07})
+    .from('.ticket',{y:26,rotation:3,autoAlpha:0,duration:.6},.15)
+    .from('.track i',{scaleX:0,duration:1.1,ease:'power2.inOut'},.6);
+  // the year drifts a little as the band scrolls through
+  gsap.fromTo('.year',{yPercent:8},{yPercent:-8,ease:'none',scrollTrigger:{trigger:'#about',start:'top bottom',end:'bottom top',scrub:true}});
+})();
+</script>
+</body>
+</html>

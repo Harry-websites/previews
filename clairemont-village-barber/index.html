@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Clairemont Village Barber | Affordable haircuts on Clairemont Dr</title>
+<meta name="description" content="No-frills neighborhood barbershop at 3085 Clairemont Dr, San Diego. Men's haircuts, skin fades, beard trims and shaves. Call (619) 990-9017.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --bg:#E9EEF2; --white:#FFFFFF; --ink:#111B24; --felt:#16191C; --blue:#1746A2; --orange:#C2410C; --muted:#465360;
+  --line:rgba(17,27,36,.16); --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1160px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.concept{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{text-decoration:none;font-size:20px;line-height:1.05;display:flex;align-items:center;gap:10px}
+.brand span{display:block;width:12px;height:34px;background:repeating-linear-gradient(180deg,var(--blue) 0 6px,#fff 6px 12px,var(--orange) 12px 18px,#fff 18px 24px);border:2px solid var(--ink)}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a,.top .tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease-out)}
+.top .tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:6px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn-ghost{background:var(--white);color:var(--ink)}
+
+.hero{display:grid;gap:32px;padding-top:clamp(16px,4vw,48px);padding-bottom:clamp(44px,7vw,88px)}
+h1{font-size:clamp(46px,11vw,104px);line-height:.96;letter-spacing:-.01em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--blue)}
+.lede{font-size:clamp(18px,2.1vw,21px);max-width:38ch;margin-top:18px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hint{margin-top:16px;font-size:15px;font-weight:500;color:var(--muted)}
+
+/* felt letter board */
+.board{background:var(--felt) repeating-linear-gradient(180deg,transparent 0 9px,rgba(255,255,255,.07) 9px 10px);border:10px solid #7A5230;border-radius:4px;box-shadow:inset 0 0 0 2px #50341C;padding:clamp(22px,4vw,36px) clamp(18px,4vw,34px);color:#F4F1EA;align-self:start}
+.board h2{font:600 clamp(24px,4.4vw,34px)/1.1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-align:center;padding-bottom:16px}
+.board li{display:flex;align-items:baseline;gap:10px;font:500 clamp(19px,3.4vw,26px)/1.2 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:9px 0}
+.board li i{flex:1;border-bottom:2px dotted rgba(244,241,234,.45);transform:translateY(-5px)}
+.board li b{font-weight:500;color:#FFB58A}
+.board p{margin-top:16px;text-align:center;font:500 17px/1.3 Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#C9D6E2}
+
+section{padding:clamp(56px,8vw,104px) 0}
+.white{background:var(--white)}
+h2.h{font-size:clamp(32px,5.4vw,56px);line-height:1;max-width:16ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+
+.svc{margin-top:32px;border-top:3px solid var(--ink)}
+.svc li{display:grid;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc h3{font:600 25px/1.1 Oswald,sans-serif;text-transform:uppercase}
+.svc p{color:var(--muted);max-width:54ch}
+
+.about{display:grid;gap:28px}
+.about p+p{margin-top:14px}
+.ask{background:var(--blue);color:#fff;border-radius:6px;padding:28px}
+.ask h3{font:600 26px/1.1 Oswald,sans-serif;text-transform:uppercase}
+.ask p{margin-top:10px;color:#E1E9F8}
+.ask .btn{margin-top:20px;background:#fff;border-color:#fff;color:var(--ink);width:100%}
+
+.reviews{border:2px dashed var(--ink);border-radius:6px;padding:26px;margin-top:28px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:28px}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.near li{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-weight:500}
+.card{background:var(--ink);color:#fff;border-radius:6px;padding:28px}
+.card dt{font-size:14px;color:#B6C2CE;margin-top:16px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500}
+.card a{color:#FFB58A}
+.card .btn{margin-top:24px;width:100%;background:#fff;border-color:#fff;color:var(--ink)}
+
+footer{background:var(--ink);color:#fff;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{padding:12px 0;display:inline-block}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:2px solid var(--ink)}
+.bar .btn{min-height:52px;padding:0 10px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:#0F3580}
+  .btn-ghost:hover,.card .btn:hover,.ask .btn:hover{background:var(--bg)}
+}
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .svc li{grid-template-columns:260px 1fr;align-items:baseline}
+}
+@media (min-width:960px){
+  .hero{grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .about,.find{grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="Clairemont Village Barber, top of page"><span aria-hidden="true"></span>Clairemont<br>Village Barber</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Services</a><a href="#about">The shop</a><a href="#find">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+16199909017">(619) 990-9017</a>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1 class="d" data-in>A straight&shy;forward haircut at a <em>fair price.</em></h1>
+    <p class="lede" data-in>The neighborhood barbershop in the Clairemont Village center, 3085 Clairemont Dr. Cuts, skin fades, beard trims and shaves.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+16199909017">Call (619) 990-9017</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=3085+Clairemont+Dr%2C+San+Diego%2C+CA+92117">Get directions</a>
+    </div>
+    <p class="hint" data-in>Call to check today's hours before you head over.</p>
+  </div>
+
+  <div class="board" aria-label="Service board">
+    <h2>Today at the shop</h2>
+    <ul>
+      <li>Men's haircut<i></i><b>Yes</b></li>
+      <li>Skin fade<i></i><b>Yes</b></li>
+      <li>Beard trim<i></i><b>Yes</b></li>
+      <li>Shave<i></i><b>Yes</b></li>
+      <li>Head shave<i></i><b>Yes</b></li>
+    </ul>
+    <p>Ask at the chair for prices</p>
+  </div>
+</div>
+
+<section id="services" class="white">
+  <div class="wrap">
+    <h2 class="h d">Five things, done properly</h2>
+    <p class="sub">A short list on purpose. These are the jobs the shop does every day.</p>
+    <ul class="svc">
+      <li><h3>Men's haircuts</h3><p>Clipper or scissor cuts, kept simple and finished clean around the ears and neck.</p></li>
+      <li><h3>Skin fades</h3><p>Taken down to the skin and blended up evenly on both sides.</p></li>
+      <li><h3>Beard trimming</h3><p>Evened out, shaped and edged so it looks deliberate.</p></li>
+      <li><h3>Shaving</h3><p>A close face shave when you want it done by someone else.</p></li>
+      <li><h3>Head shaves</h3><p>Smooth all over, without the missed patches at the back.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="h d">A barbershop without the extras</h2>
+      <p class="sub">Clairemont Village Barber is a practical, affordable shop in the Clairemont Village center. There is no lounge and no upsell. You sit down, say what you want and get a tidy haircut.</p>
+      <p class="sub">It is the kind of place where you know what you are going to get before you walk in.</p>
+    </div>
+    <div class="ask">
+      <h3>Hours and prices</h3>
+      <p>The quickest way to find out when the shop is open today, and what a cut costs, is to call.</p>
+      <a class="btn" href="tel:+16199909017">Call (619) 990-9017</a>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="white">
+  <div class="wrap">
+    <h2 class="h d">What customers say</h2>
+    <div class="reviews">
+      <b>Placeholder for reviews</b>
+      <p>Two or three real customer reviews go here, chosen by the shop and quoted with permission. Nothing in this box is a real review yet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div>
+      <h2 class="h d">Find the shop</h2>
+      <p class="sub">In the Clairemont Village shopping center on Clairemont Dr, close to these neighborhoods.</p>
+      <ul class="near" aria-label="Nearby neighborhoods">
+        <li>Clairemont</li><li>Bay Park</li><li>Bay Ho</li><li>Linda Vista</li><li>Morena</li>
+      </ul>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Address</dt><dd>3085 Clairemont Dr<br>San Diego, CA 92117</dd>
+      <dt>Phone</dt><dd><a href="tel:+16199909017">(619) 990-9017</a></dd>
+      <dt>Hours</dt><dd>Call the shop for today's hours</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=3085+Clairemont+Dr%2C+San+Diego%2C+CA+92117">Open in Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Clairemont Village Barber, 3085 Clairemont Dr, San Diego</span>
+    <a href="tel:+16199909017">(619) 990-9017</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+16199909017">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=3085+Clairemont+Dr%2C+San+Diego%2C+CA+92117">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  // letters go up on the board one row at a time
+  gsap.timeline({defaults:{ease:'power3.out'}})
+    .from('[data-in]',{y:16,autoAlpha:0,duration:.55,stagger:.06})
+    .from('.board li',{x:-14,autoAlpha:0,duration:.4,stagger:.07},.2);
+})();
+</script>
+</body>
+</html>

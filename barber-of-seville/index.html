@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barber of Seville | By-appointment barber on Park Blvd, University Heights</title>
+<meta name="description" content="One-chair barbershop at 4510 Park Blvd in University Heights, San Diego. Call ahead for a chair, Tuesday to Friday, 9 to 5. (619) 298-7863.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --rose:#F2D6CE; --blush:#F9E9E4; --green:#16372D; --brass:#8A6410; --brass-lt:#E3C06A; --muted:#3F5A50;
+  --line:rgba(22,55,45,.22); --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1080px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--rose);color:var(--green);font:400 17px/1.65 "Hanken Grotesk",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--green);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.concept{background:var(--green);color:var(--blush);font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:"Bodoni Moda",Didot,serif;font-weight:500}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand{text-decoration:none;font-size:21px;line-height:1.1;font-style:italic}
+.nav{display:none;gap:30px;font-weight:500;font-size:16px}
+.nav a,.top .tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/0 1px no-repeat;transition:background-size .22s var(--ease-out)}
+.top .tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;font-weight:700;font-size:17px;text-decoration:none;border:1.5px solid var(--green);transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--green);color:var(--blush)}
+.btn-ghost{background:transparent;color:var(--green)}
+
+/* the playbill */
+.hero{padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(48px,7vw,96px)}
+.bill{border:1.5px solid var(--green);padding:6px}
+.bill-in{border:1px solid var(--green);padding:clamp(28px,6vw,72px) clamp(18px,5vw,64px);text-align:center;position:relative;overflow:hidden}
+.pre{font-size:15px;font-weight:500}
+h1{font-size:clamp(50px,13vw,150px);line-height:.9;letter-spacing:-.02em;margin:14px 0 6px}
+h1 i{display:block;font-size:.42em;letter-spacing:0;margin-bottom:.12em}
+.rule{width:min(240px,60%);height:9px;margin:20px auto;border-block:1px solid var(--green)}
+.lede{font-size:clamp(18px,2.2vw,22px);max-width:36ch;margin:0 auto;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.now{margin-top:18px;font-weight:700;font-size:15px}
+.curtain{position:absolute;top:0;bottom:0;width:50%;background:var(--green);pointer-events:none;visibility:hidden}
+.curtain.l{left:0}.curtain.r{right:0}
+
+section{padding:clamp(56px,8vw,112px) 0}
+.blush{background:var(--blush)}
+.dark{background:var(--green);color:var(--blush)}
+h2{font-size:clamp(32px,5.6vw,60px);line-height:1.02;max-width:16ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+.dark .sub{color:#D9C7C1}
+
+/* programme: acts */
+.acts{margin-top:36px;border-top:1.5px solid var(--green)}
+.acts li{display:grid;gap:4px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.acts h3{font:500 italic 28px/1.1 "Bodoni Moda",Didot,serif}
+.acts p{color:var(--muted);max-width:52ch}
+.note{margin-top:18px;font-size:15px;color:var(--muted)}
+
+.cast{display:grid;gap:32px}
+.cast dl{border-top:1.5px solid var(--brass-lt)}
+.cast dl div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(249,233,228,.22)}
+.cast dt{color:#D9C7C1}
+.cast dd{font:500 italic 22px/1.2 "Bodoni Moda",Didot,serif;text-align:right}
+
+.reviews{border:1.5px dashed var(--green);padding:28px;margin-top:30px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:32px}
+.hours{margin-top:24px;border-top:1.5px solid var(--green);max-width:420px;font-variant-numeric:tabular-nums}
+.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours .shut{color:var(--muted)}
+.hours .today{font-weight:700}
+.card{background:var(--green);color:var(--blush);padding:30px}
+.card dt{font-size:14px;color:#D9C7C1;margin-top:18px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500}
+.card a{color:var(--brass-lt)}
+.card .btn{margin-top:24px;width:100%;background:var(--brass-lt);border-color:var(--brass-lt);color:var(--green)}
+
+footer{border-top:1.5px solid var(--green);padding:30px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{padding:12px 0;display:inline-block}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--rose);border-top:1.5px solid var(--green)}
+.bar .btn{min-height:52px;padding:0 10px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 1px}
+  .btn-call:hover{background:#0E2A22}
+  .btn-ghost:hover{background:var(--green);color:var(--blush)}
+  .card .btn:hover{background:#EDD08A}
+}
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .acts li{grid-template-columns:280px 1fr;align-items:baseline}
+  .cast,.find{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="Barber of Seville, top of page">Barber of Seville</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">The chair</a><a href="#about">The shop</a><a href="#find">Hours and directions</a>
+  </nav>
+  <a class="tel" href="tel:+16192987863">(619) 298-7863</a>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <div class="bill">
+    <div class="bill-in">
+      <p class="pre" data-in>4510 Park Blvd, University Heights</p>
+      <h1 class="d" data-in><i>the</i>Barber of Seville</h1>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede" data-in>One chair, one barber, and a haircut that gets his full attention. Call ahead and George will have the chair ready.</p>
+      <div class="cta" data-in>
+        <a class="btn btn-call" href="tel:+16192987863">Call (619) 298-7863</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=4510+Park+Blvd%2C+San+Diego%2C+CA+92116">Get directions</a>
+      </div>
+      <p class="now" id="now" data-in>Tuesday to Friday, 9am to 5pm</p>
+      <span class="curtain l" aria-hidden="true"></span><span class="curtain r" aria-hidden="true"></span>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="blush">
+  <div class="wrap">
+    <h2 class="d">What happens in the chair</h2>
+    <p class="sub">A traditional barbershop visit, done at an unhurried pace because the chair is booked for you.</p>
+    <ul class="acts">
+      <li><h3>The haircut</h3><p>Cut the way you ask for it, with scissors and clippers, and tidied at the neck before you leave.</p></li>
+      <li><h3>The tidy-up</h3><p>A quick clean-up between full cuts to keep the edges sharp.</p></li>
+      <li><h3>Beard and neckline</h3><p>Trimmed and squared away while you are already in the chair.</p></li>
+    </ul>
+    <p class="note">The shop does not publish a menu. Ask George what he offers when you call.</p>
+  </div>
+</section>
+
+<section id="about" class="dark">
+  <div class="wrap cast">
+    <div>
+      <h2 class="d">A small shop with long&#8209;time regulars</h2>
+      <p class="sub">Barber of Seville is a one-chair shop on Park Blvd. It runs on phone calls and familiar faces. One regular says he has been coming here for more than ten years.</p>
+      <p class="sub">There is parking at the shop, so you can pull in, get your cut and be on your way.</p>
+    </div>
+    <dl>
+      <div><dt>Barber</dt><dd>George</dd></div>
+      <div><dt>Chairs</dt><dd>One</dd></div>
+      <div><dt>How to get in</dt><dd>Call ahead</dd></div>
+      <div><dt>Parking</dt><dd>At the shop</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="d">Words from the regulars</h2>
+    <div class="reviews">
+      <b>Placeholder for reviews</b>
+      <p>Two or three real customer reviews go here, chosen by the shop and quoted with permission. Nothing in this box is a real review yet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find" class="blush">
+  <div class="wrap find">
+    <div>
+      <h2 class="d">Hours and directions</h2>
+      <p class="sub">On Park Blvd in University Heights, close to Hillcrest, North Park and Normal Heights.</p>
+      <ul class="hours">
+        <li class="shut" data-d="1"><span>Monday</span><span>Closed</span></li>
+        <li data-d="2"><span>Tuesday</span><span>9am to 5pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9am to 5pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>9am to 5pm</span></li>
+        <li data-d="5"><span>Friday</span><span>9am to 5pm</span></li>
+        <li class="shut" data-d="6"><span>Saturday</span><span>Closed</span></li>
+        <li class="shut" data-d="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Address</dt><dd>4510 Park Blvd<br>San Diego, CA 92116</dd>
+      <dt>Phone</dt><dd><a href="tel:+16192987863">(619) 298-7863</a></dd>
+      <dt>Booking</dt><dd>By phone. Call before you come.</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=4510+Park+Blvd%2C+San+Diego%2C+CA+92116">Open in Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Barber of Seville, 4510 Park Blvd, San Diego</span>
+    <a href="tel:+16192987863">(619) 298-7863</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+16192987863">Call to book</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=4510+Park+Blvd%2C+San+Diego%2C+CA+92116">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // open Tue to Fri, 9:00 to 17:00, San Diego time
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes(),on=d>=2&&d<=5;
+  var li=document.querySelector('.hours [data-d="'+d+'"]'); if(li) li.classList.add('today');
+  document.getElementById('now').textContent=(on&&m>=540&&m<1020)?'Open now until 5pm. Call for a chair.':'Tuesday to Friday, 9am to 5pm';
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  // the curtain opens once, then the bill reads top to bottom
+  gsap.set('.curtain',{visibility:'visible'});
+  gsap.timeline()
+    .to('.curtain.l',{xPercent:-101,duration:.8,ease:'power3.inOut'},0)
+    .to('.curtain.r',{xPercent:101,duration:.8,ease:'power3.inOut'},0)
+    .from('[data-in]',{y:14,autoAlpha:0,duration:.5,ease:'power3.out',stagger:.07},.35)
+    .from('.rule',{scaleX:0,duration:.5,ease:'power3.out'},.5);
+})();
+</script>
+</body>
+</html>

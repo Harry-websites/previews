@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HQ Tattoo | Walk-in tattoo studio on Palm Ave, South San Diego</title>
+<meta name="description" content="Tattoos and PMU cosmetic tattoo at 2295 Palm Ave Ste D, San Diego. Walk-ins welcome Monday to Saturday, 10am to 7pm. Call (619) 947-6154.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+/* palette from the stencil: thermal paper, transfer ink, carbon sheet */
+:root{
+  --paper:#F7F8FB; --ink:#232A8C; --deep:#141852; --carbon:#F2C230; --muted:#4A4F86; --white:#fff;
+  --line:rgba(35,42,140,.22); --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1180px; --pad:clamp(20px,5vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--deep);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--deep);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--carbon);outline-offset:3px;box-shadow:0 0 0 6px var(--deep)}
+.concept{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{text-decoration:none;font-size:26px;line-height:1;color:var(--ink);display:flex;align-items:center;gap:8px}
+.brand b{font-weight:400;background:var(--ink);color:var(--paper);padding:4px 8px 2px}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a,.top .tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease-out)}
+.top .tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);transition:transform .16s var(--ease-out),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-call{background:var(--ink);color:#fff}
+.btn-ghost{background:transparent;color:var(--ink)}
+
+.hero{padding-top:clamp(12px,3vw,36px);padding-bottom:clamp(40px,6vw,80px);display:grid;gap:28px}
+h1{font-size:clamp(64px,17.5vw,210px);line-height:.88;color:var(--ink);letter-spacing:.005em}
+h1 span{display:block}
+h1 .ol{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.lede{font-size:clamp(18px,2.1vw,21px);max-width:40ch;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.now{margin-top:16px;font-weight:700;font-size:15px}
+.sheet{background:var(--carbon);padding:20px 22px;align-self:end;border:2px solid var(--deep)}
+.sheet h2{font:400 22px/1.1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.sheet ul{margin-top:10px;font-variant-numeric:tabular-nums}
+.sheet li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1.5px dashed rgba(20,24,82,.45);font-weight:500}
+.sheet li:last-child{border-bottom:0}
+.sheet .today{font-weight:700}
+
+section{padding:clamp(56px,8vw,104px) 0}
+.blue{background:var(--ink);color:#fff}
+.white{background:var(--white)}
+h2.h{font-size:clamp(38px,6.4vw,76px);line-height:.95;max-width:14ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:50ch;margin-top:14px}
+.blue .sub{color:#D5D8F5}
+
+.two{display:grid;gap:16px;margin-top:32px}
+.two li{border:2px solid var(--ink);padding:26px 24px;background:var(--paper)}
+.two h3{font:400 34px/1 Anton,sans-serif;text-transform:uppercase;color:var(--ink)}
+.two p{margin-top:10px;color:var(--muted)}
+.also{margin-top:20px;display:grid;gap:10px;color:var(--muted)}
+.also b{color:var(--deep)}
+
+/* Friday the 13th */
+.f13{display:grid;gap:20px;align-items:center}
+.n13{font:400 clamp(170px,40vw,420px)/.78 Anton,sans-serif;color:var(--carbon);letter-spacing:-.02em}
+.f13 .btn{margin-top:22px;background:var(--carbon);border-color:var(--carbon);color:var(--deep)}
+
+/* stencil frames */
+.flash{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.flash li{aspect-ratio:3/4;border:2px dashed var(--ink);display:grid;place-items:center;color:var(--ink);padding:14px;text-align:center;font-weight:500;font-size:15px}
+.flash svg{width:62%;height:auto;display:block;margin:0 auto 10px}
+.artists{display:grid;gap:12px;margin-top:14px}
+.artists li{display:flex;align-items:center;gap:16px;border:2px dashed var(--ink);padding:16px}
+.artists i{flex:none;width:56px;height:56px;border-radius:50%;border:2px dashed var(--ink)}
+.artists b{display:block}
+.artists span{color:var(--muted);font-size:15px}
+.ph{margin-top:14px;font-size:15px;color:var(--muted)}
+
+.reviews{border:2px dashed var(--ink);padding:26px;margin-top:28px;max-width:720px}
+.reviews b{display:block;margin-bottom:6px}
+
+.find{display:grid;gap:28px}
+.near{margin-top:16px;color:var(--muted);max-width:46ch}
+.card{background:var(--deep);color:#fff;padding:28px}
+.card dt{font-size:14px;color:#C9CCF2;margin-top:16px}
+.card dt:first-child{margin-top:0}
+.card dd{font-size:19px;font-weight:500;overflow-wrap:anywhere}
+.card a{color:var(--carbon)}
+.card .btn{margin-top:24px;width:100%;background:var(--carbon);border-color:var(--carbon);color:var(--deep)}
+
+footer{background:var(--deep);color:#fff;padding:32px 0;font-size:15px;border-top:1px solid rgba(255,255,255,.2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{padding:12px 0;display:inline-block}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:2px solid var(--ink)}
+.bar .btn{min-height:52px;padding:0 10px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-call:hover{background:var(--deep)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .card .btn:hover,.f13 .btn:hover{background:#F7D45E}
+}
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .nav{display:flex}
+  .two{grid-template-columns:1fr 1fr}
+  .flash{grid-template-columns:repeat(4,1fr)}
+  .artists{grid-template-columns:repeat(3,1fr)}
+  .f13{grid-template-columns:auto 1fr;gap:56px}
+}
+@media (min-width:960px){
+  .hero{grid-template-columns:1fr 320px;gap:16px 48px}
+  .hero h1{grid-column:1/-1}
+  .sheet{align-self:start}
+  .find{grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="HQ Tattoo, top of page"><b>HQ</b>Tattoo</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#services">Tattoo and PMU</a><a href="#work">Work</a><a href="#about">The shop</a><a href="#find">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+16199476154">(619) 947-6154</a>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <h1 class="d"><span data-in>Walk-ins</span><span class="ol" data-in>welcome</span></h1>
+  <div>
+    <p class="lede" data-in>HQ Tattoo is the walk-in studio at 2295 Palm Ave in South San Diego. Come by with an idea, or call to book a consultation.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-call" href="tel:+16199476154">Call (619) 947-6154</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=2295+Palm+Ave+Ste+D%2C+San+Diego%2C+CA+92154">Get directions</a>
+    </div>
+    <p class="now" id="now" data-in>Monday to Saturday, 10am to 7pm</p>
+  </div>
+  <div class="sheet" data-in>
+    <h2>Shop hours</h2>
+    <ul>
+      <li data-d="1"><span>Mon</span><span>10am to 7pm</span></li>
+      <li data-d="2"><span>Tue</span><span>10am to 7pm</span></li>
+      <li data-d="3"><span>Wed</span><span>10am to 7pm</span></li>
+      <li data-d="4"><span>Thu</span><span>10am to 7pm</span></li>
+      <li data-d="5"><span>Fri</span><span>10am to 7pm</span></li>
+      <li data-d="6"><span>Sat</span><span>10am to 7pm</span></li>
+      <li data-d="0"><span>Sun</span><span>Closed</span></li>
+    </ul>
+  </div>
+</div>
+
+<section id="services" class="white">
+  <div class="wrap">
+    <h2 class="h d">Two kinds of ink</h2>
+    <p class="sub">Walk in or book ahead for either one. A consultation is the place to start if you are not sure what you want yet.</p>
+    <ul class="two">
+      <li><h3>Tattoos</h3><p>Bring a reference, a sketch or just the idea. Small pieces can often be done as a walk-in, and bigger ones start with a consultation so the design and the sitting are planned properly.</p></li>
+      <li><h3>PMU cosmetic tattoo</h3><p>Permanent makeup done in the same studio. Call or email to ask what is offered and to set up a consultation first.</p></li>
+    </ul>
+    <div class="also">
+      <p><b>Consultations.</b> Talk through size, placement and price before anything touches skin.</p>
+      <p><b>Merch.</b> The shop carries its own Goriginal Apparel line. Ask at the counter.</p>
+    </div>
+  </div>
+</section>
+
+<section class="blue" aria-labelledby="f13">
+  <div class="wrap f13">
+    <p class="n13" aria-hidden="true">13</p>
+    <div>
+      <h2 class="h d" id="f13">Friday the 13th flash days</h2>
+      <p class="sub">When a Friday lands on the 13th, the shop runs flash deals and people show up in groups. Call ahead to ask what is planned for the next one.</p>
+      <a class="btn" href="tel:+16199476154">Call about the next flash day</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2 class="h d">Flash and artists</h2>
+    <p class="sub">This is where the shop's own work belongs. The frames below are stand-ins until HQ sends photos and artist names.</p>
+    <ul class="flash" aria-label="Gallery placeholders">
+      <li><div><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" aria-hidden="true"><path d="M40 10c12 10 22 20 22 34a22 22 0 0 1-44 0c0-14 10-24 22-34Z"/></svg>Photo placeholder</div></li>
+      <li><div><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" aria-hidden="true"><path d="M40 8 49 31h24L54 46l7 24-21-14-21 14 7-24L7 31h24Z"/></svg>Photo placeholder</div></li>
+      <li><div><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" aria-hidden="true"><path d="M40 70S10 52 10 30a15 15 0 0 1 30-6 15 15 0 0 1 30 6c0 22-30 40-30 40Z"/></svg>Photo placeholder</div></li>
+      <li><div><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" aria-hidden="true"><circle cx="40" cy="40" r="28"/><path d="M40 12v56M12 40h56"/></svg>Photo placeholder</div></li>
+    </ul>
+    <ul class="artists" aria-label="Artist placeholders">
+      <li><i aria-hidden="true"></i><div><b>Artist name</b><span>Style and portfolio link</span></div></li>
+      <li><i aria-hidden="true"></i><div><b>Artist name</b><span>Style and portfolio link</span></div></li>
+      <li><i aria-hidden="true"></i><div><b>Artist name</b><span>Style and portfolio link</span></div></li>
+    </ul>
+    <p class="ph">For now, recent work is on Instagram at <a href="https://www.instagram.com/hqtattoo_/">@hqtattoo_</a>.</p>
+  </div>
+</section>
+
+<section id="about" class="white">
+  <div class="wrap">
+    <h2 class="h d">An independent shop on Palm Ave</h2>
+    <p class="sub">HQ Tattoo is a single-location studio in the strip at 2295 Palm Ave, Suite D. It is open six days a week and takes walk-ins as well as appointments, so you do not need to plan weeks ahead to get tattooed.</p>
+    <div class="reviews" id="reviews">
+      <b>Placeholder for reviews</b>
+      <p>Two or three real customer reviews go here, chosen by the shop and quoted with permission. Nothing in this box is a real review yet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="find">
+  <div class="wrap find">
+    <div>
+      <h2 class="h d">Find the shop</h2>
+      <p class="sub">2295 Palm Ave, Suite D, in the same strip as the 7-Eleven and La Lupita Seafood Restaurant.</p>
+      <p class="near">Close to Imperial Beach, Nestor, Otay Mesa West and Chula Vista.</p>
+    </div>
+    <dl class="card" id="contact">
+      <dt>Address</dt><dd>2295 Palm Ave, Ste D<br>San Diego, CA 92154</dd>
+      <dt>Phone</dt><dd><a href="tel:+16199476154">(619) 947-6154</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hqtattoo1@gmail.com">hqtattoo1@gmail.com</a></dd>
+      <dt>Hours</dt><dd>Monday to Saturday, 10am to 7pm<br>Closed Sunday</dd>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=2295+Palm+Ave+Ste+D%2C+San+Diego%2C+CA+92154">Open in Maps</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>HQ Tattoo, 2295 Palm Ave Ste D, San Diego</span>
+    <a href="tel:+16199476154">(619) 947-6154</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+16199476154">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=2295+Palm+Ave+Ste+D%2C+San+Diego%2C+CA+92154">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // open Mon to Sat, 10:00 to 19:00, San Diego time
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes();
+  var li=document.querySelector('.sheet [data-d="'+d+'"]'); if(li) li.classList.add('today');
+  if(d!==0&&m>=600&&m<1140) document.getElementById('now').textContent='Open now until 7pm. Walk in or call.';
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-in]',{y:18,autoAlpha:0,duration:.55,ease:'power3.out',stagger:.07});
+  // the 13 slides in from the edge as its band scrolls into view
+  gsap.fromTo('.n13',{xPercent:-12},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.f13',start:'top bottom',end:'top 35%',scrub:true}});
+})();
+</script>
+</body>
+</html>
