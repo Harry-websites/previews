@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pop's Tattoos | American traditional tattoos on University Ave, City Heights</title>
+<meta name="description" content="Bold American traditional tattoos on University Ave in City Heights, San Diego. Walk-ins and custom appointments, Wednesday to Monday, 12pm to 8pm. Call (619) 788-7300.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+/* palette from a painted flash sheet: watercolor paper, liner black, and the three spot colors */
+:root{
+  --paper:#EDE0BD; --sheet:#F7EFD9; --ink:#151311; --green:#1E6A4A; --red:#B8321F; --yellow:#E7B416; --muted:#4F4636;
+  --ease:cubic-bezier(.23,1,.32,1); --pad:clamp(18px,5vw,52px); --wrap:1200px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 Karla,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.concept{background:var(--ink);color:var(--sheet);font-size:13px;text-align:center;padding:7px 12px}
+.r{font-family:"Rammetto One","Cooper Black",serif;font-weight:400}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{text-decoration:none;padding:11px 0;font-size:24px;line-height:1;color:var(--red)}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a,.tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 3px no-repeat;transition:background-size .2s var(--ease)}
+.tel{font-weight:700;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--ink);transition:transform .16s var(--ease),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--red);color:#fff}
+.btn-line{background:var(--sheet);color:var(--ink)}
+
+.hero{display:grid;gap:28px;padding-top:clamp(8px,2vw,24px);padding-bottom:clamp(44px,6vw,80px);align-items:center}
+h1{font-size:clamp(42px,7vw,84px);line-height:1;text-wrap:balance}
+h1 i{font-style:normal;color:var(--green)}
+.lede{font-size:clamp(18px,2vw,21px);max-width:36ch;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.now{margin-top:14px;font-weight:700;font-size:16px}
+
+/* the flash sheet */
+.flash{background:var(--sheet);border:3px solid var(--ink);padding:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;transform:rotate(1.2deg)}
+.flash li{position:relative;aspect-ratio:1;border:2px solid var(--ink);display:grid;place-items:center}
+.flash svg{width:68%;height:68%}
+.flash svg *{stroke:var(--ink);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.flash b{position:absolute;left:6px;top:3px;font-size:13px;font-variant-numeric:tabular-nums}
+
+section{padding:clamp(52px,8vw,100px) 0}
+.h{font-size:clamp(30px,5vw,58px);line-height:1.05;max-width:16ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:52ch;margin-top:14px}
+.green{background:var(--green);color:var(--sheet)}
+.green .sub{color:#DCE9DA}
+.black{background:var(--ink);color:var(--sheet)}
+.black .sub{color:#D8CDB0}
+
+.two{display:grid;gap:16px;margin-top:34px}
+.two li{background:var(--sheet);color:var(--ink);border:3px solid var(--ink);padding:26px 22px}
+.two h3{font:400 clamp(26px,3vw,34px)/1.1 "Rammetto One",serif}
+.two p{margin-top:10px;color:var(--muted)}
+
+/* week strip, Tuesday struck out */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:34px}
+.week li{border:3px solid var(--ink);background:var(--sheet);padding:14px 2px;text-align:center;font-weight:700;font-size:clamp(13px,2.4vw,18px)}
+.week small{display:block;font-weight:500;font-size:clamp(11px,1.6vw,14px);margin-top:4px;color:var(--muted)}
+.week .shut{background:transparent;color:var(--muted);background-image:linear-gradient(to top right,transparent calc(50% - 2px),var(--red) calc(50% - 2px),var(--red) calc(50% + 2px),transparent calc(50% + 2px))}
+.week .today{background:var(--yellow)}
+.hoursline{margin-top:16px;font-weight:700}
+
+.split{display:grid;gap:36px}
+.crew{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.crew li{border:3px dashed var(--sheet);padding:18px 16px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end}
+.crew b{font:400 24px/1.1 "Rammetto One",serif;color:var(--yellow)}
+.crew span{font-size:15px;color:#D8CDB0;margin-top:6px}
+.rev{border:3px dashed var(--ink);padding:26px 22px;margin-top:30px;max-width:620px}
+.rev b{font:400 22px/1.2 "Rammetto One",serif}
+.rev p{color:var(--muted);margin-top:8px}
+
+.find{display:grid;gap:30px}
+.card{background:var(--sheet);color:var(--ink);border:3px solid var(--ink);padding:26px 22px;display:grid;gap:14px}
+.card dt{font-size:14px;font-weight:700;color:var(--muted)}
+.card dd{font-size:19px;font-weight:500}
+.card small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.near{margin-top:14px;font-weight:700}
+
+footer{background:var(--ink);color:#D8CDB0;padding:26px 0;font-size:15px;border-top:1px solid rgba(247,239,217,.25)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:3px solid var(--ink)}
+.bar .btn{min-height:52px;padding:0 10px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 3px}
+  .btn-main:hover{background:#96281A}
+  .btn-line:hover{background:var(--yellow)}
+}
+@media (min-width:700px){.two{grid-template-columns:1fr 1fr}.crew{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:900px){
+  body{padding-bottom:0}.bar{display:none}.nav{display:flex}
+  .hero{grid-template-columns:1.1fr .9fr}
+  .split{grid-template-columns:1fr 1fr;align-items:start}
+  .crew{grid-template-columns:1fr 1fr}
+  .find{grid-template-columns:1fr 1fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand r" href="#top" aria-label="Pop's Tattoos, home">Pop's Tattoos</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Tattoos</a><a href="#hours">Hours</a><a href="#artists">Artists</a><a href="#visit">Find us</a>
+  </nav>
+  <a class="tel" href="tel:+16197887300">(619) 788-7300</a>
+</header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <div>
+    <h1 class="r" data-in>Bold traditional tattoos on <i>University Ave</i></h1>
+    <p class="lede" data-in>Thick lines, clean color and designs that hold up for life. Walk in from noon, or call to book a custom piece.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-main" href="tel:+16197887300">Call (619) 788-7300</a>
+      <a class="btn btn-line" href="#hours">See the hours</a>
+    </div>
+    <p class="now" id="now" data-in>Walk-ins welcome. Closed Tuesdays.</p>
+  </div>
+  <ol class="flash" id="flash" aria-hidden="true">
+    <li><b>1</b><svg viewBox="0 0 100 100"><path fill="#B8321F" d="M50 88C20 64 8 48 8 32 8 18 18 10 30 10c8 0 16 4 20 12 4-8 12-12 20-12 12 0 22 8 22 22 0 16-12 32-42 56z"/></svg></li>
+    <li><b>2</b><svg viewBox="0 0 100 100"><path fill="#E7B416" d="M50 6l12 30 32 2-25 20 9 32-28-18-28 18 9-32L8 38l32-2z"/></svg></li>
+    <li><b>3</b><svg viewBox="0 0 100 100"><circle cx="50" cy="16" r="9" fill="#F7EFD9"/><path fill="none" d="M50 25v62M30 42h40M14 60c2 18 16 28 36 28s34-10 36-28"/></svg></li>
+    <li><b>4</b><svg viewBox="0 0 100 100"><path fill="#1E6A4A" d="M22 90V46a28 28 0 0 1 56 0v44H60V46a10 10 0 0 0-20 0v44z"/></svg></li>
+    <li><b>5</b><svg viewBox="0 0 100 100"><path fill="#E7B416" d="M58 6L18 56h26l-8 38 44-54H54z"/></svg></li>
+    <li><b>6</b><svg viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="10" fill="#F7EFD9"/><circle cx="34" cy="34" r="5" fill="#151311"/><circle cx="66" cy="34" r="5" fill="#151311"/><circle cx="50" cy="50" r="5" fill="#151311"/><circle cx="34" cy="66" r="5" fill="#151311"/><circle cx="66" cy="66" r="5" fill="#151311"/></svg></li>
+  </ol>
+</div>
+
+<section class="green" id="work">
+  <div class="wrap">
+    <h2 class="h r">Two ways to get tattooed</h2>
+    <ul class="two">
+      <li><h3>Walk in</h3><p>Come by during open hours, pick a design and ask who is free. No appointment needed for most smaller pieces.</p></li>
+      <li><h3>Book a custom piece</h3><p>Call the shop, describe what you want and set a time. Your artist draws it up in the bold, clean traditional style Pop's is known for.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="wrap">
+    <h2 class="h r">Open six days, noon to 8</h2>
+    <p class="sub">Tuesday is the one day the shop is shut.</p>
+    <ul class="week" id="week">
+      <li data-d="1">Mon<small>12 to 8</small></li>
+      <li data-d="2" class="shut">Tue<small>Closed</small></li>
+      <li data-d="3">Wed<small>12 to 8</small></li>
+      <li data-d="4">Thu<small>12 to 8</small></li>
+      <li data-d="5">Fri<small>12 to 8</small></li>
+      <li data-d="6">Sat<small>12 to 8</small></li>
+      <li data-d="0">Sun<small>12 to 8</small></li>
+    </ul>
+    <p class="hoursline">Wednesday to Monday, 12pm to 8pm.</p>
+  </div>
+</section>
+
+<section class="black" id="artists">
+  <div class="wrap split">
+    <div>
+      <h2 class="h r">Run by Sergio Hernandez</h2>
+      <p class="sub">Pop's is an independent shop owned and run by veteran tattooer Sergio Hernandez. Regulars tend to find their artist here and stick with them.</p>
+      <p class="sub">Placeholder cards on the right. Each artist's portfolio photos go here.</p>
+    </div>
+    <ul class="crew">
+      <li><b>Sergio</b><span>Owner</span></li>
+      <li><b>Sebastian</b><span>Portfolio to come</span></li>
+      <li><b>Joe G.</b><span>Portfolio to come</span></li>
+      <li><b>Ana</b><span>Portfolio to come</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="h r">A neighborhood shop with regulars</h2>
+    <p class="sub">The team is easy to talk to, whether it is your first tattoo or your fifteenth. Ask questions, look through the flash and take your time deciding.</p>
+    <div class="rev">
+      <b>Customer reviews go here</b>
+      <p>Placeholder. Two or three real reviews, quoted with permission, replace this box.</p>
+    </div>
+  </div>
+</section>
+
+<section class="green" id="visit">
+  <div class="wrap find">
+    <div>
+      <h2 class="h r">University Ave, City Heights</h2>
+      <p class="sub">On University Avenue in the Cherokee Point part of City Heights.</p>
+      <p class="near">Close to North Park, Normal Heights, Kensington and Talmadge.</p>
+    </div>
+    <dl class="card" id="contact">
+      <div><dt>Address</dt><dd>University Ave, San Diego, CA 92105<small>Placeholder: street number to be confirmed with the shop.</small></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+16197887300">(619) 788-7300</a></dd></div>
+      <div><dt>Hours</dt><dd>Wednesday to Monday, 12pm to 8pm<br>Closed Tuesday</dd></div>
+      <dd><a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&query=Pop%27s+Tattoos%2C+University+Ave%2C+San+Diego%2C+CA+92105">Find us on the map</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Pop's Tattoos, University Ave, San Diego</span>
+    <a href="tel:+16197887300">(619) 788-7300</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-main" href="tel:+16197887300">Call the shop</a>
+  <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Pop%27s+Tattoos%2C+University+Ave%2C+San+Diego%2C+CA+92105">Map</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // Wed to Mon 12:00 to 20:00, closed Tue (San Diego time)
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes();
+  var li=document.querySelector('#week [data-d="'+d+'"]'); if(li&&d!==2) li.classList.add('today');
+  if(d!==2&&m>=720&&m<1200) document.getElementById('now').textContent='Open now until 8pm. Walk in or call.';
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-in]',{y:18,autoAlpha:0,duration:.55,ease:'power3.out',stagger:.07});
+  // flash gets stamped onto the sheet one square at a time
+  gsap.from('#flash svg',{scale:.6,autoAlpha:0,duration:.4,ease:'back.out(2)',stagger:.08,delay:.25});
+})();
+</script>
+</body>
+</html>

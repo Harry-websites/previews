@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CPR Roofing | Family-owned roofing contractor in San Diego</title>
+<meta name="description" content="Family-owned San Diego roofer for homes and businesses. Roof replacements, tile, shingle and flat roofs, and repairs, with a 15-year warranty. Call (619) 608-8900 for a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+/* palette from a tile roof under a clearing sky: fired clay, wet slate, washed blue */
+:root{
+  --sky:#DCE8EE; --white:#FFFFFF; --slate:#1F2D38; --clay:#B8532A; --kiln:#8E3D1C; --rain:#2F6283; --muted:#4D5C67; --line:rgba(31,45,56,.18);
+  --ease:cubic-bezier(.23,1,.32,1); --pad:clamp(20px,5vw,56px); --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--white);color:var(--slate);font:400 17px/1.6 "Public Sans",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--slate);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--rain);outline-offset:3px}
+.concept{background:var(--slate);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.c{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700}
+
+.skyzone{background:var(--sky)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{text-decoration:none;padding:11px 0;font-size:28px;line-height:1;display:flex;align-items:center;gap:10px}
+.brand svg{width:34px;height:28px;flex:none}
+.nav{display:none;gap:30px;font-weight:500}
+.nav a,.tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease)}
+.tel{font-weight:600;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:8px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--slate);transition:transform .16s var(--ease),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--clay);border-color:var(--clay);color:#fff}
+.btn-line{background:transparent;color:var(--slate)}
+
+.hero{display:grid;gap:32px;padding-top:clamp(20px,4vw,56px);padding-bottom:clamp(40px,6vw,72px);align-items:end}
+h1{font-size:clamp(44px,8.4vw,104px);line-height:.96;letter-spacing:-.005em;text-wrap:balance}
+.lede{font-size:clamp(18px,2vw,21px);max-width:42ch;margin-top:18px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.now{margin-top:16px;font-weight:600;font-size:15px}
+.warranty{background:var(--white);border-radius:12px;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center}
+.warranty b{font:700 clamp(84px,11vw,132px)/.8 "Saira Condensed",sans-serif;color:var(--clay);grid-row:span 2}
+.warranty strong{font:700 26px/1.05 "Saira Condensed",sans-serif;align-self:end}
+.warranty span{color:var(--muted);font-size:15px;align-self:start}
+
+/* courses of clay tile along the eave */
+.eave{height:96px;background-color:var(--kiln);
+  background-image:radial-gradient(circle at 50% 0,var(--clay) 0 28px,var(--kiln) 28px 32px,transparent 32px),radial-gradient(circle at 50% 0,var(--clay) 0 28px,var(--kiln) 28px 32px,transparent 32px);
+  background-size:64px 32px;background-position:0 0,32px 16px;border-bottom:8px solid var(--slate)}
+
+section{padding:clamp(56px,8vw,104px) 0}
+.h{font-size:clamp(34px,5.4vw,64px);line-height:1;max-width:18ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:54ch;margin-top:14px}
+.dark{background:var(--slate);color:#fff}
+.dark .sub{color:#C9D6DE}
+
+.jobs{margin-top:36px;border-top:2px solid var(--slate)}
+.jobs li{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+.jobs h3{font:700 clamp(26px,3vw,34px)/1.05 "Saira Condensed",sans-serif}
+.jobs p{color:var(--muted);max-width:56ch}
+.who{margin-top:22px;font-weight:600}
+
+.split{display:grid;gap:36px}
+.split>*{min-width:0}
+.ready{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.3)}
+.ready li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.3);display:grid;gap:2px}
+.ready b{font:700 24px/1.1 "Saira Condensed",sans-serif}
+.ready span{color:#C9D6DE}
+.dark .btn-main{margin-top:28px}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.pair div{aspect-ratio:4/3;border:2px dashed var(--slate);border-radius:12px;display:grid;place-items:center;text-align:center;padding:12px;color:var(--muted);font-weight:500;background:var(--white)}
+.rev{border:2px dashed var(--slate);border-radius:12px;padding:26px 24px;margin-top:20px;background:var(--white)}
+.rev b{font:700 26px/1.1 "Saira Condensed",sans-serif}
+.rev p{color:var(--muted);margin-top:6px}
+
+.find{display:grid;gap:32px}
+.card{background:var(--sky);border-radius:12px;padding:26px 24px;display:grid;gap:14px}
+.card dt{font-size:14px;font-weight:600;color:var(--muted)}
+.card dd{font-size:18px;font-weight:500}
+.card table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.card td{padding:3px 0}.card td+td{text-align:right}
+.card small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+
+footer{background:var(--slate);color:#C9D6DE;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:2px solid var(--slate)}
+.bar .btn{width:100%;min-height:52px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-main:hover{background:var(--kiln);border-color:var(--kiln)}
+  .btn-line:hover{background:var(--slate);color:#fff}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}.bar{display:none}.nav{display:flex}
+  .hero{grid-template-columns:1.4fr .6fr}
+  .warranty{grid-template-columns:1fr;gap:10px}
+  .warranty b{grid-row:auto}
+  .jobs li{grid-template-columns:.7fr 1.3fr;gap:32px;align-items:baseline}
+  .split{grid-template-columns:1fr 1fr;align-items:start}
+  .find{grid-template-columns:1fr 1fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<div class="skyzone">
+<header class="wrap top">
+  <a class="brand c" href="#top" aria-label="CPR Roofing, home">
+    <svg viewBox="0 0 34 28" aria-hidden="true"><path d="M2 16L17 3l15 13" fill="none" stroke="#B8532A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 26V17h18v9" fill="none" stroke="#1F2D38" stroke-width="4" stroke-linejoin="round"/></svg>
+    CPR Roofing
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#services">Services</a><a href="#quote">Getting a quote</a><a href="#work">Our work</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="tel" href="tel:+16196088900">(619) 608-8900</a>
+</header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <div>
+    <h1 class="c" data-in>Family-owned San Diego roofing, with a 15-year warranty</h1>
+    <p class="lede" data-in>New roofs, tile and shingle work, flat roofs and leak repairs for homes and businesses. Call and tell us what is going on up there.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-main" href="tel:+16196088900">Call (619) 608-8900</a>
+      <a class="btn btn-line" href="#services">See what we fix</a>
+    </div>
+    <p class="now" id="now" data-in>Open Tuesday to Saturday.</p>
+  </div>
+  <div class="warranty" data-in>
+    <b>15</b>
+    <strong>year warranty</strong>
+    <span>on our roofing work</span>
+  </div>
+</div>
+<div class="eave" id="eave" aria-hidden="true"></div>
+</main>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="h c">What we work on</h2>
+    <p class="sub">One crew for the whole roof, from a single slipped tile to a full tear-off.</p>
+    <ul class="jobs">
+      <li><h3>Full roof replacement</h3><p>The old roof comes off, damaged wood gets dealt with, and a new roof goes on from the deck up.</p></li>
+      <li><h3>Tile roofs</h3><p>New tile installs and swaps, including replacing worn concrete tile with clay tile.</p></li>
+      <li><h3>Shingle roofs</h3><p>Replacing shingles that are cracked, curling or missing, or re-shingling the whole roof.</p></li>
+      <li><h3>Flat roofs</h3><p>Flat and low-slope roofs on homes, garages and commercial buildings.</p></li>
+      <li><h3>Repairs</h3><p>Leaks, loose tiles and trouble spots, fixed before they turn into something bigger.</p></li>
+      <li><h3>Ready for rain</h3><p>A check and tune-up ahead of the wet season, so the first storm is not the test.</p></li>
+    </ul>
+    <p class="who">Residential and commercial.</p>
+  </div>
+</section>
+
+<section class="dark" id="quote">
+  <div class="wrap split">
+    <div>
+      <h2 class="h c">Have these ready and the quote goes faster</h2>
+      <p class="sub">A quote starts with a phone call. The more we know before we come out, the more useful the visit is.</p>
+      <a class="btn btn-main" href="tel:+16196088900">Call (619) 608-8900</a>
+    </div>
+    <ul class="ready">
+      <li><b>Your address</b><span>So we know where the job is.</span></li>
+      <li><b>The kind of roof</b><span>Tile, shingle or flat. A best guess is fine.</span></li>
+      <li><b>What you have noticed</b><span>A stain on the ceiling, a drip, tiles on the lawn, or just an old roof.</span></li>
+      <li><b>How soon you need it</b><span>Tell us if water is coming in now.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="skyzone" id="work">
+  <div class="wrap split">
+    <div>
+      <h2 class="h c">A family business you can reach by phone</h2>
+      <p class="sub">CPR Roofing is family-owned and works on both homes and commercial buildings around San Diego. You talk to the people who will be on your roof, you get a fair price, and the work carries a 15-year warranty.</p>
+      <div class="rev">
+        <b>Customer reviews go here</b>
+        <p>Placeholder. Two or three real reviews, quoted with permission, replace this box.</p>
+      </div>
+    </div>
+    <div>
+      <div class="pair">
+        <div>Before photo goes here</div>
+        <div>After photo goes here</div>
+      </div>
+      <p class="sub">Placeholders for photos of a finished CPR job.</p>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap find">
+    <div>
+      <h2 class="h c">Roofing across San Diego</h2>
+      <p class="sub">Based in San Diego and working around the city. Not sure if you are in range? Call and ask.</p>
+    </div>
+    <dl class="card" id="contact">
+      <div><dt>Phone</dt><dd><a href="tel:+16196088900">(619) 608-8900</a></dd></div>
+      <div><dt>Hours</dt><dd><table>
+        <tr><td>Tuesday to Friday</td><td>7am to 5pm</td></tr>
+        <tr><td>Saturday</td><td>9am to 2pm</td></tr>
+        <tr><td>Sunday and Monday</td><td>Closed</td></tr>
+      </table></dd></div>
+      <div><dt>Service area</dt><dd>San Diego, CA<small>Placeholder: the list of neighborhoods served goes here.</small></dd></div>
+      <dd><a class="btn btn-main" href="tel:+16196088900">Call for a quote</a></dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>CPR Roofing, San Diego, CA</span>
+    <a href="tel:+16196088900">(619) 608-8900</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-main" href="tel:+16196088900">Call for a quote</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // Tue to Fri 7:00 to 17:00, Sat 9:00 to 14:00, closed Sun and Mon (San Diego time)
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes(),o=d===6?[540,840]:d>=2&&d<=5?[420,1020]:null;
+  if(o&&m>=o[0]&&m<o[1]) document.getElementById('now').textContent='Open now until '+(d===6?'2pm':'5pm')+'. Call for a quote.';
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-in]',{y:18,autoAlpha:0,duration:.55,ease:'power3.out',stagger:.07});
+  // the tile courses slide a little as you scroll past the eave
+  gsap.to('#eave',{backgroundPosition:'64px 0, 96px 16px',ease:'none',scrollTrigger:{trigger:'#eave',start:'top bottom',end:'bottom top',scrub:true}});
+})();
+</script>
+</body>
+</html>

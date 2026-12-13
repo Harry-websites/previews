@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gold Rose Tattoo | Script, lettering and fine line tattoos in Barrio Logan</title>
+<meta name="description" content="Script, lettering and fine line tattoos at 2185 Logan Ave, Barrio Logan, San Diego. Appointments and walk-ins, Tuesday to Saturday, 12pm to 7pm. Call (619) 915-6709.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+/* palette from the name: rose petal, gold leaf, single-needle black */
+:root{
+  --petal:#EBCFCB; --blush:#F6E6E3; --ink:#171112; --gold:#6E5208; --leaf:#B8922A; --muted:#5B4447; --hair:rgba(23,17,18,.28);
+  --ease:cubic-bezier(.23,1,.32,1); --pad:clamp(20px,5vw,64px); --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--petal);color:var(--ink);font:400 18px/1.6 Jost,system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.concept{background:var(--ink);color:var(--blush);font-size:13px;text-align:center;padding:7px 12px}
+.script{font-family:"Pinyon Script","Snell Roundhand",cursive;font-weight:400}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--hair)}
+.brand{text-decoration:none;padding:11px 0;font-size:34px;line-height:1}
+.nav{display:none;gap:32px}
+.nav a,.tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/0 1px no-repeat;transition:background-size .2s var(--ease)}
+.tel{font-weight:500;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border-radius:2px;font-weight:500;font-size:17px;text-decoration:none;border:1px solid var(--ink);transition:transform .16s var(--ease),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--ink);color:var(--blush)}
+.btn-line{background:transparent;color:var(--ink)}
+
+.hero{display:grid;gap:24px;padding-top:clamp(20px,4vw,56px);padding-bottom:clamp(48px,7vw,96px);align-items:center}
+h1 .script{display:block;font-size:clamp(84px,19vw,230px);line-height:.82;margin-left:-.04em;padding:.12em 0 .1em}
+h1 .what{display:block;font-weight:300;font-size:clamp(22px,3vw,34px);line-height:1.2;max-width:22ch;margin-top:8px}
+.lede{max-width:40ch;margin-top:18px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.now{margin-top:16px;font-weight:500;font-size:16px}
+.rose{justify-self:center;width:min(340px,70vw)}
+.rose svg{width:100%;height:auto;display:block}
+.rose path{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.rose .au{stroke:var(--leaf);stroke-width:1.8}
+
+section{padding:clamp(56px,8vw,112px) 0}
+.h{font-weight:300;font-size:clamp(32px,5vw,58px);line-height:1.08;letter-spacing:-.01em;max-width:18ch;text-wrap:balance}
+.sub{color:var(--muted);max-width:52ch;margin-top:14px}
+.pale{background:var(--blush)}
+
+.work{margin-top:40px;display:grid;gap:0}
+.work li{padding:26px 0;border-top:1px solid var(--hair);display:grid;gap:6px}
+.work li:last-child{border-bottom:1px solid var(--hair)}
+.work h3{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(40px,5vw,56px);line-height:1}
+.work p{color:var(--muted);max-width:50ch}
+
+/* type a word, see it in script */
+.try{display:grid;gap:28px;align-items:center}
+.try label{display:block;font-weight:500;margin-bottom:8px}
+.try input{width:100%;max-width:420px;height:54px;padding:0 16px;font:400 18px Jost,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--ink);border-radius:2px}
+.try small{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+.out{font-size:clamp(64px,11vw,150px);line-height:1;padding:.2em 0;min-height:1.4em;overflow-wrap:anywhere;border-bottom:1px solid var(--leaf)}
+
+.split{display:grid;gap:40px}
+.crew{display:grid;gap:0}
+.crew li{padding:20px 0;border-top:1px solid var(--hair);display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.crew li:last-child{border-bottom:1px solid var(--hair)}
+.crew b{font-weight:400;font-size:24px}
+.crew span{font-size:15px;color:var(--muted);text-align:right}
+.rev{border:1px dashed var(--ink);padding:28px 24px;margin-top:30px;max-width:560px}
+.rev b{font-weight:500;font-size:20px}
+.rev p{color:var(--muted);margin-top:6px}
+
+.dark{background:var(--ink);color:var(--blush)}
+.dark .sub{color:#D9C2C0}
+.find{display:grid;gap:32px}
+.card{display:grid;gap:16px;border:1px solid rgba(246,230,227,.4);padding:28px 24px}
+.card dt{font-size:14px;color:#D9C2C0}
+.card dd{font-size:19px}
+.card .btn{background:var(--blush);color:var(--ink);border-color:var(--blush)}
+.near{margin-top:14px;color:#E4C777}
+
+footer{background:var(--ink);color:#D9C2C0;padding:28px 0;font-size:15px;border-top:1px solid rgba(246,230,227,.25)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--blush);border-top:1px solid var(--ink)}
+.bar .btn{min-height:52px;padding:0 12px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 1px}
+  .btn-main:hover{background:#3A2A2D}
+  .btn-line:hover{background:var(--ink);color:var(--blush)}
+  .card .btn:hover{background:#fff}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}.bar{display:none}.nav{display:flex}
+  .hero{grid-template-columns:1.35fr .65fr}
+  .work li{grid-template-columns:.9fr 1.1fr;align-items:baseline;gap:32px}
+  .try{grid-template-columns:.8fr 1.2fr}
+  .split{grid-template-columns:1fr 1fr;align-items:start}
+  .find{grid-template-columns:1fr 1fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Concept preview by Harry, not the official site.</div>
+
+<header class="wrap top">
+  <a class="brand script" href="#top" aria-label="Gold Rose Tattoo, home">Gold Rose</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Tattoos</a><a href="#try">Try a word</a><a href="#artists">Artists</a><a href="#visit">Visit</a>
+  </nav>
+  <a class="tel" href="tel:+16199156709">(619) 915-6709</a>
+</header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <div>
+    <h1><span class="script" data-in>Gold Rose</span><span class="what" data-in>Script, lettering and fine line tattoos in Barrio Logan</span></h1>
+    <p class="lede" data-in>A name, a date, a line that means something to you, lettered by hand on Logan Avenue. Book ahead or walk in.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-main" href="tel:+16199156709">Call (619) 915-6709</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=2185+Logan+Ave%2C+San+Diego%2C+CA+92113">Get directions</a>
+    </div>
+    <p class="now" id="now" data-in>Tuesday to Saturday, 12pm to 7pm.</p>
+  </div>
+  <div class="rose" aria-hidden="true">
+    <svg viewBox="0 0 300 420">
+      <path class="au" pathLength="1" d="M150 132c-10-2-16 6-12 14 5 10 22 8 26-4 5-16-12-30-30-24-22 8-26 36-8 52 22 18 58 8 66-20"/>
+      <path pathLength="1" d="M202 150c10-34-14-68-52-70-40-2-72 30-66 70 4 30 30 52 62 54"/>
+      <path pathLength="1" d="M84 150c-22 12-30 40-16 62 16 26 52 34 82 22"/>
+      <path pathLength="1" d="M202 150c22 14 26 44 8 64-16 18-40 24-62 20"/>
+      <path pathLength="1" d="M104 132c6-22 30-36 54-32 20 4 34 18 38 36"/>
+      <path pathLength="1" d="M98 168c14 20 40 28 64 22 14-4 26-12 34-24"/>
+      <path pathLength="1" d="M146 204c2 14 6 22 4 30"/>
+      <path pathLength="1" d="M150 234c-4 50 6 100 2 170"/>
+      <path pathLength="1" d="M150 300c-30-26-62-20-78 4 26 14 56 12 78-4z"/>
+      <path pathLength="1" d="M152 340c26-28 58-26 76-4-24 16-54 16-76 4z"/>
+      <path pathLength="1" d="M150 268l-10-8M151 374l10-8"/>
+    </svg>
+  </div>
+</div>
+
+<section class="pale" id="work">
+  <div class="wrap">
+    <h2 class="h">What the shop is known for</h2>
+    <ul class="work">
+      <li><h3>Script</h3><p>Flowing hand lettering, drawn on freehand so it follows the shape of your arm, chest or collarbone.</p></li>
+      <li><h3>Lettering</h3><p>Names, dates and phrases with every letter spaced and weighted by eye. Bring the words and an artist finds the style.</p></li>
+      <li><h3>Fine line</h3><p>Thin, clean single lines for small pieces, florals and delicate detail.</p></li>
+      <li><h3>Walk-ins</h3><p>The shop works by appointment and takes walk-ins when a chair is open. Call first to check.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="try">
+  <div class="wrap try">
+    <div>
+      <h2 class="h">See your word in script</h2>
+      <p class="sub" style="margin-bottom:24px">Type a name or a short phrase.</p>
+      <label for="word">Your word</label>
+      <input id="word" type="text" maxlength="24" autocomplete="off" value="Familia">
+      <small>A rough idea only. Your artist letters the real thing by hand.</small>
+    </div>
+    <p class="out script" id="out" aria-live="polite">Familia</p>
+  </div>
+</section>
+
+<section class="pale" id="artists">
+  <div class="wrap split">
+    <div>
+      <h2 class="h">The artists</h2>
+      <p class="sub">Placeholder list. Each artist's portfolio photos and booking details go here.</p>
+      <div class="rev">
+        <b>Customer reviews go here</b>
+        <p>Placeholder. Two or three real reviews, quoted with permission, replace this box.</p>
+      </div>
+    </div>
+    <ul class="crew">
+      <li><b>Aleckzi Ramos</b><span>Portfolio to come</span></li>
+      <li><b>Junior Nunez</b><span>Portfolio to come</span></li>
+      <li><b>Jorge Rosales</b><span>Portfolio to come</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="h">A clean, quiet shop on Logan Avenue</h2>
+    <p class="sub">Gold Rose is an independent tattoo shop in the heart of Barrio Logan. People come for crisp lines and lettering done right the first time, and a lot of them come back for the next piece. Recent work is on Instagram, <a href="https://www.instagram.com/goldrosetattoo_">@goldrosetattoo_</a>.</p>
+  </div>
+</section>
+
+<section class="dark" id="visit">
+  <div class="wrap find">
+    <div>
+      <h2 class="h">2185 Logan Avenue</h2>
+      <p class="sub">Same building as Despertar Coffee Co., San Diego Vintage Company and Sabor A Ti Cafe.</p>
+      <p class="near">Minutes from Logan Heights, Sherman Heights, Downtown and National City.</p>
+    </div>
+    <dl class="card" id="contact">
+      <div><dt>Address</dt><dd>2185 Logan Ave<br>San Diego, CA 92113</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+16199156709">(619) 915-6709</a></dd></div>
+      <div><dt>Hours</dt><dd>Tuesday to Saturday, 12pm to 7pm<br>Closed Sunday and Monday</dd></div>
+      <dd><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=2185+Logan+Ave%2C+San+Diego%2C+CA+92113">Get directions</a></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Gold Rose Tattoo, 2185 Logan Ave, San Diego</span>
+    <a href="tel:+16199156709">(619) 915-6709</a>
+    <span>Concept preview by Harry, not the official site.</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-main" href="tel:+16199156709">Call the shop</a>
+  <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=2185+Logan+Ave%2C+San+Diego%2C+CA+92113">Directions</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // Tue to Sat, 12:00 to 19:00, San Diego time
+  var t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  var d=t.getDay(),m=t.getHours()*60+t.getMinutes();
+  if(d>=2&&d<=6&&m>=720&&m<1140) document.getElementById('now').textContent='Open now until 7pm. Call or walk in.';
+
+  var word=document.getElementById('word'),out=document.getElementById('out');
+  word.addEventListener('input',function(){out.textContent=word.value.trim()||'Your word';});
+
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-in]',{y:18,autoAlpha:0,duration:.55,ease:'power3.out',stagger:.07});
+  // the rose is drawn one line at a time, the way it would be tattooed
+  gsap.fromTo('.rose path',{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:.9,ease:'power2.inOut',stagger:.16,delay:.2});
+})();
+</script>
+</body>
+</html>
