@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Valentine Roofing | Family roofers in Santee and East County</title>
+<meta name="description" content="Family-owned roofing contractor in Santee. Roof repairs, re-roofs, tile, flat roofs, skylights and waterproofing for homes and businesses across East County. Call (619) 562-6453.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..150,700..900&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+/* a roofer's deck before the shingles go on: grey felt, black tar, and the blue chalk line snapped across it */
+:root{
+  --felt:#ECEEEC; --paper:#FFFFFF; --tar:#17191B; --chalk:#1D4FD8; --chalk-dk:#163CA6; --grit:#555C61; --line:rgba(23,25,27,.16);
+  --ease:cubic-bezier(.23,1,.32,1); --pad:clamp(20px,5vw,56px); --wrap:1200px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--felt);color:var(--tar);font:400 17px/1.6 "Libre Franklin",system-ui,sans-serif;padding-bottom:72px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--tar);color:#fff;padding:10px 14px;z-index:50}
+:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}
+.concept{background:var(--tar);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.d{font-family:"Anybody","Arial Black",sans-serif;font-stretch:135%;font-weight:800;letter-spacing:-.02em}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;line-height:1.05;padding:8px 0}
+.brand svg{width:36px;height:36px;flex:none}
+.nav{display:none;gap:28px;font-weight:500}
+.nav a,.tel{text-decoration:none;padding:12px 0}
+.nav a{background:linear-gradient(var(--chalk),var(--chalk)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .2s var(--ease)}
+.tel{font-weight:600;white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:4px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--tar);transition:transform .16s var(--ease),background-color .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--chalk);border-color:var(--chalk);color:#fff}
+.btn-line{background:transparent}
+
+.hero{display:grid;gap:28px;padding-top:clamp(16px,3vw,40px);padding-bottom:clamp(36px,5vw,64px)}
+h1{font-size:clamp(30px,4.2vw,56px);line-height:1.04}
+h1 em{font-style:normal;color:var(--chalk);display:block}
+.lede{font-size:clamp(18px,2vw,21px);max-width:44ch;margin-top:18px;color:var(--grit)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font-size:15px;font-weight:500}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:14px;height:3px;background:var(--chalk)}
+.street{width:100%;height:auto;display:block}
+.street path{fill:none;stroke:var(--chalk);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1}
+.street .far{stroke:var(--tar);stroke-width:2;opacity:.35}
+
+/* the snapped line: one under every section heading */
+.snap{height:3px;background:var(--chalk);margin-top:16px;transform-origin:0 50%;border-radius:2px}
+section{padding:clamp(56px,8vw,104px) 0}
+.h{font-size:clamp(28px,4.4vw,52px);line-height:1.02;max-width:20ch;text-wrap:balance}
+.sub{color:var(--grit);max-width:56ch;margin-top:18px}
+.white{background:var(--paper)}
+
+.jobs{margin-top:28px;display:grid;gap:0}
+.jobs li{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.jobs h3{font:600 20px/1.2 "Libre Franklin",sans-serif}
+.jobs p{color:var(--grit);max-width:52ch}
+
+.split{display:grid;gap:36px}
+.split>*{min-width:0}
+.mat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.mat div{border-radius:4px;padding:14px 12px 12px;min-height:112px;display:flex;align-items:flex-end;font-weight:600;font-size:15px;line-height:1.2;color:#fff}
+.m1{background:repeating-linear-gradient(0deg,#2A2D30 0 22px,#17191B 22px 24px)}
+.m2{background:radial-gradient(circle at 50% 0,#B4562F 0 21px,#8A3E1F 21px 24px,transparent 24px) 0 0/48px 24px,#8A3E1F}
+.m3{background:linear-gradient(100deg,#3B4043 0 49%,#17191B 49% 51%,#3B4043 51%)}
+.lic{margin-top:26px;border-left:3px solid var(--chalk);padding:4px 0 4px 16px;font-size:15px;color:var(--grit)}
+.lic b{color:var(--tar);display:block;font-size:17px}
+
+.rev{border:2px dashed var(--tar);border-radius:4px;padding:26px 24px;margin-top:28px;background:var(--felt)}
+.rev b{font-size:19px}
+.rev p{color:var(--grit);margin-top:6px;max-width:60ch}
+
+.dark{background:var(--tar);color:#fff}
+.dark .sub{color:#C3C9CC}
+.dark .snap{background:#6E93F5}
+.big{display:inline-block;margin-top:26px;font-size:clamp(34px,7.5vw,84px);line-height:1;text-decoration:none;color:#fff;border-bottom:4px solid #6E93F5;padding-bottom:6px;transition:border-color .2s ease}
+.card{display:grid;gap:18px;align-content:start}
+.card dt{font-size:14px;font-weight:600;color:#9AA3A8}
+.card dd{font-size:18px}
+.card dd a{text-underline-offset:4px}
+.card table{border-collapse:collapse;width:100%;max-width:340px;font-variant-numeric:tabular-nums}
+.card td{padding:4px 0}.card td+td{text-align:right}
+.card small{display:block;font-size:14px;color:#9AA3A8;margin-top:6px}
+
+footer{background:var(--tar);color:#9AA3A8;padding:22px 0 26px;font-size:14px;border-top:1px solid rgba(255,255,255,.14)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);border-top:1px solid var(--line);padding:8px var(--pad) calc(8px + env(safe-area-inset-bottom))}
+.bar .btn{width:100%;min-height:52px}
+
+@media (hover:hover) and (pointer:fine){
+  .nav a:hover{background-size:100% 2px}
+  .btn-main:hover{background:var(--chalk-dk);border-color:var(--chalk-dk)}
+  .btn-line:hover{background:var(--tar);color:#fff}
+  .big:hover{border-color:#fff}
+}
+@media (min-width:820px){
+  body{padding-bottom:0}.bar{display:none}.nav{display:flex}
+  .hero{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}
+  .jobs{grid-template-columns:1fr 1fr;column-gap:56px}
+  .split{grid-template-columns:1fr 1fr;gap:72px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept preview by Harry, not the official site.</p>
+
+<header class="wrap top">
+  <a class="brand d" href="#top" aria-label="Valentine Roofing, top of page">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 20 18 6l15 14" fill="none" stroke="#1D4FD8" stroke-width="4" stroke-linecap="square"/><path d="M8 21v10h20V21" fill="none" stroke="#17191B" stroke-width="3"/></svg>
+    <span>Valentine<br>Roofing</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Roof work</a><a href="#about">About</a><a href="#area">Area</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="tel" href="tel:+16195626453">(619) 562-6453</a>
+</header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <div>
+    <h1 class="d" data-in>Roof repairs and re-roofs across <em>East County</em></h1>
+    <p class="lede" data-in>Valentine Roofing is a family-owned roofing contractor in Santee. We fix leaks, replace worn roofs and waterproof decks for homes, apartments and businesses.</p>
+    <div class="cta" data-in>
+      <a class="btn btn-main" href="tel:+16195626453">Call (619) 562-6453</a>
+      <a class="btn btn-line" href="#work">See the roof work</a>
+    </div>
+    <ul class="facts" data-in>
+      <li>Family owned</li><li>Homes and commercial</li><li>CSLB licence #776435</li>
+    </ul>
+  </div>
+  <svg class="street" viewBox="0 0 600 300" role="img" aria-label="Chalk-line drawing of house roofs in front of the East County hills">
+    <path class="far" pathLength="1" d="M0 150c60-50 110-70 170-40 50-60 120-80 190-30 60-50 150-50 240 10"/>
+    <path pathLength="1" d="M20 280v-90l90-70 90 70v90"/>
+    <path pathLength="1" d="M200 280V170l110-90 110 90v110"/>
+    <path pathLength="1" d="M420 280v-80l80-60 80 60v80"/>
+    <path pathLength="1" d="M270 118V80h24v20M0 282h600"/>
+  </svg>
+</div>
+
+<section class="white" id="work">
+  <div class="wrap">
+    <h2 class="h d">Roof work we take on</h2>
+    <div class="snap"></div>
+    <p class="sub">One crew for the small repair and the full replacement. Tell us what you are seeing and we will tell you what it needs.</p>
+    <ul class="jobs">
+      <li><h3>Repairs and maintenance</h3><p>Leaks, slipped or cracked tiles, worn flashing, and the yearly check that keeps a small problem small.</p></li>
+      <li><h3>Complete re-roofs</h3><p>The old roof off and a new one on, in asphalt shingle, clay tile or torch-down.</p></li>
+      <li><h3>Tile repair</h3><p>Broken clay tiles replaced and the underlayment beneath them put right.</p></li>
+      <li><h3>Flat roofs</h3><p>Torch-down roofing for flat and low-slope roofs, including apartment buildings.</p></li>
+      <li><h3>Skylights and wood replacement</h3><p>Skylights fitted and sealed, and rotted roof wood cut out and replaced before the new roof goes down.</p></li>
+      <li><h3>Tile work around solar</h3><p>Tiles lifted before your solar installer arrives and re-laid once the panels are in.</p></li>
+      <li><h3>Waterproofing</h3><p>Decks, retaining walls and foundations sealed against water.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <h2 class="h d">A family roofing company on Railroad Ave</h2>
+      <div class="snap"></div>
+      <p class="sub">Valentine Roofing is family owned and works out of Santee. We roof houses, apartment buildings and commercial properties, so the same people who patch a leak over a hallway can also strip and replace a whole building.</p>
+      <p class="lic"><b>Licensed roofing contractor</b>Valentine Roofing &amp; Waterproofing Inc. California CSLB licence #776435, class C-39 roofing.</p>
+    </div>
+    <div>
+      <p><strong>Three roofs we work on most</strong></p>
+      <div class="mat" aria-hidden="true">
+        <div class="m1">Asphalt shingle</div><div class="m2">Clay tile</div><div class="m3">Torch-down</div>
+      </div>
+      <p class="sub">Asphalt shingle, clay tile and torch-down. If yours is something else, call and ask.</p>
+      <div class="rev">
+        <b>Customer reviews go here</b>
+        <p>Placeholder. On the finished site this box shows real reviews from your Google and Yelp pages, chosen by you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="area">
+  <div class="wrap">
+    <h2 class="h d">Santee and the rest of East County</h2>
+    <div class="snap"></div>
+    <p class="sub">Our shop is at 8622 Railroad Ave in Santee and we work across San Diego's East County. If you are not sure whether we cover your street, call and we will tell you straight away.</p>
+    <div class="cta"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=8622+Railroad+Ave%2C+Santee%2C+CA+92071" target="_blank" rel="noopener">Open the shop in Google Maps</a></div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2 class="h d">Call about your roof</h2>
+      <div class="snap"></div>
+      <p class="sub">Say where the property is and what you are seeing: a stain on the ceiling, a slipped tile, a roof that has reached its age. We will take it from there.</p>
+      <a class="big d" href="tel:+16195626453">(619) 562-6453</a>
+    </div>
+    <dl class="card">
+      <div><dt>Shop</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=8622+Railroad+Ave%2C+Santee%2C+CA+92071" target="_blank" rel="noopener">8622 Railroad Ave, Santee, CA 92071</a></dd></div>
+      <div><dt>Office hours</dt><dd>
+        <table>
+          <tr><td>Tuesday to Friday</td><td>8am to 4:30pm</td></tr>
+          <tr><td>Saturday to Monday</td><td>Closed</td></tr>
+        </table>
+        <small>Hours as listed online. Call to confirm.</small>
+      </dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Valentine Roofing, 8622 Railroad Ave, Santee, CA 92071. CSLB #776435.</div></footer>
+<div class="bar"><a class="btn btn-main" href="tel:+16195626453">Call (619) 562-6453</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    var l=new Lenis({autoRaf:false,anchors:true});
+    l.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(s){l.raf(s*1000)});
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-in]',{y:16,autoAlpha:0,duration:.55,ease:'power3.out',stagger:.07});
+  gsap.from('.street path',{strokeDashoffset:1,duration:1.1,ease:'power2.out',stagger:.12,delay:.15});
+  // each heading's chalk line snaps across once, when it comes into view
+  gsap.utils.toArray('.snap').forEach(function(el){
+    gsap.from(el,{scaleX:0,duration:.45,ease:'power4.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+  });
+})();
+</script>
+</body>
+</html>
